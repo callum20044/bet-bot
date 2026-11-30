@@ -62,8 +62,16 @@ def parse_odds(comp, home, away):
     home_spread is the bookmaker's handicap for the home team (-3.5 = home favoured by 3.5)."""
     odds = (comp.get("odds") or [{}])[0] or {}
     total = _f(odds.get("overUnder"))
+    tot = odds.get("total") or {}
     if total is None:
-        total = _f(((odds.get("total") or {}).get("over") or {}).get("close", {}).get("line"))
+        total = _f(((tot.get("over") or {}).get("close") or {}).get("line"))
+    # (30 Nov) the prices on the over and under matter: a 5.5-goal hockey line with the over at -140 means
+    # 'probably 6+', not 'a coin flip at 5.5'. Chance the total goes over the line, margin removed.
+    po = american_to_prob(odds.get("overOdds") if odds.get("overOdds") is not None
+                          else ((tot.get("over") or {}).get("close") or {}).get("odds"))
+    pu = american_to_prob(odds.get("underOdds") if odds.get("underOdds") is not None
+                          else ((tot.get("under") or {}).get("close") or {}).get("odds"))
+    p_over_line = po / (po + pu) if po and pu and 1.0 < po + pu < 1.12 else None
     # spread: read it off the text ('BOS -5.5') so we know which team it belongs to, and cross-check the number
     home_spread = None
     det = (odds.get("details") or "").strip()
@@ -89,7 +97,7 @@ def parse_odds(comp, home, away):
         am = ((ml.get("away") or {}).get("close") or {}).get("odds")
     ph, pa = american_to_prob(hm), american_to_prob(am)
     p_home = ph / (ph + pa) if ph and pa and 1.0 < ph + pa < 1.12 else None
-    return {"total": total, "home_spread": home_spread, "p_home": p_home}
+    return {"total": total, "p_over_line": p_over_line, "home_spread": home_spread, "p_home": p_home}
 
 
 def espn_lines(path, day):
@@ -191,14 +199,24 @@ def _pois_over(lam, x):
     return 1 - cdf
 
 
-def p_over(total_line, x, league, c):
+def p_over(total_line, x, league, c, p_line=None):
+    """Chance the final total is above x, given the bookmaker's line and (if known) the chance of going over it.
+    Without the over/under prices the line is treated as the middle (50/50) - hockey then is skipped,
+    because one goal either way is a big deal there."""
+    if p_line is None:
+        if league == "NHL":
+            return None
+        p_line = 0.5
+    p_line = min(max(p_line, 0.2), 0.8)
     if league == "NHL":
-        lo, hi = 0.5, 15.0                     # Poisson rate whose median is the bookmaker's line
+        lo, hi = 0.5, 15.0                     # Poisson rate that gives the bookmaker's over chance at the line
         for _ in range(40):
             mid = (lo + hi) / 2
-            lo, hi = (mid, hi) if _pois_over(mid, total_line) < 0.5 else (lo, mid)
+            lo, hi = (mid, hi) if _pois_over(mid, total_line) < p_line else (lo, mid)
         return _pois_over((lo + hi) / 2, x)
-    return 1 - NormalDist(total_line, c["sd"][league]).cdf(x)
+    sd = c["sd"][league]
+    mu = total_line + sd * NormalDist().inv_cdf(p_line)
+    return 1 - NormalDist(mu, sd).cdf(x)
 
 
 def _prematch(m, now, c):
@@ -229,12 +247,16 @@ def espn_total(tradable, all_markets, now):
             continue
         DIAG["total_priced"] = DIAG.get("total_priced", 0) + 1
         g = found[0]
-        p = min(max(p_over(g["total"], x, lg, c), 0.02), 0.98)
+        p = p_over(g["total"], x, lg, c, g.get("p_over_line"))
+        if p is None:
+            DIAG["total_no_juice"] = DIAG.get("total_no_juice", 0) + 1
+            continue
+        p = min(max(p, 0.02), 0.98)
         best = best_side(p, m, c)
         if best:
             side, pr, price, e = best
             out.append(Signal(m, side, price, pr, e, "espn_total",
-                              f"book total {g['total']}: over {x} {p*100:.0f}% vs Kalshi {m.yes_ask*100:.0f}c"))
+                              f"book total {g['total']} (over {(g.get('p_over_line') or 0.5)*100:.0f}%): over {x} {p*100:.0f}% vs Kalshi {m.yes_ask*100:.0f}c"))
     return out
 
 
