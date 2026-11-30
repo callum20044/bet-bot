@@ -244,7 +244,7 @@ def main():
         # 30 Nov: espn_total's first hour treated the bookmaker's line as a 50/50 point and ignored the over/under
         # prices (which matter a lot in hockey). Those bets stay in the pot, under their own label.
         n = db.execute("UPDATE trades SET strategy = 'espn_total_v0' WHERE strategy = 'espn_total' "
-                       "AND opened_at < '2026-11-30T06:50'").rowcount
+                       "AND opened_at < '2026-11-30T06:24'").rowcount
         db.execute("INSERT INTO meta VALUES ('fix_espn_total_juice', ?)", (str(n),))
         db.commit()
         if n:
