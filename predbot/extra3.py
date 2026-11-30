@@ -370,6 +370,7 @@ def tennis_elo(tradable, all_markets, now):
 
 POLY_TAGS = {"KXNFLGAME": "nfl", "KXNBAGAME": "nba", "KXNHLGAME": "nhl", "KXMLBGAME": "mlb", "KXNCAAFGAME": "cfb",
              "KXEPLGAME": "epl", "KXUCLGAME": "ucl"}
+POLY_MIN_LIQUIDITY = 2000      # dollars on Polymarket's book for that market
 
 
 def poly_prices(tag):
@@ -397,6 +398,19 @@ def poly_prices(tag):
             except (ValueError, TypeError):
                 continue
             if len(outcomes) != 2 or len(prices) != 2 or mk.get("closed"):
+                continue
+            # (30 Nov) Markets nobody trades yet show a placeholder 50/50. All 23 of this bot's first bets
+            # (college football, 25-28 Nov) were on '50%' prices like that: 5-18, -$59. Skip placeholders and
+            # markets with little money behind them.
+            try:
+                liq = float(mk.get("liquidityNum") or mk.get("liquidity") or 0)
+            except (TypeError, ValueError):
+                liq = 0.0
+            if abs(prices[0] - 0.5) < 1e-9 and abs(prices[1] - 0.5) < 1e-9:
+                DIAG["poly_skip_5050"] = DIAG.get("poly_skip_5050", 0) + 1
+                continue
+            if liq < POLY_MIN_LIQUIDITY:
+                DIAG["poly_skip_thin"] = DIAG.get("poly_skip_thin", 0) + 1
                 continue
             q = mk.get("question", "")
             if outcomes == ["Yes", "No"]:

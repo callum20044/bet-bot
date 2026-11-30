@@ -306,6 +306,25 @@ CROSS_ARB = dict(enabled=True, max_open=20, stake=20.00, min_profit_per_set=0.01
 SHARP_SOCCER = dict(enabled=True, max_open=20, sd_series=("KXEPLSPREAD", "KXUCLSPREAD"), price_min=0.08,
                     price_max=0.92, min_edge=0.04, max_disagree=0.10, min_minutes_to_kickoff=60, max_per_game=2)
 
+# ----- 43-45: added 30 Nov (weekly review) -----
+# Bookmaker lines from ESPN's free scoreboard (see extra5.py). The bots that price Kalshi from a bookmaker's
+# odds are the ones that work (sharp_spread +16p per $1 on 133 bets; sharp +8p) while models built from Kalshi's
+# own prices lost. ESPN is fetched fresh each scan and says whether a game has started, so: pre-match only.
+# 43. Totals: 'Over N points/goals' vs the bookmaker's over/under line (bell curve; hockey Poisson).
+#     sd = typical scatter of the final total around the line.
+ESPN_TOTAL = dict(enabled=True, max_open=20, sd={"NBA": 18.0, "NFL": 13.5, "NCAAF": 17.0, "NCAAMB": 15.0, "NHL": None},
+                  price_min=0.10, price_max=0.90, min_edge=0.05, max_disagree=0.10,
+                  min_hours_to_close=3.5, max_hours_to_close=48, min_minutes_to_start=30, max_per_game=2)
+# 44. College spreads: 'X wins by over N points' vs the bookmaker's point spread (NFL/NBA = sharp_spread's job).
+ESPN_SPREAD = dict(enabled=True, max_open=20, sd={"NCAAF": 15.5, "NCAAMB": 11.0},
+                   price_min=0.10, price_max=0.90, min_edge=0.05, max_disagree=0.10,
+                   min_hours_to_close=3.5, max_hours_to_close=48, min_minutes_to_start=30, max_per_game=2)
+# 45. Moneyline: college football / basketball / NHL winners vs the bookmaker's moneyline, margin removed.
+#     The bookmaker's margin is bigger than Pinnacle's, so a tighter disagreement cap.
+ESPN_ML = dict(enabled=True, max_open=20, leagues=("NCAAF", "NCAAMB", "NHL"),
+               price_min=0.10, price_max=0.90, min_edge=0.04, max_disagree=0.08,
+               min_hours_to_close=3.5, max_hours_to_close=48, min_minutes_to_start=30, max_per_game=1)
+
 # 10. Weather: Kalshi daily high-temperature markets vs the official US forecast (weather.gov).
 #    The forecast high is treated as the centre of a bell curve; sigma is how far off forecasts
 #    typically are (°F). Same-day bets also use what the station has already recorded.
@@ -344,6 +363,7 @@ STRATEGY_CONFIG = {
     "weather_fade": "WEATHER_FADE", "underdog_dayahead": "UNDERDOG_DAYAHEAD",
     "finance_fade": "FINANCE_FADE",
     "cross_arb": "CROSS_ARB", "sharp_soccer": "SHARP_SOCCER",
+    "espn_total": "ESPN_TOTAL", "espn_spread": "ESPN_SPREAD", "espn_moneyline": "ESPN_ML",
 }
 
 
