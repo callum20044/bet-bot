@@ -1,0 +1,137 @@
+settled,bot,race,horse,side,price,result,pnl_gbp
+2026-12-04T12:15+00:00,longshot_lay,Uttoxeter 12:00,Sweet Magic,lay,32.0,won,0.31
+2026-12-04T12:15+00:00,random_back,Uttoxeter 12:00,Mister Barclay,back,8.4,lost,-10.0
+2026-12-04T12:30+00:00,random_back,Exeter 12:20,Hardy Buck,back,4.3,lost,-10.0
+2026-12-04T12:45+00:00,longshot_lay,Uttoxeter 12:30,Majisco,lay,21.0,won,0.47
+2026-12-04T12:45+00:00,random_back,Uttoxeter 12:30,Got To Be Real,back,3.7,lost,-10.0
+2026-12-04T12:51+00:00,longshot_lay,Sandown 12:40,Wedonttellthetruth,lay,23.0,won,0.43
+2026-12-04T12:51+00:00,random_back,Sandown 12:40,Valpovo,back,9.2,lost,-10.0
+2026-12-04T13:00+00:00,random_back,Exeter 12:50,Gustes Dance,back,17.0,lost,-10.0
+2026-12-04T13:15+00:00,longshot_lay,Uttoxeter 13:00,Fishery Lane,lay,32.0,won,0.31
+2026-12-04T13:15+00:00,random_back,Uttoxeter 13:00,Kilnesare Flight,back,16.0,won,142.5
+2026-12-04T13:19+00:00,random_back,Sandown 13:10,Rumoursareflying,back,13.5,lost,-10.0
+2026-12-04T13:45+00:00,random_back,Uttoxeter 13:30,Warriors Destiny,back,5.4,lost,-10.0
+2026-12-04T13:52+00:00,longshot_lay,Sandown 13:40,Nimba,lay,24.0,won,0.41
+2026-12-04T13:52+00:00,random_back,Sandown 13:40,Vango Can Go,back,2.7,won,16.15
+2026-12-04T14:15+00:00,longshot_lay,Uttoxeter 14:03,Ma Belle Artiste,lay,28.0,won,0.35
+2026-12-04T14:15+00:00,random_back,Uttoxeter 14:03,Ma Belle Artiste,back,27.0,lost,-10.0
+2026-12-04T14:30+00:00,longshot_lay,Sandown 14:15,Intosomethinggood,lay,29.0,won,0.34
+2026-12-04T14:30+00:00,random_back,Sandown 14:15,Chart Topper,back,10.0,lost,-10.0
+2026-12-04T14:36+00:00,longshot_lay,Exeter 14:26,Prince Rhinegold,lay,21.0,lost,-10.0
+2026-12-04T14:36+00:00,random_back,Exeter 14:26,The Padster,back,4.9,lost,-10.0
+2026-12-04T14:52+00:00,longshot_lay,Uttoxeter 14:38,Highbury Hill,lay,38.0,won,0.26
+2026-12-04T14:52+00:00,random_back,Uttoxeter 14:38,Plains Drifter,back,38.0,lost,-10.0
+2026-12-04T14:54+00:00,longshot_lay,Newcastle 14:45,Clansman,lay,23.0,won,0.43
+2026-12-04T14:54+00:00,random_back,Newcastle 14:45,Clansman,back,22.0,lost,-10.0
+2026-12-04T15:02+00:00,longshot_lay,Sandown 14:50,Ile De Jersey,lay,24.0,won,0.41
+2026-12-04T15:02+00:00,random_back,Sandown 14:50,Jarrive De Mee,back,6.4,lost,-10.0
+2026-12-04T15:17+00:00,drifter_lay,Uttoxeter 15:08,Savanna Storm,lay,7.0,lost,-10.0
+2026-12-04T15:17+00:00,longshot_lay,Uttoxeter 15:08,Built By Rossies,lay,22.0,won,0.45
+2026-12-04T15:17+00:00,random_back,Uttoxeter 15:08,Finjimk,back,8.2,lost,-10.0
+2026-12-04T15:23+00:00,longshot_lay,Newcastle 15:15,Far Ahead,lay,21.0,won,0.47
+2026-12-04T15:23+00:00,random_back,Newcastle 15:15,Senor Campanaro,back,9.6,lost,-10.0
+2026-12-04T15:33+00:00,longshot_lay,Sandown 15:25,Mistral St Georges,lay,23.0,won,0.43
+2026-12-04T15:33+00:00,random_back,Sandown 15:25,Love You Back,back,26.0,won,237.5
+2026-12-04T15:52+00:00,random_back,Newcastle 15:45,Eleven Eighty Two,back,16.5,lost,-10.0
+2026-12-04T16:01+00:00,random_back,Exeter 15:36,Iced Spirit,back,50.0,lost,-10.0
+2026-12-04T16:01+00:00,longshot_lay,Exeter 15:36,Wayward Jack,lay,21.0,won,0.47
+2026-12-04T16:22+00:00,longshot_lay,Newcastle 16:15,Darkwing,lay,23.0,won,0.43
+2026-12-04T16:22+00:00,random_back,Newcastle 16:15,Ephron,back,6.8,lost,-10.0
+2026-12-04T16:54+00:00,longshot_lay,Newcastle 16:45,Sea Cookie,lay,24.0,won,0.41
+2026-12-04T16:54+00:00,random_back,Newcastle 16:45,Changeofmind,back,7.4,lost,-10.0
+2026-12-04T17:01+00:00,longshot_lay,Dundalk 16:55,Shadow Of The Moon,lay,22.0,won,0.45
+2026-12-04T17:01+00:00,random_back,Dundalk 16:55,Whats Enough,back,17.5,lost,-10.0
+2026-12-04T17:19+00:00,longshot_lay,Newcastle 17:15,Sovereign Class,lay,23.0,won,0.43
+2026-12-04T17:19+00:00,random_back,Newcastle 17:15,Labiche,back,11.0,lost,-10.0
+2026-12-04T17:38+00:00,longshot_lay,Dundalk 17:30,No More Questions,lay,28.0,won,0.35
+2026-12-04T17:38+00:00,random_back,Dundalk 17:30,Montana Territory,back,4.1,lost,-10.0
+2026-12-04T17:56+00:00,longshot_lay,Newcastle 17:45,One More Bottle,lay,36.0,won,0.27
+2026-12-04T17:56+00:00,random_back,Newcastle 17:45,Ten Sixty Six,back,50.0,lost,-10.0
+2026-12-04T18:06+00:00,random_back,Dundalk 18:00,Son of Beauty,back,4.8,lost,-10.0
+2026-12-04T18:06+00:00,longshot_lay,Dundalk 18:00,Exquisite Acclaim,lay,21.0,won,0.47
+2026-12-04T18:21+00:00,longshot_lay,Newcastle 18:15,Auntie Jo,lay,34.0,won,0.29
+2026-12-04T18:21+00:00,random_back,Newcastle 18:15,South Shore Island,back,12.5,lost,-10.0
+2026-12-04T18:50+00:00,longshot_lay,Newcastle 18:45,Indys Angel,lay,32.0,won,0.31
+2026-12-04T18:50+00:00,random_back,Newcastle 18:45,Infinity Blue,back,12.0,lost,-10.0
+2026-12-04T19:00+00:00,longshot_lay,Dundalk 18:30,La Campanella,lay,27.0,won,0.37
+2026-12-04T19:00+00:00,random_back,Dundalk 18:30,Miss Americana,back,12.5,lost,-10.0
+2026-12-04T19:09+00:00,longshot_lay,Dundalk 19:00,Rampage,lay,22.0,won,0.45
+2026-12-04T19:09+00:00,random_back,Dundalk 19:00,Polanco,back,4.1,lost,-10.0
+2026-12-04T19:37+00:00,longshot_lay,Dundalk 19:30,Meet The Day,lay,40.0,won,0.24
+2026-12-04T19:37+00:00,random_back,Dundalk 19:30,Lets Smash It,back,3.05,lost,-10.0
+2026-12-04T20:08+00:00,longshot_lay,Dundalk 20:00,Rising Sky,lay,29.0,won,0.34
+2026-12-04T20:08+00:00,random_back,Dundalk 20:00,Not Even Maybe,back,34.0,lost,-10.0
+2026-12-05T11:46+00:00,random_back,Navan 11:37,Nightmare Has,back,4.1,lost,-10.0
+2026-12-05T11:46+00:00,longshot_lay,Navan 11:37,Hard Ball,lay,30.0,won,0.33
+2026-12-05T12:00+00:00,longshot_lay,Aintree 11:50,Without Cause,lay,29.0,won,0.34
+2026-12-05T12:00+00:00,random_back,Aintree 11:50,Irish Goodbye,back,2.04,won,9.88
+2026-12-05T12:15+00:00,random_back,Sandown 12:00,St Jamess Finest,back,2.54,lost,-10.0
+2026-12-05T12:17+00:00,random_back,Chepstow 12:06,Boultydoolin,back,6.4,lost,-10.0
+2026-12-05T12:17+00:00,longshot_lay,Chepstow 12:06,Mahland,lay,22.0,won,0.45
+2026-12-05T12:21+00:00,random_back,Navan 12:12,Ignite The Moment,back,2.3,lost,-10.0
+2026-12-05T12:30+00:00,random_back,Wetherby 12:18,Northern Olympian,back,1.42,lost,-10.0
+2026-12-05T12:36+00:00,longshot_lay,Aintree 12:25,Doctor Midas,lay,21.0,won,0.47
+2026-12-05T12:36+00:00,random_back,Aintree 12:25,Pigeon Forge,back,5.3,lost,-10.0
+2026-12-05T12:51+00:00,longshot_lay,Chepstow 12:40,Tiger Tobin,lay,28.0,won,0.35
+2026-12-05T12:51+00:00,random_back,Chepstow 12:40,Tiger Tobin,back,26.0,lost,-10.0
+2026-12-05T12:52+00:00,longshot_lay,Sandown 12:35,Honky Tonk Highway,lay,23.0,won,0.43
+2026-12-05T12:52+00:00,random_back,Sandown 12:35,Ballymoreen,back,3.75,lost,-10.0
+2026-12-05T13:00+00:00,random_back,Navan 12:45,Glens Anthem,back,2.78,lost,-10.0
+2026-12-05T13:01+00:00,longshot_lay,Wetherby 12:50,Military Saint,lay,25.0,won,0.4
+2026-12-05T13:01+00:00,random_back,Wetherby 12:50,Misteroddsocks,back,5.5,lost,-10.0
+2026-12-05T13:08+00:00,longshot_lay,Aintree 12:55,Bill Baxter,lay,24.0,won,0.41
+2026-12-05T13:08+00:00,random_back,Aintree 12:55,Cruz Control,back,16.0,lost,-10.0
+2026-12-05T13:30+00:00,longshot_lay,Sandown 13:10,Riskaway,lay,21.0,won,0.47
+2026-12-05T13:30+00:00,random_back,Sandown 13:10,Supremely West,back,18.5,lost,-10.0
+2026-12-05T13:30+00:00,longshot_lay,Chepstow 13:15,Delilahs Boy,lay,27.0,won,0.37
+2026-12-05T13:30+00:00,random_back,Chepstow 13:15,Our Rollo,back,8.8,lost,-10.0
+2026-12-05T13:30+00:00,random_back,Navan 13:20,Minella Machine,back,3.25,lost,-10.0
+2026-12-05T13:34+00:00,random_back,Wetherby 13:25,Uncle Bert,back,3.2,lost,-10.0
+2026-12-05T13:40+00:00,random_back,Aintree 13:30,Pourquoi Pas Papa,back,3.85,lost,-10.0
+2026-12-05T14:00+00:00,random_back,Sandown 13:45,Hurricane Pat,back,8.2,lost,-10.0
+2026-12-05T14:01+00:00,longshot_lay,Chepstow 13:50,Kelce,lay,32.0,won,0.31
+2026-12-05T14:01+00:00,random_back,Chepstow 13:50,Blue Las,back,9.8,lost,-10.0
+2026-12-05T14:07+00:00,longshot_lay,Navan 13:55,Beckett Rock,lay,21.0,won,0.47
+2026-12-05T14:07+00:00,random_back,Navan 13:55,Koori Star,back,15.0,lost,-10.0
+2026-12-05T14:15+00:00,longshot_lay,Wetherby 14:00,Turn And Finish,lay,24.0,won,0.41
+2026-12-05T14:15+00:00,random_back,Wetherby 14:00,Ginger Mail,back,4.5,lost,-10.0
+2026-12-05T14:15+00:00,random_back,Aintree 14:05,Poetry Of Time,back,15.0,lost,-10.0
+2026-12-05T14:30+00:00,longshot_lay,Sandown 14:20,Gidleigh Park,lay,21.0,won,0.47
+2026-12-05T14:30+00:00,random_back,Sandown 14:20,Jonbon,back,5.0,lost,-10.0
+2026-12-05T14:37+00:00,random_back,Chepstow 14:25,Imperial Merlin,back,6.4,lost,-10.0
+2026-12-05T14:45+00:00,random_back,Navan 14:30,Da Capo Glory,back,16.5,lost,-10.0
+2026-12-05T14:45+00:00,random_back,Wetherby 14:35,Moon Phases,back,6.0,lost,-10.0
+2026-12-05T14:50+00:00,longshot_lay,Aintree 14:40,Gaboriot,lay,22.0,won,0.45
+2026-12-05T14:50+00:00,random_back,Aintree 14:40,Classic Maestro,back,13.0,lost,-10.0
+2026-12-05T15:04+00:00,longshot_lay,Chepstow 14:55,Jasmin De Cotte,lay,30.0,won,0.33
+2026-12-05T15:04+00:00,random_back,Chepstow 14:55,Reinado,back,2.44,won,13.68
+2026-12-05T15:15+00:00,longshot_lay,Sandown 15:00,Nemean Lion,lay,26.0,won,0.38
+2026-12-05T15:15+00:00,random_back,Sandown 15:00,Just A Glance,back,16.5,lost,-10.0
+2026-12-05T15:15+00:00,longshot_lay,Navan 15:05,Shuttle Diplomacy,lay,22.0,won,0.45
+2026-12-05T15:15+00:00,random_back,Navan 15:05,Proactif,back,1.79,won,7.5
+2026-12-05T15:18+00:00,longshot_lay,Wetherby 15:10,Unwrappit,lay,23.0,won,0.43
+2026-12-05T15:18+00:00,random_back,Wetherby 15:10,Smokeandmirrors,back,10.5,lost,-10.0
+2026-12-05T15:23+00:00,longshot_lay,Aintree 15:15,Ip Up,lay,40.0,won,0.24
+2026-12-05T15:23+00:00,random_back,Aintree 15:15,Stream Of Stars,back,15.0,lost,-10.0
+2026-12-05T15:30+00:00,longshot_lay,Newcastle 15:20,Kilcrea Rock,lay,27.0,won,0.37
+2026-12-05T15:30+00:00,random_back,Newcastle 15:20,Stoneacre Donny,back,10.0,lost,-10.0
+2026-12-05T15:37+00:00,longshot_lay,Chepstow 15:27,Raynesys Lad,lay,27.0,won,0.37
+2026-12-05T15:37+00:00,random_back,Chepstow 15:27,Uncle Cc,back,2.26,lost,-10.0
+2026-12-05T15:46+00:00,longshot_lay,Navan 15:38,Bellahill,lay,21.0,won,0.47
+2026-12-05T15:46+00:00,random_back,Navan 15:38,Bellahill,back,19.5,lost,-10.0
+2026-12-05T15:47+00:00,random_back,Sandown 15:33,Neo King,back,18.0,lost,-10.0
+2026-12-05T15:54+00:00,longshot_lay,Newcastle 15:50,Midyan,lay,25.0,won,0.4
+2026-12-05T15:54+00:00,random_back,Newcastle 15:50,Zeriya,back,4.4,lost,-10.0
+2026-12-05T16:30+00:00,longshot_lay,Newcastle 16:20,Rum Point,lay,22.0,won,0.45
+2026-12-05T16:30+00:00,random_back,Newcastle 16:20,Texting,back,14.0,lost,-10.0
+2026-12-05T16:57+00:00,longshot_lay,Newcastle 16:50,Seethingsastheyare,lay,22.0,won,0.45
+2026-12-05T16:57+00:00,random_back,Newcastle 16:50,Anzanda,back,4.5,lost,-10.0
+2026-12-05T17:24+00:00,longshot_lay,Newcastle 17:20,Rikki Tiki Tavi,lay,21.0,won,0.47
+2026-12-05T17:24+00:00,random_back,Newcastle 17:20,Starmade,back,3.55,lost,-10.0
+2026-12-05T18:00+00:00,longshot_lay,Newcastle 17:50,Raatea,lay,25.0,won,0.4
+2026-12-05T18:00+00:00,random_back,Newcastle 17:50,Storm Esme,back,9.8,lost,-10.0
+2026-12-05T18:30+00:00,longshot_lay,Newcastle 18:20,The Tunguska Event,lay,36.0,won,0.27
+2026-12-05T18:30+00:00,random_back,Newcastle 18:20,Bonito Cavalo,back,42.0,lost,-10.0
+2026-12-05T19:00+00:00,longshot_lay,Newcastle 18:50,Profit Street,lay,21.0,won,0.47
+2026-12-05T19:00+00:00,random_back,Newcastle 18:50,Ana Emaraaty,back,12.5,lost,-10.0
+2026-12-05T19:30+00:00,random_back,Newcastle 19:20,Asian Journey,back,3.1,won,19.95
