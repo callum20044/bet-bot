@@ -1,0 +1,8 @@
+settled,bot,race,horse,side,price,result,pnl_gbp
+2026-12-06T16:45+00:00,steamer_back,Sheffield 16:22,3. Anglesey Milo,back,3.15,lost,-10.0
+2026-12-06T16:45+00:00,random_back,Sheffield 16:22,3. Anglesey Milo,back,3.15,lost,-10.0
+2026-12-06T17:00+00:00,random_back,Towcester 16:47,6. Alright Arthur,back,6.6,void,0.0
+2026-12-06T17:00+00:00,random_back,Hove 16:53,3. Riambo Lily,back,4.6,lost,-10.0
+2026-12-06T17:00+00:00,drifter_lay,Hove 16:53,6. Portobello Quay,lay,8.4,won,1.28
+2026-12-06T17:15+00:00,random_back,Towcester 17:06,4. Vinegarhill Bell,back,5.3,won,40.85
+2026-12-06T17:17+00:00,random_back,Hove 17:12,3. Gingers Paddy,back,2.5,won,14.25
