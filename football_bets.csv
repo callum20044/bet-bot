@@ -1,0 +1,14 @@
+settled,bot,match,pick,side,price,result,pnl_gbp
+2026-12-06T15:00+00:00,underdog_lay,"Osasuna v Elche (La Liga, Sun 06 Dec 13:00)",The Draw,lay,3.9,won,3.28
+2026-12-06T15:00+00:00,random_back,"Osasuna v Elche (La Liga, Sun 06 Dec 13:00)",The Draw,back,3.65,lost,-10.0
+2026-12-06T16:00+00:00,underdog_lay,"Lazio v Atalanta (Serie A, Sun 06 Dec 14:00)",Atalanta,lay,4.1,won,3.06
+2026-12-06T16:00+00:00,random_back,"Lazio v Atalanta (Serie A, Sun 06 Dec 14:00)",Lazio,back,1.94,lost,-10.0
+2026-12-06T16:00+00:00,underdog_lay,"Everton v Fulham (English Premier League, Sun 06 Dec 14:00)",The Draw,lay,3.75,lost,-10.0
+2026-12-06T16:00+00:00,random_back,"Everton v Fulham (English Premier League, Sun 06 Dec 14:00)",Fulham,back,3.0,lost,-10.0
+2026-12-06T16:00+00:00,underdog_lay,"ESTAC Troyes v Lyon (Ligue 1, Sun 06 Dec 14:00)",The Draw,lay,3.8,won,3.39
+2026-12-06T16:00+00:00,random_back,"ESTAC Troyes v Lyon (Ligue 1, Sun 06 Dec 14:00)",ESTAC Troyes,back,4.0,lost,-10.0
+2026-12-06T16:00+00:00,value_back,"Everton v Fulham (English Premier League, Sun 06 Dec 14:00)",Fulham,back,3.55,lost,-10.0
+2026-12-06T16:15+00:00,underdog_lay,"Newcastle v Sunderland (English Premier League, Sun 06 Dec 14:00)",The Draw,lay,4.0,won,3.17
+2026-12-06T16:15+00:00,random_back,"Newcastle v Sunderland (English Premier League, Sun 06 Dec 14:00)",The Draw,back,3.7,lost,-10.0
+2026-12-06T16:30+00:00,underdog_lay,"Schalke 04 v Dortmund (Bundesliga, Sun 06 Dec 14:30)",The Draw,lay,4.7,won,2.57
+2026-12-06T16:30+00:00,random_back,"Schalke 04 v Dortmund (Bundesliga, Sun 06 Dec 14:30)",The Draw,back,4.4,lost,-10.0

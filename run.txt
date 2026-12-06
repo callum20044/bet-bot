@@ -1,0 +1,11 @@
+72 matches on Betfair (9 competitions), Pinnacle odds age 300 min, 0 new pretend bets, 0 settled, 134 open
+# Football paper bots on Betfair (Kalshi winners moved to Betfair)
+
+Updated 2026-12-06 17:15 UTC · runs 1761
+
+| Bot | What it does | Bets settled | Won | Profit (£) | Per £1 risked | t-score | Open |
+|---|---|---|---|---|---|---|---|
+| value_back | back when Betfair beats Pinnacle's true odds (2%+) | 19 | 4 | +100.80 | +0.531 | +0.7 | 3 |
+| underdog_lay | lay a 15-30% chance, 3-6 days out | 143 | 101 | -136.46 | -0.095 | -1.9 | 53 |
+| random_back | LUCK CHECK - back a random result | 207 | 46 | -927.63 | -0.448 | -5.1 | 78 |
+
