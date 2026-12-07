@@ -91,7 +91,7 @@ def step(source, broker, verbose=True):
     signals += extra4.group_signals(tradable, now)
     from . import extra3
     signals += extra3.group_signals(tradable, markets, now, source, broker, risk.market_ok)
-    from . import extra5          # (30 Nov) bookmaker lines from ESPN: totals, college spreads, moneylines
+    from . import extra5          # (30 Nov) bookmaker lines from ESPN: totals, college spreads, moneylines; (7 Dec) football goals
     signals += extra5.group_signals(tradable, markets, now)
     if config.WHALE["enabled"]:
         from . import whales

@@ -202,7 +202,10 @@ HALF_DRAW = dict(enabled=False,  # off 18 Oct: 1-8, -$31 (t=-2.3)
                   max_open=20, base=0.45, slope=0.25, min_hours_full_time=4.5,
                  max_hours_to_close=48, min_edge=0.03)
 # 23. Goals ladders: fit one Poisson curve to 'over 0.5 / 1.5 / 2.5... goals', bet the odd rung out.
-GOALS = dict(enabled=True, max_open=20, min_rungs=3, min_gap=0.05, trust_rung=0.3,
+GOALS = dict(enabled=False,  # off 7 Dec: 8-16, -$34 - its bets settle ~1h after placing: the 'over 6.5' rung of
+             # small leagues/cups gets bet after kick-off (Kalshi's close is ~5h after the start there). Replaced
+             # by espn_soccer_total, which uses ESPN's live 'not started yet' flag and a bookmaker's line.
+             max_open=20, min_rungs=3, min_gap=0.05, trust_rung=0.3,
              min_hours_to_close=4.5,             # Kalshi expects football results 3-4h after kick-off
              max_hours_to_close=48, min_edge=0.02)
 # 24. NHL / MLB 'wins by over 1.5', from Kalshi's own win price with a Poisson scoring model.
@@ -325,6 +328,16 @@ ESPN_ML = dict(enabled=True, max_open=20, leagues=("NCAAF", "NCAAMB", "NHL"),
                price_min=0.10, price_max=0.90, min_edge=0.04, max_disagree=0.08,
                min_hours_to_close=3.5, max_hours_to_close=48, min_minutes_to_start=30, max_per_game=1)
 
+# ----- 46: added 7 Dec (weekly review) -----
+# 46. Football goals: 'Over N goals' (EPL, Champions League, Europa, La Liga, Serie A, Bundesliga, Ligue 1, MLS,
+#     Championship) vs the bookmaker's goals line on ESPN (Poisson goals; if ESPN has no goals line, the
+#     home/draw/away prices give the expected goals instead). Why: espn_total (same idea, US sports) is +$21 on its
+#     first 16 bets while goals_poisson - which fitted Kalshi's OWN ladder - lost and bet games already started.
+#     ESPN's live 'pre' flag + kick-off 30+ min away + Kalshi result 4.5h+ away = pre-match only.
+ESPN_SOCCER_TOTAL = dict(enabled=True, max_open=20,
+                         price_min=0.10, price_max=0.90, min_edge=0.05, max_disagree=0.10,
+                         min_hours_to_close=4.5, max_hours_to_close=48, min_minutes_to_start=30, max_per_game=2)
+
 # 10. Weather: Kalshi daily high-temperature markets vs the official US forecast (weather.gov).
 #    The forecast high is treated as the centre of a bell curve; sigma is how far off forecasts
 #    typically are (°F). Same-day bets also use what the station has already recorded.
@@ -364,6 +377,7 @@ STRATEGY_CONFIG = {
     "finance_fade": "FINANCE_FADE",
     "cross_arb": "CROSS_ARB", "sharp_soccer": "SHARP_SOCCER",
     "espn_total": "ESPN_TOTAL", "espn_spread": "ESPN_SPREAD", "espn_moneyline": "ESPN_ML",
+    "espn_soccer_total": "ESPN_SOCCER_TOTAL",
 }
 
 

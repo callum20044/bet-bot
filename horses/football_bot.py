@@ -29,6 +29,9 @@ STATE, LOG, REPORT = "football_state.json", "football_bets.csv", "football.md"
 COMM, STAKE, LIAB = 0.05, 10.0, 10.0
 NOW = datetime.now(timezone.utc)
 BOTS = ["value_back", "underdog_lay", "random_back"]
+# (7 Dec) switched off - clear loser: 151 bets, -£165, t=-2.3 (Callum's "cut losers" rule: 30+ bets and t <= -1.5).
+# random_back keeps running as the luck check for value_back.
+OFF = {"underdog_lay"}
 WHAT = {"value_back": "back when Betfair beats Pinnacle's true odds (2%+)",
         "underdog_lay": "lay a 15-30% chance, 3-6 days out", "random_back": "LUCK CHECK - back a random result"}
 COMPS = {"English Premier League": ["english", "premier league"], "Champions League": ["uefa champions league"],
@@ -166,7 +169,7 @@ def main():
                     p, size = best(book.get(s, {}), "lay")
                     if p and 3.33 <= p <= 6.67 and size >= LIAB / (p - 1):
                         cands.append((p, s))
-                if cands:
+                if cands and "underdog_lay" not in OFF:
                     p, s = min(cands)
                     add("underdog_lay", s, "lay", p)
                 s = random.Random(mid).choice(list(name))
@@ -231,7 +234,7 @@ def save(state):
     for bot in BOTS:
         s = state["bot"].get(bot, {"n": 0, "won": 0, "pnl": 0.0, "risk": 0.0, "r": 0.0, "r2": 0.0})
         roi = s["pnl"] / s["risk"] if s["risk"] else 0
-        out.append(f"| {bot} | {WHAT[bot]} | {s['n']} | {s['won']} | {s['pnl']:+.2f} | {roi:+.3f} | {tscore(s):+.1f} | {openn.get(bot, 0)} |")
+        out.append(f"| {bot}{' (OFF)' if bot in OFF else ''} | {WHAT[bot]} | {s['n']} | {s['won']} | {s['pnl']:+.2f} | {roi:+.3f} | {tscore(s):+.1f} | {openn.get(bot, 0)} |")
     out += ["", "Back bets stake £10, lay bets risk £10, winnings pay 5% commission. Pretend money only.",
             "Rule of thumb: ignore anything under ~300 bets; a bot needs t >= 2 AND to beat the luck check clearly."]
     open(REPORT, "w").write("\n".join(out) + "\n")
