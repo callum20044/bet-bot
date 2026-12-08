@@ -29,9 +29,10 @@ STATE, LOG, REPORT = "football_state.json", "football_bets.csv", "football.md"
 COMM, STAKE, LIAB = 0.05, 10.0, 10.0
 NOW = datetime.now(timezone.utc)
 BOTS = ["value_back", "underdog_lay", "random_back"]
-# (7 Dec) switched off - clear loser: 151 bets, -£165, t=-2.3 (Callum's "cut losers" rule: 30+ bets and t <= -1.5).
-# random_back keeps running as the luck check for value_back.
-OFF = {"underdog_lay"}
+# (7 Dec) underdog_lay was switched off (151 bets, t=-2.3) - but (8 Dec) that test was unfair: 3-6 days before kick-off
+# many matches have thin markets, so it was laying at prices well above fair (and the luck check was backing well
+# below fair: -44% on 222 bets). Both now only bet in liquid markets and were restarted clean - a fair second test.
+OFF = set()
 WHAT = {"value_back": "back when Betfair beats Pinnacle's true odds (2%+)",
         "underdog_lay": "lay a 15-30% chance, 3-6 days out", "random_back": "LUCK CHECK - back a random result"}
 COMPS = {"English Premier League": ["english", "premier league"], "Champions League": ["uefa champions league"],
@@ -85,6 +86,13 @@ def settle(bet, status):
 def main():
     state = json.load(open(STATE)) if os.path.exists(STATE) else {"runs": 0, "open": [], "done": {}, "bot": {}}
     state["runs"] += 1
+    if state.get("v") != 2:                            # (8 Dec) thin-market fix: restart underdog_lay + luck check clean
+        state["v"], state["since"] = 2, NOW.isoformat(timespec="minutes")
+        for k in ("underdog_lay", "random_back"):
+            state["bot"].pop(k, None)
+        state["open"] = [b for b in state["open"] if b["bot"] == "value_back"]
+        if os.path.exists(LOG):
+            os.rename(LOG, LOG.replace(".csv", "_v1_thin_markets.csv"))
     try:
         bf = betfair.Betfair()
     except Exception as e:
@@ -162,8 +170,14 @@ def main():
                 state["open"].append(dict(bot=bot, market=mid, sel=sel, pick=name[sel], side=side, price=price, match=label,
                                           start=m["marketStartTime"], placed=NOW.isoformat(timespec="minutes")))
 
+            # (8 Dec) only liquid markets: best back prices add up to 97-105% and each result's back and lay prices
+            # are within 5% of each other (thin early markets gave silly prices)
+            backs = {s: best(book.get(s, {}), "back")[0] for s in name}
+            lays = {s: best(book.get(s, {}), "lay")[0] for s in name}
+            liquid = all(backs.values()) and all(lays.values()) and 0.97 <= sum(1 / v for v in backs.values()) <= 1.05 \
+                and all(lays[s] / backs[s] <= 1.05 for s in name)
             # underdog_lay + its luck check: once per match, 72-144h out
-            if 72 <= hours <= 144 and "underdog_lay" not in done and "random_back" not in done:
+            if liquid and 72 <= hours <= 144 and "underdog_lay" not in done and "random_back" not in done:
                 cands = []
                 for s in name:
                     p, size = best(book.get(s, {}), "lay")
