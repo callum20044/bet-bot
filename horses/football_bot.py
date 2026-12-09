@@ -46,6 +46,9 @@ def ts(s):
     return datetime.fromisoformat(s.replace("Z", "+00:00"))
 
 
+DIAG = []                                       # (comp, back book %, widest back/lay gap) for matches 72-144h out
+
+
 def pinnacle(db="predbot.db"):
     """Pinnacle events cached by the Kalshi bot, or [] if missing / too old."""
     try:
@@ -176,6 +179,8 @@ def main():
             lays = {s: best(book.get(s, {}), "lay")[0] for s in name}
             liquid = all(backs.values()) and all(lays.values()) and 0.97 <= sum(1 / v for v in backs.values()) <= 1.05 \
                 and all(lays[s] / backs[s] <= 1.05 for s in name)
+            if 72 <= hours <= 144 and all(backs.values()) and all(lays.values()):
+                DIAG.append((comp[:12], round(sum(1 / v for v in backs.values()), 3), round(max(lays[s] / backs[s] for s in name), 3)))
             # underdog_lay + its luck check: once per match, 72-144h out
             if liquid and 72 <= hours <= 144 and "underdog_lay" not in done and "random_back" not in done:
                 cands = []
@@ -213,6 +218,7 @@ def main():
     old = (NOW - timedelta(days=8)).isoformat()
     open_m = {b["market"] for b in state["open"]}
     state["done"] = {k: v for k, v in state["done"].items() if k in open_m or k in {m["marketId"] for m in cat}}
+    print(f"liquidity of matches 72-144h out: {sorted(DIAG, key=lambda x: x[2])}")
     print(f"{len(cat)} matches on Betfair ({len(cid)} competitions), Pinnacle odds age {pin_age} min, "
           f"{placed} new pretend bets, {settled} settled, {len(state['open'])} open")
     save(state)
