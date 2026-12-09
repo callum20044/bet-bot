@@ -96,6 +96,10 @@ def main():
         state["open"] = [b for b in state["open"] if b["bot"] == "value_back"]
         if os.path.exists(LOG):
             os.rename(LOG, LOG.replace(".csv", "_v1_thin_markets.csv"))
+    if not state.get("done_cleared_9dec"):           # (9 Dec) the restart forgot the "already bet on this match" memory,
+        for k in state.get("done", {}):              # which blocked every match bet before the restart
+            state["done"][k] = [b for b in state["done"][k] if b == "value_back"]
+        state["done_cleared_9dec"] = True
     try:
         bf = betfair.Betfair()
     except Exception as e:
@@ -218,7 +222,7 @@ def main():
     old = (NOW - timedelta(days=8)).isoformat()
     open_m = {b["market"] for b in state["open"]}
     state["done"] = {k: v for k, v in state["done"].items() if k in open_m or k in {m["marketId"] for m in cat}}
-    print(f"liquidity of matches 72-144h out: {sorted(DIAG, key=lambda x: x[2])}")
+    print(f"matches 3-6 days out: {len(DIAG)}, liquid enough to bet: {sum(1 for d in DIAG if 0.97 <= d[1] <= 1.05 and d[2] <= 1.05)}")
     print(f"{len(cat)} matches on Betfair ({len(cid)} competitions), Pinnacle odds age {pin_age} min, "
           f"{placed} new pretend bets, {settled} settled, {len(state['open'])} open")
     save(state)
