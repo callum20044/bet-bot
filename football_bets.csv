@@ -1,0 +1,19 @@
+settled,bot,match,pick,side,price,result,pnl_gbp
+2026-12-12T15:15+00:00,underdog_lay,"Levante v Alaves (La Liga, Sat 12 Dec 13:00)",The Draw,lay,3.55,lost,-10.0
+2026-12-12T15:15+00:00,random_back,"Levante v Alaves (La Liga, Sat 12 Dec 13:00)",Levante,back,2.82,lost,-10.0
+2026-12-12T16:00+00:00,underdog_lay,"Cagliari v Venezia (Serie A, Sat 12 Dec 14:00)",The Draw,lay,3.4,lost,-10.0
+2026-12-12T16:00+00:00,random_back,"Cagliari v Venezia (Serie A, Sat 12 Dec 14:00)",Venezia,back,2.78,lost,-10.0
+2026-12-12T16:30+00:00,underdog_lay,"Paderborn v Elversberg (Bundesliga, Sat 12 Dec 14:30)",The Draw,lay,4.1,won,3.06
+2026-12-12T16:30+00:00,random_back,"Paderborn v Elversberg (Bundesliga, Sat 12 Dec 14:30)",Elversberg,back,2.92,won,18.24
+2026-12-12T16:30+00:00,underdog_lay,"FC Koln v RB Leipzig (Bundesliga, Sat 12 Dec 14:30)",FC Koln,lay,3.85,lost,-10.0
+2026-12-12T16:30+00:00,random_back,"FC Koln v RB Leipzig (Bundesliga, Sat 12 Dec 14:30)",RB Leipzig,back,1.95,lost,-10.0
+2026-12-12T17:00+00:00,underdog_lay,"Ipswich v Newcastle (English Premier League, Sat 12 Dec 15:00)",The Draw,lay,3.8,won,3.39
+2026-12-12T17:00+00:00,random_back,"Ipswich v Newcastle (English Premier League, Sat 12 Dec 15:00)",Ipswich,back,3.8,lost,-10.0
+2026-12-12T17:00+00:00,underdog_lay,"Liverpool v Leeds (English Premier League, Sat 12 Dec 15:00)",The Draw,lay,4.1,lost,-10.0
+2026-12-12T17:00+00:00,random_back,"Liverpool v Leeds (English Premier League, Sat 12 Dec 15:00)",The Draw,back,4.0,won,28.5
+2026-12-12T17:00+00:00,underdog_lay,"Fulham v Brentford (English Premier League, Sat 12 Dec 15:00)",Fulham,lay,3.35,won,4.04
+2026-12-12T17:00+00:00,random_back,"Fulham v Brentford (English Premier League, Sat 12 Dec 15:00)",Brentford,back,2.36,won,12.92
+2026-12-12T17:00+00:00,underdog_lay,"Sheff Utd v Burnley (Championship, Sat 12 Dec 15:00)",The Draw,lay,4.2,won,2.97
+2026-12-12T17:00+00:00,random_back,"Sheff Utd v Burnley (Championship, Sat 12 Dec 15:00)",Burnley,back,4.4,lost,-10.0
+2026-12-12T17:15+00:00,underdog_lay,"Villarreal v Rayo Vallecano (La Liga, Sat 12 Dec 15:15)",The Draw,lay,4.5,won,2.71
+2026-12-12T17:15+00:00,random_back,"Villarreal v Rayo Vallecano (La Liga, Sat 12 Dec 15:15)",The Draw,back,4.3,lost,-10.0
