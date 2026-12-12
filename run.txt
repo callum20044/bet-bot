@@ -1,0 +1,13 @@
+soccer_epl: 20 bookie matches, 16 on Betfair, 15 paired, credits left 278
+soccer_efl_champ: 20 bookie matches, 11 on Betfair, 10 paired, credits left 277
+0 new gaps
+# Betfair vs bookies gap bot (paper mode)
+
+Updated 2026-12-12 16:17 UTC.
+
+Runs: 43 · match checks: 1626 (with live Betfair prices: 879) · free credits left this month: 277
+
+**Gaps found: 2** (1 back/lay, 1 bookie-vs-bookie) · pretend locked-in profit if each was taken once: **£4.59**
+
+Still there on a later check (more likely to be real, not a stale price): 1 · back/lay gaps with enough money waiting on Betfair: 1
+
