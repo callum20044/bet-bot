@@ -249,6 +249,20 @@ def main():
         db.commit()
         if n:
             print(f"  (relabelled {n} early espn_total bets placed before the over/under-price fix)")
+    if not db.execute("SELECT 1 FROM meta WHERE k='fix_overround_inplay'").fetchone():
+        # 14 Dec: overround had no kick-off check and bet on 10 football/F1 markets already under way (e.g. a
+        # 'final score 0-3' market at 21:00 with Schalke 3-0 up). They stay in the pot under their own label.
+        tickers = ("KXUCLSCORE-26DEC08ROMSPO-ROM2SPO1", "KXUCLSCORE-26DEC09RBBCOM-RBB1COM1",
+                   "KXUCL1HSCORE-26DEC09RBBCOM-RBB0COM0", "KXUCLSCORE-26DEC09VFBLIL-VFB1LIL1",
+                   "KXUCL1HSCORE-26DEC09PSVATM-PSV0ATM0", "KXUCL1HSCORE-26DEC09ASKFEN-ASK0FEN0",
+                   "KXUCL1HSCORE-26DEC09RCLBOG-RCL0BOG0", "KXUCL1HSCORE-26DEC09BVBINT-BVB0INT0",
+                   "KXBUNDESLIGASCORE-26DEC11HSVSCH-HSV0SCH3", "KXF1POLE-LUSA26-ANT")
+        n = db.execute(f"UPDATE trades SET strategy = 'overround_inplay_bug' WHERE strategy = 'overround' AND "
+                       f"ticker IN ({','.join('?' * len(tickers))})", tickers).rowcount
+        db.execute("INSERT INTO meta VALUES ('fix_overround_inplay', ?)", (str(n),))
+        db.commit()
+        if n:
+            print(f"  (relabelled {n} overround bets placed on games already under way)")
     print(f"Paper trading on {source.name} | db {db_path} | start ${broker.start:,.2f} | Ctrl+C to stop")
 
     if args.dashboard:

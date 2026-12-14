@@ -24,6 +24,9 @@ Added 2 Nov (weekly review):
 Added 9 Nov (weekly review):
   finance_fade   - NO on finance markets with YES at 5-30c, 1-6 days before they settle. The shadow variants'
                    best topic/time pocket (412 bets, +$75, t=2.0, both fade families, every week).
+
+Added 14 Dec (weekly review):
+  finance_far    - finance_fade narrowed to the half that kept working: YES 5-20c, 3-6 days (72-144h) out.
 """
 from . import config
 from .extra import _edge, ladder_smooth
@@ -120,12 +123,9 @@ def underdog_dayahead(m, now, broker):
     return _fade(m, now, config.UNDERDOG_DAYAHEAD, "underdog_dayahead")
 
 
-def finance_fade(m, now, broker):
-    """(9 Nov) Fade finance long shots and underdogs 24-144h out - see config.FINANCE_FADE.
-    Finance = the shadow variants' 'finance' topic (crypto, stock index, commodity, FX, Fed, GDP, jobs series).
-    Skips 'touch' series (MIN/MAX: will the price ever reach X) and needs a real two-sided book.
-    YES 5-30c valued at price x 0.75 (<15c) or x 0.85 (15c+), the same as the two fade families."""
-    c = config.FINANCE_FADE
+def _finance(m, now, c, name):
+    """Shared finance fade: NO on finance markets (crypto/stock/commodity/FX/Fed/GDP/jobs series) with YES in the
+    band, skipping 'touch' series (MIN/MAX) and empty books. YES valued at price x 0.75 (<15c) or x 0.85 (15c+)."""
     if not c["enabled"] or m.yes_mid is None or m.no_ask is None:
         return None
     from .shadow import topic
@@ -145,12 +145,25 @@ def finance_fade(m, now, broker):
     e = _edge(est_no, m.no_ask)
     if e < (c["min_edge_low"] if low else c["min_edge_high"]):
         return None
-    return Signal(m, "no", m.no_ask, est_no, e, "finance_fade",
+    return Signal(m, "no", m.no_ask, est_no, e, name,
                   f"finance: YES at {mid*100:.0f}c, {h:.0f}h out; est NO {est_no*100:.1f}%")
 
 
+def finance_fade(m, now, broker):
+    """(9 Nov) Fade finance long shots and underdogs 24-144h out - see config.FINANCE_FADE (off since 14 Dec)."""
+    return _finance(m, now, config.FINANCE_FADE, "finance_fade")
+
+
+def finance_far(m, now, broker):
+    """(14 Dec weekly review) Fade finance long shots 3-6 days out only: NO where YES is 5-20c and the market
+    settles 72-144h away. finance_fade's 1-3 day half lost (real bets and shadow variants), while 3-6 days out
+    made money in every half-month since October (shadow: 214 bets, +$40, +4.3p per $1, t=2.2). See
+    config.FINANCE_FAR."""
+    return _finance(m, now, config.FINANCE_FAR, "finance_far")
+
+
 PER_MARKET = [underdog_long, longshot_long, longshot_prematch, underdog_focus, weather_fade, underdog_dayahead,
-              finance_fade]
+              finance_fade, finance_far]
 
 
 def group_signals(tradable, now):

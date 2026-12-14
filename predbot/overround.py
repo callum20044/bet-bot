@@ -30,6 +30,15 @@ def is_exclusive(source, broker, event_ticker, budget):
     return flag
 
 
+SPORT_EXTRA = ("F1", "PGA", "MOTOGP", "NASCAR", "BOXING", "UFC", "GOLF", "TENNIS", "SCORE")
+
+
+def _is_sport(m):
+    from .shadow import is_sport
+    series = m.event_ticker.split("-")[0]
+    return is_sport(m) or any(w in series for w in SPORT_EXTRA)
+
+
 def price_for_total(m):
     """Mid if the market has a real two-sided price; otherwise its bid (an empty book shows as
     bid 0 / ask $1, which is not a 50c chance)."""
@@ -67,6 +76,8 @@ def signals(source, markets, now, broker, ok=lambda m: True):
             hrs = m.hours_to_close(now)
             if hrs is None or not (0 < hrs <= c["max_hours_to_close"]):
                 continue
+            if _is_sport(m) and hrs < c["min_hours_sport"]:
+                continue      # 14 Dec: never bet on games already under way (Kalshi settles 3-4h after kick-off)
             mid = m.yes_mid
             if mid is None or not (c["yes_min"] <= mid <= c["yes_max"]) or m.no_ask is None:
                 continue

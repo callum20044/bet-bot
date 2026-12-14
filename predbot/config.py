@@ -105,6 +105,7 @@ OVERROUND = dict(
     max_overround=1.80,             # ...but not absurdly more (probably not one-winner-only)
     yes_min=0.05, yes_max=0.40,
     max_hours_to_close=72,
+    min_hours_sport=4.5,            # 14 Dec: sport events must be 4.5h+ from settling (= not yet kicked off)
     max_lookups=80,                 # Kalshi event lookups per scan (results are cached)
     min_edge=0.01,
 )
@@ -289,10 +290,21 @@ UNDERDOG_DAYAHEAD = dict(enabled=True, max_open=20, yes_min=0.15, yes_max=0.30, 
 #     and spread over 30+ series. The same fades under 24h out lost (-$97, 1,183 bets), so it stops at 24h.
 #     Skips 'touch' markets (will BTC hit/dip to X this month - series with MIN/MAX): they lost -$64 on 37 bets.
 #     max_per_game=2: BTC and ETH hourly brackets for the same hour share a game key, so at most 2 per hour.
-FINANCE_FADE = dict(enabled=True, max_open=20, yes_min=0.05, yes_max=0.30, min_hours_to_close=24,
+#     14 Dec: switched OFF - 99 bets, +$1 (flat). Its 24-72h bets lost (-$5 on 71) and so did the shadow finance
+#     fades 24-72h out since mid-Nov (-$40); the 72-144h half carries on as finance_far (43) with a clean record.
+FINANCE_FADE = dict(enabled=False, max_open=20, yes_min=0.05, yes_max=0.30, min_hours_to_close=24,
                     max_hours_to_close=144, skip_series_words=("MIN", "MAX"),
                     shrink_low=0.75, shrink_high=0.85, split=0.15, min_edge_low=0.01, min_edge_high=0.005,
                     max_per_game=2)
+
+# 43. (14 Dec weekly review) Finance far fade: finance_fade (40) narrowed to the pocket that has held up -
+#     NO on finance markets with YES 5-20c settling 72-144h (3-6 days) away. Shadow variants for exactly this
+#     pocket: 214 bets, +$40, +4.3p per $1, t=2.2, in profit in each half-month since late October (Oct b +$7,
+#     Nov a +$15, Nov b +$0.4, Dec a +$18); finance_fade's own 72h+ bets +$6 on 28. Same 24-72h pocket: -$22.
+FINANCE_FAR = dict(enabled=True, max_open=20, yes_min=0.05, yes_max=0.20, min_hours_to_close=72,
+                   max_hours_to_close=144, skip_series_words=("MIN", "MAX"),
+                   shrink_low=0.75, shrink_high=0.85, split=0.15, min_edge_low=0.01, min_edge_high=0.005,
+                   max_per_game=2)
 
 # ----- 41-42: added 23 Nov (weekly review) -----
 # 41. Cross-market arbitrage: 'X wins by over N' (spread event) can never be worth more than 'X wins' (game
@@ -374,7 +386,7 @@ STRATEGY_CONFIG = {
     "underdog_long": "UNDERDOG_LONG", "longshot_long": "LONGSHOT_LONG", "ladder3": "LADDER3",
     "longshot_prematch": "LONGSHOT_PRE", "underdog_focus": "UNDERDOG_FOCUS",
     "weather_fade": "WEATHER_FADE", "underdog_dayahead": "UNDERDOG_DAYAHEAD",
-    "finance_fade": "FINANCE_FADE",
+    "finance_fade": "FINANCE_FADE", "finance_far": "FINANCE_FAR",
     "cross_arb": "CROSS_ARB", "sharp_soccer": "SHARP_SOCCER",
     "espn_total": "ESPN_TOTAL", "espn_spread": "ESPN_SPREAD", "espn_moneyline": "ESPN_ML",
     "espn_soccer_total": "ESPN_SOCCER_TOTAL",
