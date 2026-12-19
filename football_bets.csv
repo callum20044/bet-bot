@@ -1,0 +1,112 @@
+settled,bot,match,pick,side,price,result,pnl_gbp
+2026-12-12T15:15+00:00,underdog_lay,"Levante v Alaves (La Liga, Sat 12 Dec 13:00)",The Draw,lay,3.55,lost,-10.0
+2026-12-12T15:15+00:00,random_back,"Levante v Alaves (La Liga, Sat 12 Dec 13:00)",Levante,back,2.82,lost,-10.0
+2026-12-12T16:00+00:00,underdog_lay,"Cagliari v Venezia (Serie A, Sat 12 Dec 14:00)",The Draw,lay,3.4,lost,-10.0
+2026-12-12T16:00+00:00,random_back,"Cagliari v Venezia (Serie A, Sat 12 Dec 14:00)",Venezia,back,2.78,lost,-10.0
+2026-12-12T16:30+00:00,underdog_lay,"Paderborn v Elversberg (Bundesliga, Sat 12 Dec 14:30)",The Draw,lay,4.1,won,3.06
+2026-12-12T16:30+00:00,random_back,"Paderborn v Elversberg (Bundesliga, Sat 12 Dec 14:30)",Elversberg,back,2.92,won,18.24
+2026-12-12T16:30+00:00,underdog_lay,"FC Koln v RB Leipzig (Bundesliga, Sat 12 Dec 14:30)",FC Koln,lay,3.85,lost,-10.0
+2026-12-12T16:30+00:00,random_back,"FC Koln v RB Leipzig (Bundesliga, Sat 12 Dec 14:30)",RB Leipzig,back,1.95,lost,-10.0
+2026-12-12T17:00+00:00,underdog_lay,"Ipswich v Newcastle (English Premier League, Sat 12 Dec 15:00)",The Draw,lay,3.8,won,3.39
+2026-12-12T17:00+00:00,random_back,"Ipswich v Newcastle (English Premier League, Sat 12 Dec 15:00)",Ipswich,back,3.8,lost,-10.0
+2026-12-12T17:00+00:00,underdog_lay,"Liverpool v Leeds (English Premier League, Sat 12 Dec 15:00)",The Draw,lay,4.1,lost,-10.0
+2026-12-12T17:00+00:00,random_back,"Liverpool v Leeds (English Premier League, Sat 12 Dec 15:00)",The Draw,back,4.0,won,28.5
+2026-12-12T17:00+00:00,underdog_lay,"Fulham v Brentford (English Premier League, Sat 12 Dec 15:00)",Fulham,lay,3.35,won,4.04
+2026-12-12T17:00+00:00,random_back,"Fulham v Brentford (English Premier League, Sat 12 Dec 15:00)",Brentford,back,2.36,won,12.92
+2026-12-12T17:00+00:00,underdog_lay,"Sheff Utd v Burnley (Championship, Sat 12 Dec 15:00)",The Draw,lay,4.2,won,2.97
+2026-12-12T17:00+00:00,random_back,"Sheff Utd v Burnley (Championship, Sat 12 Dec 15:00)",Burnley,back,4.4,lost,-10.0
+2026-12-12T17:15+00:00,underdog_lay,"Villarreal v Rayo Vallecano (La Liga, Sat 12 Dec 15:15)",The Draw,lay,4.5,won,2.71
+2026-12-12T17:15+00:00,random_back,"Villarreal v Rayo Vallecano (La Liga, Sat 12 Dec 15:15)",The Draw,back,4.3,lost,-10.0
+2026-12-12T18:15+00:00,underdog_lay,"Paris St-G v Paris FC (Ligue 1, Sat 12 Dec 16:15)",The Draw,lay,5.7,won,2.02
+2026-12-12T18:15+00:00,random_back,"Paris St-G v Paris FC (Ligue 1, Sat 12 Dec 16:15)",Paris St-G,back,1.45,won,4.27
+2026-12-12T19:00+00:00,underdog_lay,"Lecce v Sassuolo (Serie A, Sat 12 Dec 17:00)",The Draw,lay,3.6,won,3.65
+2026-12-12T19:00+00:00,random_back,"Lecce v Sassuolo (Serie A, Sat 12 Dec 17:00)",Lecce,back,2.78,lost,-10.0
+2026-12-12T19:30+00:00,underdog_lay,"Mgladbach v Eintracht Frankfurt (Bundesliga, Sat 12 Dec 17:30)",The Draw,lay,4.2,lost,-10.0
+2026-12-12T19:30+00:00,random_back,"Mgladbach v Eintracht Frankfurt (Bundesliga, Sat 12 Dec 17:30)",Eintracht Frankfurt,back,2.34,lost,-10.0
+2026-12-12T19:45+00:00,underdog_lay,"Man City v Chelsea (English Premier League, Sat 12 Dec 17:30)",The Draw,lay,5.1,lost,-10.0
+2026-12-12T19:45+00:00,random_back,"Man City v Chelsea (English Premier League, Sat 12 Dec 17:30)",The Draw,back,5.0,won,38.0
+2026-12-12T21:45+00:00,underdog_lay,"Nice v Lens (Ligue 1, Sat 12 Dec 19:45)",The Draw,lay,3.85,won,3.33
+2026-12-12T21:45+00:00,random_back,"Nice v Lens (Ligue 1, Sat 12 Dec 19:45)",The Draw,back,3.75,lost,-10.0
+2026-12-12T21:45+00:00,underdog_lay,"Le Havre v Le Mans (Ligue 1, Sat 12 Dec 19:45)",The Draw,lay,3.65,won,3.58
+2026-12-12T21:45+00:00,random_back,"Le Havre v Le Mans (Ligue 1, Sat 12 Dec 19:45)",Le Mans,back,2.64,lost,-10.0
+2026-12-12T21:45+00:00,underdog_lay,"Como v Bologna (Serie A, Sat 12 Dec 19:45)",The Draw,lay,4.3,won,2.88
+2026-12-12T21:45+00:00,random_back,"Como v Bologna (Serie A, Sat 12 Dec 19:45)",The Draw,back,4.2,lost,-10.0
+2026-12-13T13:45+00:00,underdog_lay,"Lazio v Roma (Serie A, Sun 13 Dec 11:30)",The Draw,lay,3.75,won,3.45
+2026-12-13T13:45+00:00,random_back,"Lazio v Roma (Serie A, Sun 13 Dec 11:30)",The Draw,back,3.7,lost,-10.0
+2026-12-13T15:00+00:00,underdog_lay,"Atletico Madrid v Valencia (La Liga, Sun 13 Dec 13:00)",The Draw,lay,5.9,lost,-10.0
+2026-12-13T15:00+00:00,random_back,"Atletico Madrid v Valencia (La Liga, Sun 13 Dec 13:00)",Valencia,back,10.5,lost,-10.0
+2026-12-13T16:00+00:00,underdog_lay,"Sunderland v Nottm Forest (English Premier League, Sun 13 Dec 14:00)",Sunderland,lay,3.45,won,3.88
+2026-12-13T16:00+00:00,random_back,"Sunderland v Nottm Forest (English Premier League, Sun 13 Dec 14:00)",The Draw,back,3.25,won,21.38
+2026-12-13T16:00+00:00,underdog_lay,"Lorient v Lille (Ligue 1, Sun 13 Dec 14:00)",The Draw,lay,3.35,won,4.04
+2026-12-13T16:00+00:00,random_back,"Lorient v Lille (Ligue 1, Sun 13 Dec 14:00)",The Draw,back,3.25,lost,-10.0
+2026-12-13T16:00+00:00,underdog_lay,"Brighton v Everton (English Premier League, Sun 13 Dec 14:00)",The Draw,lay,4.2,won,2.97
+2026-12-13T16:00+00:00,random_back,"Brighton v Everton (English Premier League, Sun 13 Dec 14:00)",Brighton,back,1.73,won,6.93
+2026-12-13T16:00+00:00,underdog_lay,"Arsenal v Bournemouth (English Premier League, Sun 13 Dec 14:00)",The Draw,lay,4.3,won,2.88
+2026-12-13T16:00+00:00,random_back,"Arsenal v Bournemouth (English Premier League, Sun 13 Dec 14:00)",The Draw,back,4.2,lost,-10.0
+2026-12-13T16:00+00:00,underdog_lay,"Lincoln v Norwich (Championship, Sun 13 Dec 14:00)",Lincoln,lay,3.55,won,3.73
+2026-12-13T16:00+00:00,random_back,"Lincoln v Norwich (Championship, Sun 13 Dec 14:00)",Lincoln,back,3.45,lost,-10.0
+2026-12-13T16:00+00:00,random_back,"Inter v Torino (Serie A, Sun 13 Dec 14:00)",The Draw,back,7.4,won,60.8
+2026-12-13T16:30+00:00,underdog_lay,"Mainz v Freiburg (Bundesliga, Sun 13 Dec 14:30)",The Draw,lay,3.8,won,3.39
+2026-12-13T16:30+00:00,random_back,"Mainz v Freiburg (Bundesliga, Sun 13 Dec 14:30)",Mainz,back,2.52,lost,-10.0
+2026-12-13T17:15+00:00,underdog_lay,"Deportivo v Athletic Bilbao (La Liga, Sun 13 Dec 15:15)",The Draw,lay,3.5,lost,-10.0
+2026-12-13T17:15+00:00,random_back,"Deportivo v Athletic Bilbao (La Liga, Sun 13 Dec 15:15)",Athletic Bilbao,back,2.32,lost,-10.0
+2026-12-13T18:30+00:00,underdog_lay,"Rennes v Monaco (Ligue 1, Sun 13 Dec 16:15)",The Draw,lay,3.85,won,3.33
+2026-12-13T18:30+00:00,random_back,"Rennes v Monaco (Ligue 1, Sun 13 Dec 16:15)",Rennes,back,2.54,won,14.63
+2026-12-13T18:30+00:00,underdog_lay,"Coventry v Aston Villa (English Premier League, Sun 13 Dec 16:30)",Coventry,lay,3.95,won,3.22
+2026-12-13T18:30+00:00,random_back,"Coventry v Aston Villa (English Premier League, Sun 13 Dec 16:30)",Aston Villa,back,2.0,won,9.5
+2026-12-13T18:30+00:00,underdog_lay,"Hoffenheim v Bayern Munich (Bundesliga, Sun 13 Dec 16:30)",Hoffenheim,lay,4.9,lost,-10.0
+2026-12-13T18:30+00:00,random_back,"Hoffenheim v Bayern Munich (Bundesliga, Sun 13 Dec 16:30)",Bayern Munich,back,1.67,lost,-10.0
+2026-12-13T19:00+00:00,underdog_lay,"Parma v Fiorentina (Serie A, Sun 13 Dec 17:00)",The Draw,lay,4.4,won,2.79
+2026-12-13T19:00+00:00,random_back,"Parma v Fiorentina (Serie A, Sun 13 Dec 17:00)",The Draw,back,4.3,lost,-10.0
+2026-12-13T20:30+00:00,underdog_lay,"Werder Bremen v Leverkusen (Bundesliga, Sun 13 Dec 18:30)",Werder Bremen,lay,3.9,won,3.28
+2026-12-13T20:30+00:00,random_back,"Werder Bremen v Leverkusen (Bundesliga, Sun 13 Dec 18:30)",Leverkusen,back,1.91,won,8.64
+2026-12-13T21:00+00:00,underdog_lay,"Crystal Palace v Man Utd (English Premier League, Sun 13 Dec 19:00)",Crystal Palace,lay,3.45,lost,-10.0
+2026-12-13T21:00+00:00,random_back,"Crystal Palace v Man Utd (English Premier League, Sun 13 Dec 19:00)",Crystal Palace,back,3.4,won,22.8
+2026-12-13T21:45+00:00,underdog_lay,"Napoli v AC Milan (Serie A, Sun 13 Dec 19:45)",AC Milan,lay,3.45,won,3.88
+2026-12-13T21:45+00:00,random_back,"Napoli v AC Milan (Serie A, Sun 13 Dec 19:45)",The Draw,back,3.5,won,23.75
+2026-12-13T21:45+00:00,underdog_lay,"Lyon v Marseille (Ligue 1, Sun 13 Dec 19:45)",Marseille,lay,3.45,lost,-10.0
+2026-12-13T21:45+00:00,random_back,"Lyon v Marseille (Ligue 1, Sun 13 Dec 19:45)",The Draw,back,3.8,lost,-10.0
+2026-12-13T22:00+00:00,random_back,"Real Madrid v Osasuna (La Liga, Sun 13 Dec 20:00)",Real Madrid,back,1.15,won,1.42
+2026-12-14T19:30+00:00,underdog_lay,"Atalanta v Genoa (Serie A, Mon 14 Dec 17:30)",The Draw,lay,4.2,won,2.97
+2026-12-14T19:30+00:00,random_back,"Atalanta v Genoa (Serie A, Mon 14 Dec 17:30)",Genoa,back,4.4,lost,-10.0
+2026-12-14T21:45+00:00,underdog_lay,"Juventus v AC Monza (Serie A, Mon 14 Dec 19:45)",The Draw,lay,5.2,won,2.26
+2026-12-14T21:45+00:00,random_back,"Juventus v AC Monza (Serie A, Mon 14 Dec 19:45)",The Draw,back,5.1,lost,-10.0
+2026-12-14T22:00+00:00,underdog_lay,"Hull v Tottenham (English Premier League, Mon 14 Dec 20:00)",The Draw,lay,4.1,won,3.06
+2026-12-14T22:00+00:00,random_back,"Hull v Tottenham (English Premier League, Mon 14 Dec 20:00)",Hull,back,4.9,won,37.05
+2026-12-14T22:00+00:00,underdog_lay,"Espanyol v Celta Vigo (La Liga, Mon 14 Dec 20:00)",The Draw,lay,3.35,lost,-10.0
+2026-12-14T22:00+00:00,random_back,"Espanyol v Celta Vigo (La Liga, Mon 14 Dec 20:00)",Espanyol,back,2.66,lost,-10.0
+2026-12-18T19:30+00:00,underdog_lay,"Frosinone v Lazio (Serie A, Fri 18 Dec 17:30)",The Draw,lay,4.3,won,2.88
+2026-12-18T19:30+00:00,random_back,"Frosinone v Lazio (Serie A, Fri 18 Dec 17:30)",Frosinone,back,2.8,lost,-10.0
+2026-12-18T21:30+00:00,random_back,"Bayern Munich v Werder Bremen (Bundesliga, Fri 18 Dec 19:30)",Werder Bremen,back,9.0,lost,-10.0
+2026-12-18T22:00+00:00,underdog_lay,"West Brom v Sheff Utd (Championship, Fri 18 Dec 20:00)",The Draw,lay,3.75,won,3.45
+2026-12-18T22:00+00:00,random_back,"West Brom v Sheff Utd (Championship, Fri 18 Dec 20:00)",The Draw,back,3.6,lost,-10.0
+2026-12-19T14:30+00:00,underdog_lay,"Brentford v Newcastle (English Premier League, Sat 19 Dec 12:30)",Newcastle,lay,3.95,lost,-10.0
+2026-12-19T14:30+00:00,random_back,"Brentford v Newcastle (English Premier League, Sat 19 Dec 12:30)",The Draw,back,4.0,lost,-10.0
+2026-12-19T14:30+00:00,underdog_lay,"Bristol City v Cardiff (Championship, Sat 19 Dec 12:30)",The Draw,lay,4.0,won,3.17
+2026-12-19T14:30+00:00,random_back,"Bristol City v Cardiff (Championship, Sat 19 Dec 12:30)",Cardiff,back,2.7,won,16.15
+2026-12-19T14:30+00:00,underdog_lay,"Watford v Bolton (Championship, Sat 19 Dec 12:30)",The Draw,lay,3.75,won,3.45
+2026-12-19T14:30+00:00,random_back,"Watford v Bolton (Championship, Sat 19 Dec 12:30)",The Draw,back,3.65,lost,-10.0
+2026-12-19T15:00+00:00,underdog_lay,"Sevilla v Racing Santander (La Liga, Sat 19 Dec 13:00)",The Draw,lay,5.2,won,2.26
+2026-12-19T15:00+00:00,random_back,"Sevilla v Racing Santander (La Liga, Sat 19 Dec 13:00)",Racing Santander,back,6.0,lost,-10.0
+2026-12-19T16:00+00:00,underdog_lay,"Sassuolo v Parma (Serie A, Sat 19 Dec 14:00)",The Draw,lay,3.9,won,3.28
+2026-12-19T16:00+00:00,random_back,"Sassuolo v Parma (Serie A, Sat 19 Dec 14:00)",Parma,back,4.4,lost,-10.0
+2026-12-19T16:30+00:00,underdog_lay,"Elversberg v Hamburger SV (Bundesliga, Sat 19 Dec 14:30)",Hamburger SV,lay,4.1,won,3.06
+2026-12-19T16:30+00:00,random_back,"Elversberg v Hamburger SV (Bundesliga, Sat 19 Dec 14:30)",Elversberg,back,1.91,lost,-10.0
+2026-12-19T16:30+00:00,underdog_lay,"Mainz v FC Koln (Bundesliga, Sat 19 Dec 14:30)",FC Koln,lay,4.3,won,2.88
+2026-12-19T16:30+00:00,random_back,"Mainz v FC Koln (Bundesliga, Sat 19 Dec 14:30)",Mainz,back,1.86,lost,-10.0
+2026-12-19T16:30+00:00,underdog_lay,"Augsburg v Paderborn (Bundesliga, Sat 19 Dec 14:30)",Paderborn,lay,4.8,won,2.5
+2026-12-19T16:30+00:00,random_back,"Augsburg v Paderborn (Bundesliga, Sat 19 Dec 14:30)",Augsburg,back,1.71,won,6.74
+2026-12-19T16:30+00:00,underdog_lay,"Leverkusen v Eintracht Frankfurt (Bundesliga, Sat 19 Dec 14:30)",The Draw,lay,5.9,won,1.94
+2026-12-19T16:30+00:00,random_back,"Leverkusen v Eintracht Frankfurt (Bundesliga, Sat 19 Dec 14:30)",Leverkusen,back,1.5,won,4.75
+2026-12-19T17:00+00:00,value_back,"Bournemouth v Coventry (English Premier League, Sat 19 Dec 15:00)",Coventry,back,7.8,lost,-10.0
+2026-12-19T17:00+00:00,underdog_lay,"Bournemouth v Coventry (English Premier League, Sat 19 Dec 15:00)",The Draw,lay,5.5,lost,-10.0
+2026-12-19T17:00+00:00,random_back,"Bournemouth v Coventry (English Premier League, Sat 19 Dec 15:00)",Coventry,back,8.8,lost,-10.0
+2026-12-19T17:15+00:00,value_back,"Man City v Hull (English Premier League, Sat 19 Dec 15:00)",Hull,back,13.5,lost,-10.0
+2026-12-19T17:15+00:00,underdog_lay,"Leeds v Fulham (English Premier League, Sat 19 Dec 15:00)",The Draw,lay,4.0,won,3.17
+2026-12-19T17:15+00:00,random_back,"Leeds v Fulham (English Premier League, Sat 19 Dec 15:00)",Leeds,back,1.83,won,7.89
+2026-12-19T17:15+00:00,random_back,"Man City v Hull (English Premier League, Sat 19 Dec 15:00)",The Draw,back,8.0,lost,-10.0
+2026-12-19T17:15+00:00,underdog_lay,"Valencia v Espanyol (La Liga, Sat 19 Dec 15:15)",The Draw,lay,3.5,won,3.8
+2026-12-19T17:15+00:00,random_back,"Valencia v Espanyol (La Liga, Sat 19 Dec 15:15)",Valencia,back,2.2,lost,-10.0
+2026-12-19T17:15+00:00,value_back,"Leeds v Fulham (English Premier League, Sat 19 Dec 15:00)",Fulham,back,4.9,lost,-10.0
+2026-12-19T19:15+00:00,underdog_lay,"AC Milan v Como (Serie A, Sat 19 Dec 17:00)",The Draw,lay,3.8,lost,-10.0
+2026-12-19T19:15+00:00,random_back,"AC Milan v Como (Serie A, Sat 19 Dec 17:00)",Como,back,2.72,lost,-10.0

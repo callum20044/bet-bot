@@ -1,0 +1,604 @@
+{
+"runs": 3037,
+"open": [
+{
+"bot": "underdog_lay",
+"market": "1.266571264",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 4.4,
+"match": "RB Leipzig v Dortmund (Bundesliga, Sat 19 Dec 17:30)",
+"start": "2026-12-19T17:30:00.000Z",
+"placed": "2026-12-13T17:30+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266571264",
+"sel": 58805,
+"pick": "The Draw",
+"side": "back",
+"price": 4.2,
+"match": "RB Leipzig v Dortmund (Bundesliga, Sat 19 Dec 17:30)",
+"start": "2026-12-19T17:30:00.000Z",
+"placed": "2026-12-13T17:30+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266572369",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 3.8,
+"match": "Osasuna v Villarreal (La Liga, Sat 19 Dec 17:30)",
+"start": "2026-12-19T17:30:00.000Z",
+"placed": "2026-12-13T20:00+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266572369",
+"sel": 28191,
+"pick": "Villarreal",
+"side": "back",
+"price": 2.44,
+"match": "Osasuna v Villarreal (La Liga, Sat 19 Dec 17:30)",
+"start": "2026-12-19T17:30:00.000Z",
+"placed": "2026-12-13T20:00+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266573849",
+"sel": 48224,
+"pick": "Tottenham",
+"side": "lay",
+"price": 3.9,
+"match": "Liverpool v Tottenham (English Premier League, Sat 19 Dec 17:30)",
+"start": "2026-12-19T17:30:00.000Z",
+"placed": "2026-12-13T20:45+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266573849",
+"sel": 56323,
+"pick": "Liverpool",
+"side": "back",
+"price": 2.02,
+"match": "Liverpool v Tottenham (English Premier League, Sat 19 Dec 17:30)",
+"start": "2026-12-19T17:30:00.000Z",
+"placed": "2026-12-13T20:45+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266573289",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 3.5,
+"match": "Sunderland v Crystal Palace (English Premier League, Sun 20 Dec 14:00)",
+"start": "2026-12-20T14:00:00.000Z",
+"placed": "2026-12-14T14:00+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266573289",
+"sel": 58805,
+"pick": "The Draw",
+"side": "back",
+"price": 3.45,
+"match": "Sunderland v Crystal Palace (English Premier League, Sun 20 Dec 14:00)",
+"start": "2026-12-20T14:00:00.000Z",
+"placed": "2026-12-14T14:00+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266574632",
+"sel": 44519,
+"pick": "Stuttgart",
+"side": "lay",
+"price": 3.7,
+"match": "Freiburg v Stuttgart (Bundesliga, Sun 20 Dec 14:30)",
+"start": "2026-12-20T14:30:00.000Z",
+"placed": "2026-12-14T14:30+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266574632",
+"sel": 44519,
+"pick": "Stuttgart",
+"side": "back",
+"price": 3.6,
+"match": "Freiburg v Stuttgart (Bundesliga, Sun 20 Dec 14:30)",
+"start": "2026-12-20T14:30:00.000Z",
+"placed": "2026-12-14T14:30+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266574129",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 3.45,
+"match": "Nottm Forest v Everton (English Premier League, Sun 20 Dec 14:00)",
+"start": "2026-12-20T14:00:00.000Z",
+"placed": "2026-12-14T15:00+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266574129",
+"sel": 39674645,
+"pick": "Nottm Forest",
+"side": "back",
+"price": 2.22,
+"match": "Nottm Forest v Everton (English Premier League, Sun 20 Dec 14:00)",
+"start": "2026-12-20T14:00:00.000Z",
+"placed": "2026-12-14T15:00+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266572708",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 3.4,
+"match": "Torino v Cagliari (Serie A, Sun 20 Dec 14:00)",
+"start": "2026-12-20T14:00:00.000Z",
+"placed": "2026-12-14T15:15+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266572708",
+"sel": 60297,
+"pick": "Cagliari",
+"side": "back",
+"price": 4.1,
+"match": "Torino v Cagliari (Serie A, Sun 20 Dec 14:00)",
+"start": "2026-12-20T14:00:00.000Z",
+"placed": "2026-12-14T15:15+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266571904",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 3.7,
+"match": "Roma v Juventus (Serie A, Sat 19 Dec 19:45)",
+"start": "2026-12-19T19:45:00.000Z",
+"placed": "2026-12-14T15:45+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266571904",
+"sel": 58805,
+"pick": "The Draw",
+"side": "back",
+"price": 3.6,
+"match": "Roma v Juventus (Serie A, Sat 19 Dec 19:45)",
+"start": "2026-12-19T19:45:00.000Z",
+"placed": "2026-12-14T15:45+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266573569",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 6.2,
+"match": "Brighton v Ipswich (English Premier League, Sun 20 Dec 14:00)",
+"start": "2026-12-20T14:00:00.000Z",
+"placed": "2026-12-14T16:30+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266573569",
+"sel": 18567,
+"pick": "Brighton",
+"side": "back",
+"price": 1.34,
+"match": "Brighton v Ipswich (English Premier League, Sun 20 Dec 14:00)",
+"start": "2026-12-20T14:00:00.000Z",
+"placed": "2026-12-14T16:30+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266574409",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 6.0,
+"match": "Arsenal v Man Utd (English Premier League, Sun 20 Dec 16:30)",
+"start": "2026-12-20T16:30:00.000Z",
+"placed": "2026-12-14T16:30+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266574409",
+"sel": 48351,
+"pick": "Man Utd",
+"side": "back",
+"price": 8.6,
+"match": "Arsenal v Man Utd (English Premier League, Sun 20 Dec 16:30)",
+"start": "2026-12-20T16:30:00.000Z",
+"placed": "2026-12-14T16:30+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266572580",
+"sel": 13659467,
+"pick": "AC Monza",
+"side": "lay",
+"price": 3.5,
+"match": "Venezia v AC Monza (Serie A, Sun 20 Dec 14:00)",
+"start": "2026-12-20T14:00:00.000Z",
+"placed": "2026-12-14T17:00+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266572580",
+"sel": 44504,
+"pick": "Venezia",
+"side": "back",
+"price": 2.3,
+"match": "Venezia v AC Monza (Serie A, Sun 20 Dec 14:00)",
+"start": "2026-12-20T14:00:00.000Z",
+"placed": "2026-12-14T17:00+00:00"
+},
+{
+"bot": "value_back",
+"market": "1.266573569",
+"sel": 48324,
+"pick": "Ipswich",
+"side": "back",
+"price": 10.5,
+"match": "Brighton v Ipswich (English Premier League, Sun 20 Dec 14:00)",
+"start": "2026-12-20T14:00:00.000Z",
+"placed": "2026-12-14T18:00+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266572452",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 3.45,
+"match": "Fiorentina v Bologna (Serie A, Sun 20 Dec 11:30)",
+"start": "2026-12-20T11:30:00.000Z",
+"placed": "2026-12-14T18:30+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266572452",
+"sel": 676467,
+"pick": "Fiorentina",
+"side": "back",
+"price": 2.38,
+"match": "Fiorentina v Bologna (Serie A, Sun 20 Dec 11:30)",
+"start": "2026-12-20T11:30:00.000Z",
+"placed": "2026-12-14T18:30+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266574931",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 4.1,
+"match": "Schalke 04 v Mgladbach (Bundesliga, Sun 20 Dec 18:30)",
+"start": "2026-12-20T18:30:00.000Z",
+"placed": "2026-12-14T18:30+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266574931",
+"sel": 84649,
+"pick": "Mgladbach",
+"side": "back",
+"price": 3.2,
+"match": "Schalke 04 v Mgladbach (Bundesliga, Sun 20 Dec 18:30)",
+"start": "2026-12-20T18:30:00.000Z",
+"placed": "2026-12-14T18:30+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266573989",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 3.35,
+"match": "Getafe v Levante (La Liga, Sun 20 Dec 17:30)",
+"start": "2026-12-20T17:30:00.000Z",
+"placed": "2026-12-14T19:45+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266573989",
+"sel": 248010,
+"pick": "Getafe",
+"side": "back",
+"price": 2.5,
+"match": "Getafe v Levante (La Liga, Sun 20 Dec 17:30)",
+"start": "2026-12-20T17:30:00.000Z",
+"placed": "2026-12-14T19:45+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266572964",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 4.1,
+"match": "Atalanta v Napoli (Serie A, Sun 20 Dec 19:45)",
+"start": "2026-12-20T19:45:00.000Z",
+"placed": "2026-12-14T19:45+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266572964",
+"sel": 58805,
+"pick": "The Draw",
+"side": "back",
+"price": 3.95,
+"match": "Atalanta v Napoli (Serie A, Sun 20 Dec 19:45)",
+"start": "2026-12-20T19:45:00.000Z",
+"placed": "2026-12-14T19:45+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266574760",
+"sel": 50347,
+"pick": "Union Berlin",
+"side": "lay",
+"price": 4.1,
+"match": "Union Berlin v Hoffenheim (Bundesliga, Sun 20 Dec 16:30)",
+"start": "2026-12-20T16:30:00.000Z",
+"placed": "2026-12-14T23:00+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266574760",
+"sel": 50347,
+"pick": "Union Berlin",
+"side": "back",
+"price": 3.95,
+"match": "Union Berlin v Hoffenheim (Bundesliga, Sun 20 Dec 16:30)",
+"start": "2026-12-20T16:30:00.000Z",
+"placed": "2026-12-14T23:00+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266574549",
+"sel": 63908,
+"pick": "Aston Villa",
+"side": "lay",
+"price": 3.7,
+"match": "Chelsea v Aston Villa (English Premier League, Mon 21 Dec 20:00)",
+"start": "2026-12-21T20:00:00.000Z",
+"placed": "2026-12-15T20:00+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266574549",
+"sel": 58805,
+"pick": "The Draw",
+"side": "back",
+"price": 3.95,
+"match": "Chelsea v Aston Villa (English Premier League, Mon 21 Dec 20:00)",
+"start": "2026-12-21T20:00:00.000Z",
+"placed": "2026-12-15T20:00+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266575116",
+"sel": 44507,
+"pick": "Betis",
+"side": "lay",
+"price": 3.85,
+"match": "Athletic Bilbao v Betis (La Liga, Mon 21 Dec 20:00)",
+"start": "2026-12-21T20:00:00.000Z",
+"placed": "2026-12-15T20:00+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266575116",
+"sel": 44507,
+"pick": "Betis",
+"side": "back",
+"price": 3.75,
+"match": "Athletic Bilbao v Betis (La Liga, Mon 21 Dec 20:00)",
+"start": "2026-12-21T20:00:00.000Z",
+"placed": "2026-12-15T20:00+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266572836",
+"sel": 215821,
+"pick": "Udinese",
+"side": "lay",
+"price": 3.85,
+"match": "Genoa v Udinese (Serie A, Sun 20 Dec 17:00)",
+"start": "2026-12-20T17:00:00.000Z",
+"placed": "2026-12-16T09:41+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266572836",
+"sel": 58805,
+"pick": "The Draw",
+"side": "back",
+"price": 3.2,
+"match": "Genoa v Udinese (Serie A, Sun 20 Dec 17:00)",
+"start": "2026-12-20T17:00:00.000Z",
+"placed": "2026-12-16T09:41+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266573429",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 3.8,
+"match": "Celta Vigo v Atletico Madrid (La Liga, Sun 20 Dec 15:15)",
+"start": "2026-12-20T15:15:00.000Z",
+"placed": "2026-12-16T12:45+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266573429",
+"sel": 52480965,
+"pick": "Atletico Madrid",
+"side": "back",
+"price": 1.93,
+"match": "Celta Vigo v Atletico Madrid (La Liga, Sun 20 Dec 15:15)",
+"start": "2026-12-20T15:15:00.000Z",
+"placed": "2026-12-16T12:45+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266574269",
+"sel": 58805,
+"pick": "The Draw",
+"side": "back",
+"price": 7.4,
+"match": "Deportivo v Real Madrid (La Liga, Sun 20 Dec 20:00)",
+"start": "2026-12-20T20:00:00.000Z",
+"placed": "2026-12-17T14:00+00:00"
+},
+{
+"bot": "value_back",
+"market": "1.266574409",
+"sel": 48351,
+"pick": "Man Utd",
+"side": "back",
+"price": 7.6,
+"match": "Arsenal v Man Utd (English Premier League, Sun 20 Dec 16:30)",
+"start": "2026-12-20T16:30:00.000Z",
+"placed": "2026-12-19T14:45+00:00"
+}
+],
+"done": {
+"1.266571264": [
+"underdog_lay",
+"random_back"
+],
+"1.266573849": [
+"underdog_lay",
+"random_back"
+],
+"1.266572369": [
+"underdog_lay",
+"random_back"
+],
+"1.266571904": [
+"underdog_lay",
+"random_back"
+],
+"1.266577777": [],
+"1.266572452": [
+"underdog_lay",
+"random_back"
+],
+"1.266812667": [],
+"1.266844945": [],
+"1.266845055": [],
+"1.266845186": [],
+"1.266573149": [],
+"1.266572708": [
+"underdog_lay",
+"random_back"
+],
+"1.266574129": [
+"underdog_lay",
+"random_back"
+],
+"1.266573289": [
+"underdog_lay",
+"random_back"
+],
+"1.266572580": [
+"underdog_lay",
+"random_back"
+],
+"1.266573569": [
+"underdog_lay",
+"random_back",
+"value_back"
+],
+"1.266850598": [],
+"1.266574632": [
+"underdog_lay",
+"random_back"
+],
+"1.266573429": [
+"underdog_lay",
+"random_back"
+],
+"1.266574409": [
+"underdog_lay",
+"random_back",
+"value_back"
+],
+"1.266574760": [
+"underdog_lay",
+"random_back"
+],
+"1.266572836": [
+"underdog_lay",
+"random_back"
+],
+"1.266573989": [
+"underdog_lay",
+"random_back"
+],
+"1.266573709": [],
+"1.266574931": [
+"underdog_lay",
+"random_back"
+],
+"1.266572964": [
+"underdog_lay",
+"random_back"
+],
+"1.266574269": [
+"random_back"
+],
+"1.266574549": [
+"underdog_lay",
+"random_back"
+],
+"1.266575116": [
+"underdog_lay",
+"random_back"
+]
+},
+"bot": {
+"value_back": {
+"n": 26,
+"won": 5,
+"pnl": 50.87,
+"risk": 260.0,
+"r": 5.0870000000000015,
+"r2": 184.103049
+},
+"underdog_lay": {
+"n": 52,
+"won": 37,
+"pnl": -33.4,
+"risk": 520.0,
+"r": -3.3399999999999994,
+"r2": 18.772648
+},
+"random_back": {
+"n": 56,
+"won": 19,
+"pnl": -25.64,
+"risk": 560.0,
+"r": -2.564000000000001,
+"r2": 139.04498800000002
+}
+},
+"note": "",
+"pin_age": 285,
+"v": 2,
+"since": "2026-12-08T20:30+00:00",
+"done_cleared_9dec": true
+}
