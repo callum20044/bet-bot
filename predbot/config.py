@@ -327,7 +327,10 @@ SHARP_SOCCER = dict(enabled=True, max_open=20, sd_series=("KXEPLSPREAD", "KXUCLS
 # own prices lost. ESPN is fetched fresh each scan and says whether a game has started, so: pre-match only.
 # 43. Totals: 'Over N points/goals' vs the bookmaker's over/under line (bell curve; hockey Poisson).
 #     sd = typical scatter of the final total around the line.
-ESPN_TOTAL = dict(enabled=True, max_open=20, sd={"NBA": 18.0, "NFL": 13.5, "NCAAF": 17.0, "NCAAMB": 15.0, "NHL": None},
+#     21 Dec: switched OFF by hand - 71 bets, -$66 after fees (-19p per $1), lost in every sport (NHL -9p, college
+#     basketball -12p, college football and NBA lost every bet) and -$71 this week alone. Turning the bookmaker's line
+#     into a price for a different Kalshi line is a model disagreeing with the market - the market keeps winning.
+ESPN_TOTAL = dict(enabled=False, max_open=20, sd={"NBA": 18.0, "NFL": 13.5, "NCAAF": 17.0, "NCAAMB": 15.0, "NHL": None},
                   price_min=0.10, price_max=0.90, min_edge=0.05, max_disagree=0.10,
                   min_hours_to_close=3.5, max_hours_to_close=48, min_minutes_to_start=30, max_per_game=2)
 # 44. College spreads: 'X wins by over N points' vs the bookmaker's point spread (NFL/NBA = sharp_spread's job).
@@ -349,6 +352,15 @@ ESPN_ML = dict(enabled=True, max_open=20, leagues=("NCAAF", "NCAAMB", "NHL"),
 ESPN_SOCCER_TOTAL = dict(enabled=True, max_open=20,
                          price_min=0.10, price_max=0.90, min_edge=0.05, max_disagree=0.10,
                          min_hours_to_close=4.5, max_hours_to_close=48, min_minutes_to_start=30, max_per_game=2)
+
+# ----- 47: added 21 Dec (weekly review) -----
+# 47. One-winner arbitrage: in an event Kalshi flags 'mutually_exclusive' (at most one outcome comes true), if the
+#     YES bids of some candidates add up to more than $1, NO on each of them pays at least $(k-1) whatever happens -
+#     a locked-in profit after fees (see arb.find_exclusive). The arb bot only does this for complete sets it can
+#     check itself; this trusts Kalshi's flag, so events with quiet extra candidates count too. Why: the structural
+#     bots are the only clean records (arb +$33 on 24 bets, cross_arb, overround +$13) while every model-priced
+#     bot added since November has lost. max_legs keeps one basket from eating the open-bet limit.
+EXCLUSIVE_ARB = dict(enabled=True, max_open=20, stake=20.00, min_profit_per_set=0.01, max_legs=6, max_lookups=15)
 
 # 10. Weather: Kalshi daily high-temperature markets vs the official US forecast (weather.gov).
 #    The forecast high is treated as the centre of a bell curve; sigma is how far off forecasts
@@ -390,6 +402,7 @@ STRATEGY_CONFIG = {
     "cross_arb": "CROSS_ARB", "sharp_soccer": "SHARP_SOCCER",
     "espn_total": "ESPN_TOTAL", "espn_spread": "ESPN_SPREAD", "espn_moneyline": "ESPN_ML",
     "espn_soccer_total": "ESPN_SOCCER_TOTAL",
+    "exclusive_arb": "EXCLUSIVE_ARB",
 }
 
 

@@ -117,6 +117,10 @@ def step(source, broker, verbose=True):
     placed = 0
     from . import arb
     baskets = (arb.find(tradable, markets) if config.ARB["enabled"] else []) + arb.find_cross(tradable, markets)
+    try:      # (21 Dec) exclusive_arb: NO baskets on Kalshi-flagged one-winner events whose YES bids add to > $1
+        baskets += arb.find_exclusive(tradable, source, broker)
+    except Exception as e:
+        print(f"  ! exclusive_arb: {e}")
     if baskets:
         for b in baskets:
             strat = getattr(b, "strategy", "arb")      # (23 Nov) cross_arb baskets: spread vs win markets

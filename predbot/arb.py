@@ -164,3 +164,53 @@ def find_cross(markets, all_markets=None):
             good.append(b)
     good.sort(key=lambda b: -b.profit(b.n))
     return good
+
+
+# ---------- (21 Dec) one-winner events: NO on every overpriced candidate ----------
+
+def find_exclusive(markets, source, broker):
+    """exclusive_arb: events Kalshi itself flags 'mutually_exclusive' (at most one outcome can come true - an
+    election, an award, 'who will win', a final-score grid) where the YES bids of the liquid candidates add up to
+    MORE than $1. Buying NO on k of them pays at least $(k-1) whatever happens (at most one of them can win), so
+    the basket's profit is locked in: sum of (1 - NO ask) - $1 - fees. The arb bot only does this for complete
+    sets it can verify itself (a game's home/away/tie, or a full temperature ladder); this one trusts Kalshi's
+    one-winner flag, so it also works when the event has quiet candidates we can't trade (they don't need to be
+    in the basket). Picks the k candidates that add most (cheapest NOs first) and keeps the k with the biggest
+    locked profit. 'Over X' ladders (several can all come true) are never used, even if flagged.
+    Structural, like arb / cross_arb / overround - the only bots with clean records - not a model."""
+    c = config.EXCLUSIVE_ARB
+    if not c["enabled"] or not hasattr(source, "get_event"):
+        return []
+    from .overround import is_exclusive
+    by_event = {}
+    for m in markets:
+        by_event.setdefault(m.event_ticker, []).append(m)
+    budget, out, checked = [c["max_lookups"]], [], []
+    for ev, ms in by_event.items():
+        if len(ms) < 2 or all((m.raw or {}).get("strike_type") in ("greater", "less") for m in ms):
+            continue
+        # real two-sided NO prices only: an empty book shows YES bid 0 / ask $1 (NO ask $1) - worth nothing here
+        legs = sorted([m for m in ms if m.no_ask is not None and 0.01 < m.no_ask < 0.99 and (m.yes_bid or 0) > 0
+                       and (m.raw or {}).get("strike_type") not in ("greater", "less")], key=lambda m: m.no_ask)
+        if len(legs) < 2 or sum(1 - m.no_ask for m in legs[:c["max_legs"]]) <= 1.0:
+            continue
+        flag = is_exclusive(source, broker, ev, budget)
+        checked.append((ev, flag))
+        if not flag:
+            continue
+        best = None
+        for k in range(2, min(len(legs), c["max_legs"]) + 1):
+            chosen = legs[:k]
+            b = Basket([(m, "no", m.no_ask) for m in chosen], float(k - 1), "exclusive",
+                       f"{k} of {len(ms)} one-winner outcomes have YES bids adding to "
+                       f"{sum(1 - m.no_ask for m in chosen)*100:.0f}c > $1: NO on all {k} pays at least ${k-1}")
+            n = min(config.MAX_CONTRACTS, max(1, math.floor(c["stake"] / max(b.cost_per_set(), 0.01))))
+            if b.profit(n) / n >= c["min_profit_per_set"] and (best is None or b.profit(n) > best.profit(best.n)):
+                b.n, b.strategy = n, "exclusive_arb"
+                best = b
+        if best:
+            out.append(best)
+    out.sort(key=lambda b: -b.profit(b.n))
+    print(f"  exclusive_arb: {len(checked)} events with YES bids over $1 "
+          f"({sum(1 for _, f in checked if f)} flagged one-winner) -> {len(out)} baskets")
+    return out
