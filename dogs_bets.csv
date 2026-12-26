@@ -1,0 +1,1417 @@
+settled,bot,race,horse,side,price,result,pnl_gbp
+2026-12-10T12:30+00:00,steamer_back,Sheffield 12:09,4. Priceless Juliet,back,2.66,lost,-10.0
+2026-12-10T12:30+00:00,random_back,Sheffield 12:09,6. Tumbledown,back,6.6,lost,-10.0
+2026-12-10T12:37+00:00,steamer_back,Nottingham 12:31,4. Juicy Fruity,back,2.14,lost,-10.0
+2026-12-10T12:37+00:00,random_back,Nottingham 12:31,4. Juicy Fruity,back,2.14,lost,-10.0
+2026-12-10T12:45+00:00,random_back,Kinsley 12:37,3. Cotswold Milady,back,8.2,lost,-10.0
+2026-12-10T13:00+00:00,random_back,Kinsley 12:53,6. Monbeg Shark,back,5.8,lost,-10.0
+2026-12-10T13:30+00:00,random_back,Nottingham 13:06,4. Klassical Davy,back,9.2,lost,-10.0
+2026-12-10T13:30+00:00,drifter_lay,Kinsley 13:11,2. Caulry Ella,lay,8.4,won,1.28
+2026-12-10T13:30+00:00,random_back,Kinsley 13:11,1. Grumpy Adagio,back,3.3,lost,-10.0
+2026-12-10T13:36+00:00,random_back,Sheffield 13:31,3. Thee Quiet Man,back,5.8,lost,-10.0
+2026-12-10T13:45+00:00,drifter_lay,Nottingham 13:36,1. Swift Olivia,lay,8.6,won,1.25
+2026-12-10T13:45+00:00,random_back,Nottingham 13:36,2. Sharben Umbreon,back,7.0,lost,-10.0
+2026-12-10T13:50+00:00,random_back,Sheffield 13:46,6. Nellies Charm,back,5.3,lost,-10.0
+2026-12-10T14:00+00:00,random_back,Nottingham 13:52,3. Newinn Rosie,back,4.0,won,28.5
+2026-12-10T14:08+00:00,random_back,Sheffield 14:04,1. Wellfield Kismet,back,8.2,won,68.4
+2026-12-10T14:15+00:00,random_back,Nottingham 14:09,2. Emers Bluejay,back,6.6,lost,-10.0
+2026-12-10T14:30+00:00,random_back,Central Park 14:23,2. Insane Partner,back,3.15,lost,-10.0
+2026-12-10T14:39+00:00,steamer_back,Towcester 14:36,5. Homebound Blanko,back,6.6,lost,-10.0
+2026-12-10T14:39+00:00,random_back,Towcester 14:36,1. Blue Sparta,back,16.5,lost,-10.0
+2026-12-10T14:45+00:00,random_back,Central Park 14:41,3. Roseville Icon,back,4.2,lost,-10.0
+2026-12-10T14:53+00:00,random_back,Dunstall Park 14:48,3. Listen Angie,back,6.0,lost,-10.0
+2026-12-10T15:00+00:00,random_back,Towcester 14:54,1. Romeo Martin,back,4.9,lost,-10.0
+2026-12-10T15:15+00:00,random_back,Dunstall Park 15:07,6. Lynnia Maisie,back,6.8,lost,-10.0
+2026-12-10T15:15+00:00,drifter_lay,Dunstall Park 15:07,5. Bluntys Blue Eye,lay,8.2,won,1.32
+2026-12-10T15:23+00:00,random_back,Central Park 15:19,5. Millroad Soda,back,10.0,lost,-10.0
+2026-12-10T15:30+00:00,random_back,Dunstall Park 15:26,1. Southfield Ace,back,3.6,won,24.7
+2026-12-10T15:34+00:00,random_back,Towcester 15:32,1. Boherash Jani,back,6.0,lost,-10.0
+2026-12-10T15:45+00:00,random_back,Central Park 15:38,6. Hazelwood Mandy,back,5.1,lost,-10.0
+2026-12-10T15:54+00:00,random_back,Towcester 15:51,3. Trapstyle Mayer,back,5.3,lost,-10.0
+2026-12-10T16:08+00:00,random_back,Dunstall Park 16:03,3. Brosna Wood,back,2.64,won,15.58
+2026-12-10T16:19+00:00,drifter_lay,Central Park 16:16,2. Frenchfort Queen,lay,7.2,won,1.53
+2026-12-10T16:19+00:00,random_back,Central Park 16:16,3. Rushmoor Rosie,back,5.0,lost,-10.0
+2026-12-10T16:30+00:00,steamer_back,Dunstall Park 16:22,4. Aldean Spice,back,3.45,won,23.27
+2026-12-10T16:30+00:00,random_back,Dunstall Park 16:22,1. Outa The Clouds,back,2.54,lost,-10.0
+2026-12-10T16:38+00:00,random_back,Central Park 16:34,1. Hollyoak Taylor,back,2.94,lost,-10.0
+2026-12-10T16:45+00:00,random_back,Dunstall Park 16:41,5. Keplar Danzig,back,9.2,lost,-10.0
+2026-12-10T16:50+00:00,random_back,Towcester 16:47,3. Melbury Galaxy,back,3.75,lost,-10.0
+2026-12-10T17:00+00:00,random_back,Central Park 16:53,4. King Wilson,back,3.0,lost,-10.0
+2026-12-10T17:09+00:00,random_back,Towcester 17:06,1. Lady Wiva Jewel,back,7.0,lost,-10.0
+2026-12-10T17:09+00:00,steamer_back,Towcester 17:06,4. Miss Fire,back,2.88,lost,-10.0
+2026-12-10T17:09+00:00,longshot_lay,Towcester 17:06,6. Tolpuddleduchess,lay,30.0,won,0.33
+2026-12-10T17:24+00:00,random_back,Dunstall Park 17:18,1. Goulane Vegas,back,2.22,lost,-10.0
+2026-12-10T17:30+00:00,random_back,Towcester 17:24,4. Conroy,back,7.4,lost,-10.0
+2026-12-10T17:45+00:00,random_back,Dunstall Park 17:37,6. Lemon Rogue,back,9.2,lost,-10.0
+2026-12-10T17:53+00:00,random_back,Central Park 17:49,2. Foxwood Zach,back,2.46,lost,-10.0
+2026-12-10T18:15+00:00,longshot_lay,Dunstall Park 17:56,3. Longrange Comet,lay,21.0,won,0.47
+2026-12-10T18:15+00:00,random_back,Dunstall Park 17:56,3. Longrange Comet,back,20.0,lost,-10.0
+2026-12-10T18:31+00:00,drifter_lay,Hove 18:26,4. Lemon Cliff,lay,6.4,won,1.76
+2026-12-10T18:31+00:00,random_back,Hove 18:26,4. Lemon Cliff,back,5.8,lost,-10.0
+2026-12-10T18:35+00:00,drifter_lay,Monmore 18:31,6. Jacktavern Coco,lay,5.4,won,2.16
+2026-12-10T18:35+00:00,random_back,Monmore 18:31,2. Starmount Flash,back,8.6,lost,-10.0
+2026-12-10T18:54+00:00,random_back,Valley 18:46,3. Baggios Bliss,back,2.22,won,11.59
+2026-12-10T19:00+00:00,random_back,Monmore 18:48,1. Aero Crumpet,back,4.0,lost,-10.0
+2026-12-10T19:09+00:00,random_back,Valley 19:04,4. Hawkfield Irish,back,12.5,lost,-10.0
+2026-12-10T19:15+00:00,random_back,Newcastle 19:11,6. Blacklisted,back,3.3,lost,-10.0
+2026-12-10T19:21+00:00,drifter_lay,Hove 19:16,6. Kerrs Apex,lay,8.2,won,1.32
+2026-12-10T19:21+00:00,random_back,Hove 19:16,2. Saw Blaze,back,3.4,lost,-10.0
+2026-12-10T19:30+00:00,random_back,Monmore 19:22,6. Titanium Annie,back,2.96,won,18.62
+2026-12-10T19:30+00:00,drifter_lay,Valley 19:24,2. Ohtherejet,lay,5.5,won,2.11
+2026-12-10T19:30+00:00,random_back,Valley 19:24,2. Ohtherejet,back,5.3,lost,-10.0
+2026-12-10T19:38+00:00,random_back,Hove 19:33,2. Ela Sniper,back,5.6,lost,-10.0
+2026-12-10T19:46+00:00,random_back,Monmore 19:39,5. Downmexicoway,back,5.7,lost,-10.0
+2026-12-10T19:46+00:00,longshot_lay,Monmore 19:39,1. Bounceback Bucks,lay,28.0,won,0.35
+2026-12-10T19:53+00:00,random_back,Hove 19:49,1. Yougo Freddie,back,5.9,won,46.55
+2026-12-10T20:00+00:00,random_back,Monmore 19:56,3. Whisky Elsa,back,12.0,lost,-10.0
+2026-12-10T20:15+00:00,random_back,Hove 20:07,2. Ghost Mode,back,9.0,lost,-10.0
+2026-12-10T20:22+00:00,random_back,Valley 20:16,4. Ashway Joe,back,1.7,won,6.65
+2026-12-10T20:23+00:00,longshot_lay,Newcastle 20:19,6. Shadow Oftherock,lay,29.0,won,0.34
+2026-12-10T20:23+00:00,random_back,Newcastle 20:19,4. Aayamza Shazza,back,7.6,lost,-10.0
+2026-12-10T20:30+00:00,random_back,Hove 20:24,1. Spot On Bud,back,14.0,lost,-10.0
+2026-12-10T20:38+00:00,random_back,Newcastle 20:36,6. Keplar Saxon,back,18.0,lost,-10.0
+2026-12-10T20:45+00:00,random_back,Valley 20:34,6. Ashway Blastoff,back,2.48,lost,-10.0
+2026-12-10T20:47+00:00,random_back,Hove 20:41,4. Ambiguous,back,6.0,lost,-10.0
+2026-12-10T20:51+00:00,random_back,Monmore 20:47,6. Droopys Vanity,back,3.1,lost,-10.0
+2026-12-10T21:00+00:00,random_back,Valley 20:52,6. Swift Kadesha,back,2.74,won,16.53
+2026-12-10T21:00+00:00,random_back,Newcastle 20:54,1. Sure Exile,back,9.4,lost,-10.0
+2026-12-10T21:07+00:00,random_back,Monmore 21:04,6. Lukey Bee,back,2.04,lost,-10.0
+2026-12-10T21:15+00:00,random_back,Valley 21:09,5. Affleck Salsabil,back,2.06,won,10.07
+2026-12-10T21:15+00:00,random_back,Newcastle 21:11,3. Kilmore Cash,back,6.6,lost,-10.0
+2026-12-10T21:30+00:00,random_back,Monmore 21:23,1. Slick Sabre,back,1.84,won,7.98
+2026-12-10T21:30+00:00,longshot_lay,Monmore 21:23,2. Rinn Soileir,lay,23.0,won,0.43
+2026-12-10T21:49+00:00,longshot_lay,Newcastle 21:46,2. Droopys Trade,lay,42.0,won,0.23
+2026-12-10T21:49+00:00,random_back,Newcastle 21:46,5. Ballycian Boy,back,15.0,lost,-10.0
+2026-12-11T10:36+00:00,random_back,Harlow 10:32,6. Ferndale Kit,back,6.4,lost,-10.0
+2026-12-11T10:50+00:00,random_back,Harlow 10:48,4. Moaning Tank,back,4.5,lost,-10.0
+2026-12-11T11:04+00:00,random_back,Hove 11:01,5. Adalida,back,3.7,lost,-10.0
+2026-12-11T11:06+00:00,random_back,Harlow 11:04,4. Rathmeehan Judi,back,4.3,lost,-10.0
+2026-12-11T11:12+00:00,random_back,Central Park 11:09,4. Hollyhill Ivy,back,2.96,lost,-10.0
+2026-12-11T11:12+00:00,longshot_lay,Central Park 11:09,6. Renaes Baby,lay,25.0,won,0.4
+2026-12-11T11:31+00:00,steamer_back,Central Park 11:27,2. Harlequin Python,back,4.4,lost,-10.0
+2026-12-11T11:31+00:00,random_back,Central Park 11:27,6. Aghaburren Pete,back,4.2,lost,-10.0
+2026-12-11T11:37+00:00,random_back,Hove 11:34,3. Close To You,back,12.5,won,109.25
+2026-12-11T12:00+00:00,random_back,Hove 11:52,2. Irrelevent,back,4.2,lost,-10.0
+2026-12-11T12:00+00:00,random_back,Harlow 11:54,3. Old Bed Forrest,back,6.4,lost,-10.0
+2026-12-11T12:04+00:00,random_back,Central Park 12:01,3. Beach Body,back,10.5,lost,-10.0
+2026-12-11T12:15+00:00,drifter_lay,Hove 12:09,3. Epic Holly,lay,8.0,won,1.36
+2026-12-11T12:15+00:00,random_back,Hove 12:09,2. Newinn Ginger,back,3.4,lost,-10.0
+2026-12-11T12:20+00:00,longshot_lay,Central Park 12:18,6. Airlie Nambucca,lay,21.0,won,0.47
+2026-12-11T12:20+00:00,random_back,Central Park 12:18,2. Barnfield Honey,back,4.8,won,36.1
+2026-12-11T12:32+00:00,random_back,Hove 12:26,2. Annie Eva Afta,back,9.0,lost,-10.0
+2026-12-11T12:37+00:00,drifter_lay,Central Park 12:34,4. Oioi Dannyboy,lay,7.2,won,1.53
+2026-12-11T12:46+00:00,random_back,Hove 12:42,5. Real Diamond,back,3.4,lost,-10.0
+2026-12-11T12:48+00:00,random_back,Harlow 12:46,6. For Noreen,back,3.2,lost,-10.0
+2026-12-11T13:15+00:00,random_back,Central Park 13:08,6. Swift What,back,4.5,lost,-10.0
+2026-12-11T13:15+00:00,steamer_back,Central Park 13:08,2. Devonshire Lady,back,2.56,lost,-10.0
+2026-12-11T13:15+00:00,longshot_lay,Central Park 13:08,1. Beach Bar,lay,23.0,won,0.43
+2026-12-11T13:19+00:00,random_back,Hove 13:17,6. Airlie Coogee,back,5.3,won,40.85
+2026-12-11T13:23+00:00,drifter_lay,Harlow 13:19,5. Smiling Ollie,lay,5.9,won,1.94
+2026-12-11T13:23+00:00,random_back,Harlow 13:19,3. Salems Ouzo,back,4.3,won,31.35
+2026-12-11T13:30+00:00,random_back,Central Park 13:26,3. Samrose Jet,back,5.6,won,43.7
+2026-12-11T13:45+00:00,drifter_lay,Hove 13:33,2. Downsman Bowler,lay,7.8,won,1.4
+2026-12-11T13:45+00:00,random_back,Hove 13:33,1. Sheer Haze,back,5.4,won,41.8
+2026-12-11T13:46+00:00,random_back,Central Park 13:42,3. Hollyoak Pablo,back,7.2,lost,-10.0
+2026-12-11T13:54+00:00,random_back,Hove 13:51,2. Okie Cokie,back,8.6,lost,-10.0
+2026-12-11T14:00+00:00,drifter_lay,Harlow 13:54,6. Double Errill,lay,5.1,won,2.32
+2026-12-11T14:00+00:00,random_back,Harlow 13:54,3. Ballybrennan Tim,back,4.7,won,35.15
+2026-12-11T14:15+00:00,random_back,Hove 14:07,4. Kevinsfort Away,back,5.1,lost,-10.0
+2026-12-11T14:15+00:00,random_back,Harlow 14:11,6. Sine Nomine,back,5.9,lost,-10.0
+2026-12-11T14:30+00:00,random_back,Towcester 14:23,3. Ballymac Ventry,back,3.0,lost,-10.0
+2026-12-11T14:45+00:00,random_back,Star Pelaw 14:26,1. Hi Tyson,back,2.7,lost,-10.0
+2026-12-11T14:51+00:00,random_back,Kinsley 14:48,3. Hazelgrove Pixie,back,5.1,lost,-10.0
+2026-12-11T15:00+00:00,drifter_lay,Newcastle 14:54,2. Ridgedale Rob,lay,7.4,won,1.48
+2026-12-11T15:00+00:00,random_back,Newcastle 14:54,6. A Bit Of Megan,back,3.85,lost,-10.0
+2026-12-11T15:03+00:00,steamer_back,Towcester 15:01,5. Under The Bridge,back,3.95,lost,-10.0
+2026-12-11T15:03+00:00,random_back,Towcester 15:01,3. Fabulous Livia,back,7.4,lost,-10.0
+2026-12-11T15:15+00:00,random_back,Star Pelaw 15:03,5. Affane Fox,back,2.48,lost,-10.0
+2026-12-11T15:15+00:00,random_back,Kinsley 15:07,6. Me Birthday,back,3.4,won,22.8
+2026-12-11T15:22+00:00,random_back,Towcester 15:19,2. Rallying Echo,back,20.0,lost,-10.0
+2026-12-11T15:33+00:00,random_back,Star Pelaw 15:22,4. Skilmafilly,back,3.15,won,20.43
+2026-12-11T15:35+00:00,random_back,Newcastle 15:32,2. Greenhill Jazz,back,3.9,won,27.55
+2026-12-11T15:54+00:00,random_back,Newcastle 15:51,5. Blackhouse Peggy,back,5.3,lost,-10.0
+2026-12-11T16:08+00:00,random_back,Kinsley 16:03,4. Conlig Annie,back,3.05,lost,-10.0
+2026-12-11T16:30+00:00,random_back,Towcester 16:16,3. Hisroyalhighness,back,3.9,won,27.55
+2026-12-11T16:30+00:00,random_back,Star Pelaw 16:18,1. Famous Girl,back,8.4,lost,-10.0
+2026-12-11T16:45+00:00,random_back,Towcester 16:34,4. Ballymac Debdeb,back,2.96,lost,-10.0
+2026-12-11T16:45+00:00,drifter_lay,Star Pelaw 16:37,1. Bollinger Boy,lay,6.8,lost,-10.0
+2026-12-11T16:45+00:00,random_back,Star Pelaw 16:37,1. Bollinger Boy,back,6.4,won,51.3
+2026-12-11T16:45+00:00,random_back,Kinsley 16:41,4. Betweenthe Lines,back,9.0,lost,-10.0
+2026-12-11T16:49+00:00,random_back,Newcastle 16:47,3. Abit Of Silly,back,11.0,lost,-10.0
+2026-12-11T17:06+00:00,random_back,Towcester 16:53,5. Bambis Miss,back,8.8,lost,-10.0
+2026-12-11T17:21+00:00,random_back,Kinsley 17:18,3. Real Queen,back,4.2,lost,-10.0
+2026-12-11T17:35+00:00,random_back,Newcastle 17:24,1. Blackhouseharley,back,6.2,lost,-10.0
+2026-12-11T17:45+00:00,drifter_lay,Kinsley 17:37,3. Hazelgrove Vixen,lay,4.4,lost,-10.0
+2026-12-11T17:45+00:00,random_back,Kinsley 17:37,4. Hazelgrove Siren,back,5.0,lost,-10.0
+2026-12-11T18:07+00:00,random_back,Newcastle 18:02,3. Stormy Kira,back,6.2,lost,-10.0
+2026-12-11T18:09+00:00,random_back,Towcester 17:49,4. Creative Way,back,9.4,lost,-10.0
+2026-12-11T18:09+00:00,random_back,Harlow 17:51,1. Jumbos Mia,back,3.35,won,22.32
+2026-12-11T18:30+00:00,random_back,Sunderland 18:23,2. Charlies Maddie,back,2.08,won,10.26
+2026-12-11T18:36+00:00,random_back,Romford 18:33,3. Toneitdown,back,3.75,lost,-10.0
+2026-12-11T18:45+00:00,random_back,Sheffield 18:38,6. Brinkleys Louis,back,19.0,lost,-10.0
+2026-12-11T18:48+00:00,random_back,Harlow 18:46,6. Headford Oisin,back,18.5,lost,-10.0
+2026-12-11T18:51+00:00,drifter_lay,Dunstall Park 18:48,1. Crokers Eimear,lay,8.4,won,1.28
+2026-12-11T18:51+00:00,random_back,Dunstall Park 18:48,2. Gwyn Rocky,back,12.0,lost,-10.0
+2026-12-11T19:00+00:00,random_back,Romford 18:53,4. Snoopys Opal,back,5.8,lost,-10.0
+2026-12-11T19:07+00:00,random_back,Harlow 19:04,4. Joyces Sadie,back,10.0,won,85.5
+2026-12-11T19:30+00:00,random_back,Sunderland 19:23,1. Betsys Hope,back,2.62,lost,-10.0
+2026-12-11T19:30+00:00,random_back,Harlow 19:24,2. Islas Prince,back,9.2,lost,-10.0
+2026-12-11T19:45+00:00,random_back,Romford 19:33,6. Rapido Rosin,back,6.4,lost,-10.0
+2026-12-11T19:51+00:00,random_back,Dunstall Park 19:48,6. Moulton Gracie,back,6.2,lost,-10.0
+2026-12-11T20:00+00:00,random_back,Romford 19:53,2. Zenith Impact,back,6.4,lost,-10.0
+2026-12-11T20:12+00:00,drifter_lay,Dunstall Park 20:08,1. Mercia Anglo,lay,6.2,won,1.83
+2026-12-11T20:12+00:00,random_back,Dunstall Park 20:08,2. Deelish Chase,back,5.0,won,38.0
+2026-12-11T20:20+00:00,random_back,Harlow 20:16,5. Meenagh Memphis,back,4.6,lost,-10.0
+2026-12-11T20:38+00:00,drifter_lay,Harlow 20:34,1. Battle Pat,lay,8.2,won,1.32
+2026-12-11T20:38+00:00,random_back,Harlow 20:34,5. Tis The Time,back,7.6,won,62.7
+2026-12-11T20:45+00:00,longshot_lay,Sheffield 20:38,4. Arrigle Grange,lay,23.0,won,0.43
+2026-12-11T20:45+00:00,random_back,Sheffield 20:38,2. Glenhead Grace,back,10.5,lost,-10.0
+2026-12-11T20:53+00:00,random_back,Dunstall Park 20:48,5. Bear To Dream,back,14.0,lost,-10.0
+2026-12-11T21:00+00:00,random_back,Harlow 20:52,3. Jura Go Bucko,back,3.55,lost,-10.0
+2026-12-11T21:15+00:00,random_back,Dunstall Park 21:08,6. Mister Baileys,back,2.98,lost,-10.0
+2026-12-11T21:15+00:00,drifter_lay,Dunstall Park 21:08,5. Bower Lioness,lay,6.4,lost,-10.0
+2026-12-11T21:15+00:00,random_back,Harlow 21:09,4. Jumbos Meadow,back,6.0,lost,-10.0
+2026-12-11T21:22+00:00,random_back,Sheffield 21:18,1. Glenrock Pat,back,3.25,lost,-10.0
+2026-12-11T21:30+00:00,drifter_lay,Sunderland 21:23,2. Rios Mags,lay,8.4,won,1.28
+2026-12-11T21:30+00:00,random_back,Sunderland 21:23,2. Rios Mags,back,7.8,lost,-10.0
+2026-12-11T21:51+00:00,random_back,Romford 21:33,3. Aayamza Legend,back,7.4,lost,-10.0
+2026-12-11T21:52+00:00,random_back,Dunstall Park 21:48,6. Seomra Ophelia,back,4.1,lost,-10.0
+2026-12-11T22:05+00:00,random_back,Romford 21:53,2. Swift Jasper,back,6.2,won,49.4
+2026-12-11T22:07+00:00,random_back,Sunderland 22:03,1. Watermill Emara,back,9.2,lost,-10.0
+2026-12-12T10:53+00:00,drifter_lay,Doncaster 10:48,6. Devilsbit Rose,lay,8.8,won,1.22
+2026-12-12T10:53+00:00,random_back,Doncaster 10:48,4. Easy Guy,back,3.75,lost,-10.0
+2026-12-12T11:04+00:00,random_back,Monmore 11:01,3. Newinn Pauline,back,6.0,lost,-10.0
+2026-12-12T11:15+00:00,random_back,Romford 11:09,6. Kinstons Angel,back,6.2,won,49.4
+2026-12-12T11:37+00:00,random_back,Monmore 11:34,1. Blessed Star,back,4.7,lost,-10.0
+2026-12-12T11:37+00:00,longshot_lay,Monmore 11:34,6. Winterfield Star,lay,27.0,won,0.37
+2026-12-12T11:45+00:00,random_back,Doncaster 11:38,5. Droopys Podium,back,1.94,won,8.93
+2026-12-12T12:00+00:00,random_back,Monmore 11:52,2. Sugar Sherbut,back,4.7,lost,-10.0
+2026-12-12T12:00+00:00,random_back,Doncaster 11:54,4. Flosses Fendi,back,6.2,lost,-10.0
+2026-12-12T12:22+00:00,drifter_lay,Romford 12:18,3. Showgirl Lola,lay,6.6,won,1.7
+2026-12-12T12:31+00:00,random_back,Monmore 12:26,2. Heaven Reversed,back,8.4,lost,-10.0
+2026-12-12T12:54+00:00,drifter_lay,Romford 12:51,4. Young Beat,lay,6.4,won,1.76
+2026-12-12T12:54+00:00,random_back,Romford 12:51,4. Young Beat,back,6.0,lost,-10.0
+2026-12-12T13:08+00:00,random_back,Doncaster 13:03,3. Black River,back,2.0,lost,-10.0
+2026-12-12T13:15+00:00,random_back,Romford 13:08,1. Distant Eve,back,5.7,won,44.65
+2026-12-12T13:19+00:00,steamer_back,Monmore 13:17,5. Tiree,back,2.56,lost,-10.0
+2026-12-12T13:19+00:00,random_back,Monmore 13:17,2. Bandit Poppy,back,11.0,lost,-10.0
+2026-12-12T13:30+00:00,drifter_lay,Romford 13:26,2. Tullymurry Bing,lay,6.2,won,1.83
+2026-12-12T13:30+00:00,random_back,Romford 13:26,2. Tullymurry Bing,back,5.6,lost,-10.0
+2026-12-12T13:36+00:00,drifter_lay,Monmore 13:33,1. Hollywell Cookie,lay,4.8,won,2.5
+2026-12-12T13:36+00:00,random_back,Monmore 13:33,3. Dunstein,back,3.65,lost,-10.0
+2026-12-12T14:09+00:00,random_back,Monmore 14:07,5. Clonroosk Tom,back,7.4,won,60.8
+2026-12-12T14:21+00:00,random_back,Towcester 14:18,2. Flickering Belle,back,3.95,lost,-10.0
+2026-12-12T14:45+00:00,random_back,Towcester 14:38,5. Flitwick Trigger,back,1.58,lost,-10.0
+2026-12-12T14:45+00:00,drifter_lay,Towcester 14:38,3. Sonic Blitzen,lay,7.6,lost,-10.0
+2026-12-12T14:51+00:00,random_back,Newcastle 14:48,3. Alnwick Lottie,back,7.8,lost,-10.0
+2026-12-12T15:45+00:00,random_back,Towcester 15:38,4. Fabulous Leia,back,8.6,lost,-10.0
+2026-12-12T15:54+00:00,random_back,Newcastle 15:48,1. Salahs The Goat,back,19.0,lost,-10.0
+2026-12-12T16:15+00:00,random_back,Newcastle 16:08,1. Bramble Revel,back,12.5,won,109.25
+2026-12-12T16:45+00:00,random_back,Towcester 16:38,6. Givemethemoney,back,2.14,won,10.83
+2026-12-12T17:15+00:00,random_back,Newcastle 16:48,1. Nanna Betty,back,5.3,lost,-10.0
+2026-12-12T17:31+00:00,random_back,Newcastle 17:24,5. Mount Ruby Ace,back,3.25,lost,-10.0
+2026-12-12T17:53+00:00,steamer_back,Central Park 17:50,3. Cronody Purcell,back,2.82,lost,-10.0
+2026-12-12T17:53+00:00,random_back,Central Park 17:50,6. Seefin Top,back,16.0,won,142.5
+2026-12-12T17:53+00:00,longshot_lay,Central Park 17:50,4. Eire Sheila,lay,23.0,won,0.43
+2026-12-12T18:01+00:00,random_back,Towcester 17:55,1. Policia,back,9.2,lost,-10.0
+2026-12-12T18:08+00:00,random_back,Star Pelaw 18:04,4. Tromora Grace,back,5.2,lost,-10.0
+2026-12-12T18:15+00:00,drifter_lay,Hove 18:06,5. Fastlane Reg,lay,5.2,won,2.26
+2026-12-12T18:15+00:00,random_back,Hove 18:06,3. Miss Internet,back,6.4,lost,-10.0
+2026-12-12T18:15+00:00,random_back,Central Park 18:10,6. Charity,back,9.4,lost,-10.0
+2026-12-12T18:17+00:00,random_back,Doncaster 18:11,2. Hollyhill Kyle,back,6.2,lost,-10.0
+2026-12-12T18:30+00:00,random_back,Star Pelaw 18:21,2. Witton Gucci,back,1.84,won,7.98
+2026-12-12T18:32+00:00,random_back,Hove 18:26,3. No Jockey Needed,back,4.2,lost,-10.0
+2026-12-12T18:45+00:00,random_back,Nottingham 18:38,2. Da Mighty Rebel,back,6.0,lost,-10.0
+2026-12-12T18:47+00:00,random_back,Star Pelaw 18:39,2. Droopys Orator,back,2.98,lost,-10.0
+2026-12-12T18:50+00:00,steamer_back,Doncaster 18:46,2. Lightfoot Elle,back,2.64,lost,-10.0
+2026-12-12T18:50+00:00,drifter_lay,Doncaster 18:46,4. Droopys Handy,lay,7.6,won,1.44
+2026-12-12T18:50+00:00,random_back,Doncaster 18:46,2. Lightfoot Elle,back,2.64,lost,-10.0
+2026-12-12T18:51+00:00,random_back,Hove 18:46,1. Strike It Skye,back,1.43,won,4.08
+2026-12-12T18:53+00:00,random_back,Central Park 18:50,3. Insane Gee Two,back,5.8,lost,-10.0
+2026-12-12T19:02+00:00,random_back,Star Pelaw 18:56,1. Indian Mist,back,2.72,lost,-10.0
+2026-12-12T19:15+00:00,drifter_lay,Yarmouth 19:08,3. Essjay Violetta,lay,8.0,won,1.36
+2026-12-12T19:15+00:00,random_back,Yarmouth 19:08,4. Hecrossedthesea,back,9.6,lost,-10.0
+2026-12-12T19:15+00:00,random_back,Central Park 19:10,4. Front Risk,back,3.45,lost,-10.0
+2026-12-12T19:22+00:00,random_back,Valley 19:17,6. Gwyn Fleet,back,5.0,lost,-10.0
+2026-12-12T19:30+00:00,random_back,Doncaster 19:24,3. Ballintee Roxy,back,2.1,lost,-10.0
+2026-12-12T19:30+00:00,longshot_lay,Yarmouth 19:25,5. American Aray,lay,27.0,won,0.37
+2026-12-12T19:31+00:00,random_back,Hove 19:26,3. Cuile Line Bucko,back,3.35,lost,-10.0
+2026-12-12T19:38+00:00,random_back,Valley 19:34,3. Ashway Dolly,back,9.6,lost,-10.0
+2026-12-12T19:38+00:00,drifter_lay,Valley 19:34,2. Taylors Magic,lay,3.25,won,4.22
+2026-12-12T19:38+00:00,random_back,Monmore 19:34,2. Cashin Nell,back,1.98,lost,-10.0
+2026-12-12T19:45+00:00,random_back,Nottingham 19:38,1. Ballybrazil Ace,back,9.4,lost,-10.0
+2026-12-12T19:45+00:00,drifter_lay,Yarmouth 19:41,5. Alfies Lad,lay,6.6,won,1.7
+2026-12-12T19:45+00:00,random_back,Yarmouth 19:41,3. Whisper Dolly,back,12.5,lost,-10.0
+2026-12-12T19:53+00:00,random_back,Hove 19:46,3. Burrows Aries,back,5.9,lost,-10.0
+2026-12-12T19:53+00:00,random_back,Central Park 19:50,5. Barnfield Story,back,4.5,lost,-10.0
+2026-12-12T20:00+00:00,random_back,Nottingham 19:58,2. Flyers Swiftly,back,12.0,lost,-10.0
+2026-12-12T20:06+00:00,random_back,Romford 20:02,2. Brandywell Queen,back,4.4,lost,-10.0
+2026-12-12T20:15+00:00,random_back,Monmore 19:54,4. Beatties Shelby,back,2.8,void,0.0
+2026-12-12T20:15+00:00,random_back,Star Pelaw 20:09,4. Meenagh Milan,back,8.4,lost,-10.0
+2026-12-12T20:20+00:00,drifter_lay,Yarmouth 20:17,4. Zari Aki,lay,3.85,won,3.33
+2026-12-12T20:20+00:00,random_back,Yarmouth 20:17,5. Cappy Cailin,back,4.2,won,30.4
+2026-12-12T20:20+00:00,random_back,Valley 20:18,3. Reel Beretta,back,3.5,lost,-10.0
+2026-12-12T20:22+00:00,longshot_lay,Doncaster 20:16,3. Corcass Ranger,lay,22.0,won,0.45
+2026-12-12T20:30+00:00,drifter_lay,Romford 20:22,2. Chapel Gardens,lay,7.8,won,1.4
+2026-12-12T20:30+00:00,random_back,Romford 20:22,2. Chapel Gardens,back,7.6,lost,-10.0
+2026-12-12T20:30+00:00,random_back,Hove 20:26,6. Bubbly Hogan,back,4.3,won,31.35
+2026-12-12T20:32+00:00,drifter_lay,Star Pelaw 20:26,5. Donishall Aaron,lay,6.4,won,1.76
+2026-12-12T20:32+00:00,random_back,Star Pelaw 20:26,2. Easy Kentucky,back,4.8,lost,-10.0
+2026-12-12T20:35+00:00,random_back,Valley 20:32,2. Heres Tommy,back,3.55,won,24.22
+2026-12-12T20:37+00:00,random_back,Monmore 20:34,1. Newinn Souly,back,2.74,lost,-10.0
+2026-12-12T20:45+00:00,random_back,Yarmouth 20:37,6. Savana Buzz,back,2.76,lost,-10.0
+2026-12-12T20:45+00:00,random_back,Nottingham 20:38,3. Timesarechanging,back,4.7,lost,-10.0
+2026-12-12T20:46+00:00,random_back,Romford 20:42,1. Easy Way Out,back,2.64,lost,-10.0
+2026-12-12T20:50+00:00,random_back,Valley 20:48,6. Rapido Firmino,back,3.85,lost,-10.0
+2026-12-12T20:51+00:00,longshot_lay,Hove 20:46,3. Bubbly Kingdom,lay,24.0,won,0.41
+2026-12-12T20:51+00:00,random_back,Hove 20:46,3. Bubbly Kingdom,back,22.0,lost,-10.0
+2026-12-12T21:00+00:00,random_back,Yarmouth 20:56,2. Montana Tiger,back,2.62,lost,-10.0
+2026-12-12T21:09+00:00,random_back,Star Pelaw 21:01,3. Cornforth Hero,back,4.7,won,35.15
+2026-12-12T21:15+00:00,random_back,Hove 21:06,3. Droopys Invent,back,9.2,lost,-10.0
+2026-12-12T21:22+00:00,random_back,Nottingham 21:18,2. Tally Ho Molly,back,3.35,lost,-10.0
+2026-12-12T21:24+00:00,random_back,Star Pelaw 21:18,3. Fruity Flyer,back,4.2,lost,-10.0
+2026-12-12T21:37+00:00,random_back,Star Pelaw 21:31,5. Mitches Marra,back,5.1,lost,-10.0
+2026-12-12T21:45+00:00,random_back,Valley 21:40,4. Old Road Villain,back,3.25,lost,-10.0
+2026-12-12T21:49+00:00,random_back,Monmore 21:34,5. Whisky Villarico,back,8.0,won,66.5
+2026-12-12T21:52+00:00,random_back,Yarmouth 21:48,1. King Stewart,back,4.9,lost,-10.0
+2026-12-12T22:00+00:00,random_back,Nottingham 21:54,2. Salacres Tipster,back,3.4,won,22.8
+2026-12-12T22:03+00:00,drifter_lay,Monmore 21:50,1. Zenith Sultan,lay,6.8,won,1.64
+2026-12-12T22:03+00:00,random_back,Monmore 21:50,1. Zenith Sultan,back,6.4,lost,-10.0
+2026-12-12T22:06+00:00,random_back,Romford 22:02,6. Clovass Spice,back,8.4,lost,-10.0
+2026-12-12T22:24+00:00,drifter_lay,Romford 22:20,4. Deelish Lenny,lay,6.6,won,1.7
+2026-12-12T22:24+00:00,random_back,Romford 22:20,2. Ballinabola Ruth,back,2.58,lost,-10.0
+2026-12-13T10:16+00:00,random_back,Valley 10:11,4. No Dont Panic,back,3.1,lost,-10.0
+2026-12-13T10:46+00:00,random_back,Valley 10:41,5. Livingonaprayer,back,7.2,lost,-10.0
+2026-12-13T10:52+00:00,random_back,Doncaster 10:48,3. Listen Rosie,back,8.6,lost,-10.0
+2026-12-13T11:15+00:00,drifter_lay,Sunderland 11:09,3. Sunnyside Penny,lay,4.3,won,2.88
+2026-12-13T11:15+00:00,random_back,Sunderland 11:09,1. Strike It Minton,back,3.4,lost,-10.0
+2026-12-13T11:24+00:00,random_back,Yarmouth 11:18,6. Made Of Stone,back,8.2,lost,-10.0
+2026-12-13T11:24+00:00,random_back,Doncaster 11:21,1. Magical Boss,back,3.75,lost,-10.0
+2026-12-13T12:00+00:00,steamer_back,Yarmouth 11:52,4. Amber Bob,back,1.77,lost,-10.0
+2026-12-13T12:00+00:00,drifter_lay,Yarmouth 11:52,6. Sansonnet,lay,5.8,won,1.98
+2026-12-13T12:00+00:00,random_back,Yarmouth 11:52,4. Amber Bob,back,1.77,lost,-10.0
+2026-12-13T12:00+00:00,drifter_lay,Doncaster 11:54,5. Gotacrushonyou,lay,6.0,won,1.9
+2026-12-13T12:00+00:00,random_back,Doncaster 11:54,4. Killduff Sasha,back,6.2,lost,-10.0
+2026-12-13T12:07+00:00,random_back,Sunderland 12:01,5. Hot Sully,back,5.8,lost,-10.0
+2026-12-13T12:08+00:00,random_back,Valley 12:04,5. Cill Dubh Cohal,back,7.4,lost,-10.0
+2026-12-13T12:15+00:00,random_back,Yarmouth 12:09,2. Harlequin Eugene,back,3.8,won,26.6
+2026-12-13T12:17+00:00,random_back,Doncaster 12:12,2. Grouchos Davy,back,3.3,lost,-10.0
+2026-12-13T12:22+00:00,random_back,Sunderland 12:18,4. Marinas Ivory,back,4.6,lost,-10.0
+2026-12-13T12:22+00:00,drifter_lay,Sunderland 12:18,5. Tullymurry Peg,lay,6.4,won,1.76
+2026-12-13T12:30+00:00,random_back,Valley 12:21,4. Roanna Jack,back,2.9,lost,-10.0
+2026-12-13T12:31+00:00,random_back,Yarmouth 12:26,2. Trip No Bother,back,7.0,lost,-10.0
+2026-12-13T12:38+00:00,random_back,Sunderland 12:34,1. Kildonogue Derek,back,5.1,lost,-10.0
+2026-12-13T12:45+00:00,steamer_back,Valley 12:38,1. Crokers Lisa,back,3.75,won,26.12
+2026-12-13T12:45+00:00,longshot_lay,Valley 12:38,6. Mucky Danno,lay,22.0,won,0.45
+2026-12-13T12:45+00:00,random_back,Valley 12:38,5. Killimor Canya,back,7.4,lost,-10.0
+2026-12-13T13:07+00:00,drifter_lay,Doncaster 13:03,6. Redbrick Nuke,lay,8.4,won,1.28
+2026-12-13T13:07+00:00,random_back,Doncaster 13:03,4. Real Gone Kid,back,5.9,lost,-10.0
+2026-12-13T13:15+00:00,drifter_lay,Sunderland 13:08,1. Skeard Betty,lay,5.5,won,2.11
+2026-12-13T13:15+00:00,random_back,Sunderland 13:08,6. Westforth Avayla,back,6.0,won,47.5
+2026-12-13T13:19+00:00,random_back,Valley 13:12,5. Tagalong Bucko,back,3.45,lost,-10.0
+2026-12-13T13:22+00:00,random_back,Yarmouth 13:17,4. Murrow Nakatomi,back,6.2,lost,-10.0
+2026-12-13T13:30+00:00,random_back,Sunderland 13:26,2. Lukes Stellar,back,1.69,won,6.55
+2026-12-13T13:45+00:00,random_back,Sunderland 13:42,1. Gunner Blake,back,5.1,lost,-10.0
+2026-12-13T13:54+00:00,random_back,Yarmouth 13:51,1. Gambets Reggie,back,5.7,won,44.65
+2026-12-13T14:15+00:00,random_back,Yarmouth 14:07,6. Fleetwood Breeze,back,8.4,lost,-10.0
+2026-12-13T14:30+00:00,random_back,Hove 14:23,1. Cmon The Brom,back,3.05,lost,-10.0
+2026-12-13T14:30+00:00,drifter_lay,Hove 14:23,6. Bu Han Tag,lay,8.4,won,1.28
+2026-12-13T14:45+00:00,drifter_lay,Towcester 14:36,2. Ballymac Minella,lay,3.1,won,4.52
+2026-12-13T14:45+00:00,random_back,Towcester 14:36,4. Tromora Bonnie,back,4.7,lost,-10.0
+2026-12-13T14:45+00:00,random_back,Hove 14:41,1. We Are Leeds,back,3.35,lost,-10.0
+2026-12-13T14:45+00:00,longshot_lay,Hove 14:41,5. Lets Go Gavin,lay,28.0,won,0.35
+2026-12-13T14:51+00:00,random_back,Sheffield 14:48,6. Romeo Dutch,back,6.2,won,49.4
+2026-12-13T15:05+00:00,random_back,Hove 15:01,2. Speedy Sadie,back,5.5,lost,-10.0
+2026-12-13T15:15+00:00,random_back,Sheffield 15:07,2. Romeo Empire,back,2.46,won,13.87
+2026-12-13T15:31+00:00,random_back,Sheffield 15:26,4. King Aaron,back,6.0,lost,-10.0
+2026-12-13T15:37+00:00,random_back,Towcester 15:32,3. Midian Molly,back,14.5,lost,-10.0
+2026-12-13T15:45+00:00,random_back,Hove 15:38,1. Punkrock Misspea,back,6.0,lost,-10.0
+2026-12-13T16:12+00:00,random_back,Towcester 16:09,4. Kranky Paddy,back,2.4,lost,-10.0
+2026-12-13T16:21+00:00,drifter_lay,Hove 16:16,5. Public Warning,lay,4.6,won,2.64
+2026-12-13T16:21+00:00,random_back,Hove 16:16,3. Rural Ten,back,4.1,won,29.45
+2026-12-13T16:25+00:00,random_back,Sheffield 16:22,3. Ardrahan Aldante,back,9.2,lost,-10.0
+2026-12-13T16:49+00:00,random_back,Towcester 16:47,4. Gentleman Thief,back,10.0,lost,-10.0
+2026-12-13T17:00+00:00,steamer_back,Hove 16:53,6. Droopys Fervour,back,5.1,lost,-10.0
+2026-12-13T17:00+00:00,longshot_lay,Hove 16:53,1. Spot On Cheeks,lay,23.0,won,0.43
+2026-12-13T17:00+00:00,random_back,Hove 16:53,1. Spot On Cheeks,back,21.0,lost,-10.0
+2026-12-13T17:15+00:00,drifter_lay,Towcester 17:06,5. Remember Betty,lay,3.15,won,4.42
+2026-12-13T17:15+00:00,random_back,Towcester 17:06,2. Miss Brillo,back,4.4,won,32.3
+2026-12-13T17:22+00:00,random_back,Sheffield 17:18,2. Droopys Punch,back,3.1,won,19.95
+2026-12-13T17:31+00:00,random_back,Towcester 17:24,5. Own Won Now,back,5.3,won,40.85
+2026-12-13T17:35+00:00,random_back,Hove 17:31,2. Taylors Melody,back,8.4,lost,-10.0
+2026-12-13T17:45+00:00,random_back,Sheffield 17:37,4. Trewmunt Slippy,back,8.4,lost,-10.0
+2026-12-13T17:52+00:00,random_back,Hove 17:49,1. Spotondelilarose,back,3.8,lost,-10.0
+2026-12-13T18:01+00:00,random_back,Sheffield 17:56,2. Moss King,back,1.63,won,5.98
+2026-12-13T18:05+00:00,random_back,Towcester 18:02,3. Vinegarhill Bell,back,3.85,lost,-10.0
+2026-12-13T18:15+00:00,random_back,Kinsley 18:08,4. Romantic Ben,back,8.4,won,70.3
+2026-12-13T19:18+00:00,random_back,Kinsley 19:16,5. Hazelgrove Pearl,back,4.3,lost,-10.0
+2026-12-13T19:37+00:00,random_back,Kinsley 19:33,3. Golan Hazel,back,5.4,lost,-10.0
+2026-12-13T19:52+00:00,steamer_back,Kinsley 19:49,5. Deecee Phoenix,back,3.25,lost,-10.0
+2026-12-13T19:52+00:00,random_back,Kinsley 19:49,2. Crystal Henry,back,12.0,lost,-10.0
+2026-12-13T20:15+00:00,random_back,Kinsley 20:07,6. Crystal Xena,back,13.5,lost,-10.0
+2026-12-13T20:30+00:00,random_back,Kinsley 20:24,2. Listen Nelly,back,5.3,lost,-10.0
+2026-12-13T20:45+00:00,random_back,Kinsley 20:41,2. Mohican Yoshi,back,5.7,lost,-10.0
+2026-12-13T21:19+00:00,random_back,Kinsley 21:16,3. Ravens Revenge,back,8.2,lost,-10.0
+2026-12-14T10:35+00:00,random_back,Harlow 10:32,3. Tommys Birdy,back,3.65,lost,-10.0
+2026-12-14T11:07+00:00,random_back,Harlow 11:04,1. Muinteoir Jane,back,2.94,lost,-10.0
+2026-12-14T11:22+00:00,drifter_lay,Dunstall Park 11:18,6. Shanmoyle Pat,lay,7.6,lost,-10.0
+2026-12-14T11:22+00:00,random_back,Dunstall Park 11:18,1. Coolbeg Jocksir,back,4.1,lost,-10.0
+2026-12-14T11:23+00:00,random_back,Harlow 11:21,2. Ballinulty Jess,back,2.84,won,17.48
+2026-12-14T11:31+00:00,random_back,Romford 11:27,5. Sporting Aduri,back,7.4,lost,-10.0
+2026-12-14T11:37+00:00,random_back,Dunstall Park 11:34,6. Anchor Banken,back,4.6,lost,-10.0
+2026-12-14T11:45+00:00,random_back,Harlow 11:38,4. Sloyans Ace,back,2.5,won,14.25
+2026-12-14T12:00+00:00,drifter_lay,Dunstall Park 11:52,4. Ballyhimikin Ava,lay,5.4,won,2.16
+2026-12-14T12:00+00:00,random_back,Dunstall Park 11:52,3. Heathmill Nidge,back,6.0,lost,-10.0
+2026-12-14T12:00+00:00,drifter_lay,Harlow 11:54,3. Day Tripper,lay,5.6,won,2.07
+2026-12-14T12:05+00:00,random_back,Romford 12:01,3. Fools Dilemma,back,4.5,lost,-10.0
+2026-12-14T12:15+00:00,random_back,Dunstall Park 12:09,5. Society Paddy,back,13.0,lost,-10.0
+2026-12-14T12:21+00:00,drifter_lay,Romford 12:18,1. Lemming Panna,lay,6.6,won,1.7
+2026-12-14T12:21+00:00,random_back,Romford 12:18,5. Barkingmad Ozzie,back,5.0,lost,-10.0
+2026-12-14T12:30+00:00,random_back,Dunstall Park 12:26,3. Sister Lizzie,back,3.95,won,28.02
+2026-12-14T12:30+00:00,drifter_lay,Dunstall Park 12:26,5. Roseville Rex,lay,6.4,won,1.76
+2026-12-14T12:38+00:00,random_back,Romford 12:34,4. Yahoo Aoife,back,13.0,lost,-10.0
+2026-12-14T12:49+00:00,drifter_lay,Harlow 12:46,1. Hollywell Orchid,lay,3.75,won,3.45
+2026-12-14T12:49+00:00,random_back,Harlow 12:46,2. Nipper,back,11.0,lost,-10.0
+2026-12-14T12:54+00:00,random_back,Romford 12:51,1. College Twain,back,7.2,lost,-10.0
+2026-12-14T13:06+00:00,steamer_back,Harlow 13:03,1. Lye In Wait,back,3.55,lost,-10.0
+2026-12-14T13:06+00:00,random_back,Harlow 13:03,6. Classic Turbo,back,3.8,won,26.6
+2026-12-14T13:21+00:00,random_back,Dunstall Park 13:17,6. Cross Keys Gift,back,5.9,lost,-10.0
+2026-12-14T13:23+00:00,drifter_lay,Harlow 13:19,6. Raytown Diogo,lay,4.8,won,2.5
+2026-12-14T13:30+00:00,random_back,Romford 13:26,3. Essex Crazy,back,3.1,lost,-10.0
+2026-12-14T13:45+00:00,random_back,Harlow 13:37,1. Glynnscross Blue,back,9.0,lost,-10.0
+2026-12-14T14:00+00:00,random_back,Dunstall Park 13:51,6. Porthall Island,back,4.0,lost,-10.0
+2026-12-14T14:15+00:00,random_back,Dunstall Park 14:07,3. Last Dance Hoffa,back,6.0,lost,-10.0
+2026-12-14T14:15+00:00,drifter_lay,Dunstall Park 14:07,2. Unknown Harry,lay,8.2,won,1.32
+2026-12-14T14:30+00:00,drifter_lay,Monmore 14:23,2. Aero Evie,lay,7.6,won,1.44
+2026-12-14T14:30+00:00,random_back,Monmore 14:23,1. Hello Youngfella,back,3.6,won,24.7
+2026-12-14T14:31+00:00,random_back,Doncaster 14:26,4. Hollyhill Blake,back,3.4,won,22.8
+2026-12-14T14:38+00:00,random_back,Central Park 14:36,2. Francos Leigh,back,3.2,lost,-10.0
+2026-12-14T14:52+00:00,random_back,Sunderland 14:48,2. Neon Drifter,back,5.6,lost,-10.0
+2026-12-14T15:04+00:00,drifter_lay,Monmore 15:01,5. Angleseyparadise,lay,7.2,lost,-10.0
+2026-12-14T15:04+00:00,random_back,Monmore 15:01,5. Angleseyparadise,back,6.8,won,55.1
+2026-12-14T15:22+00:00,longshot_lay,Monmore 15:19,5. Priceless Buzz,lay,22.0,won,0.45
+2026-12-14T15:22+00:00,random_back,Monmore 15:19,6. Definitely Gone,back,14.5,lost,-10.0
+2026-12-14T15:30+00:00,random_back,Doncaster 15:22,6. Reenaderry Road,back,2.7,lost,-10.0
+2026-12-14T15:48+00:00,random_back,Doncaster 15:41,3. Beepers Maverick,back,7.2,lost,-10.0
+2026-12-14T16:00+00:00,random_back,Monmore 15:57,3. Our Dog Sunshine,back,3.4,won,22.8
+2026-12-14T16:03+00:00,random_back,Central Park 15:51,1. Pulleen Misty,back,4.4,lost,-10.0
+2026-12-14T16:06+00:00,random_back,Sunderland 16:03,2. Grove Lass,back,2.4,lost,-10.0
+2026-12-14T16:15+00:00,steamer_back,Central Park 16:09,1. Socrates Smiled,back,2.64,lost,-10.0
+2026-12-14T16:15+00:00,random_back,Central Park 16:09,6. Insane Investa,back,3.8,lost,-10.0
+2026-12-14T16:19+00:00,random_back,Monmore 16:16,4. Yama Chicken,back,12.5,lost,-10.0
+2026-12-14T16:30+00:00,steamer_back,Sunderland 16:22,3. Dromulton Dream,back,3.1,lost,-10.0
+2026-12-14T16:30+00:00,random_back,Sunderland 16:22,6. Missing Toe,back,5.0,lost,-10.0
+2026-12-14T16:38+00:00,random_back,Monmore 16:34,6. Carmac Pete,back,3.75,won,26.12
+2026-12-14T16:45+00:00,random_back,Doncaster 16:37,6. Taylormade Bono,back,3.3,lost,-10.0
+2026-12-14T16:45+00:00,random_back,Sunderland 16:41,2. An Gaoithe Rua,back,5.4,lost,-10.0
+2026-12-14T16:49+00:00,random_back,Central Park 16:47,4. Midian Pearl,back,9.2,lost,-10.0
+2026-12-14T17:00+00:00,drifter_lay,Monmore 16:53,4. Grouchos Theo,lay,7.6,won,1.44
+2026-12-14T17:00+00:00,random_back,Monmore 16:53,4. Grouchos Theo,back,6.8,lost,-10.0
+2026-12-14T17:01+00:00,random_back,Doncaster 16:56,3. Savana Trike,back,10.0,lost,-10.0
+2026-12-14T17:15+00:00,drifter_lay,Monmore 17:12,5. Longacres Spider,lay,6.8,won,1.64
+2026-12-14T17:15+00:00,random_back,Monmore 17:12,1. Stormy Bonito,back,4.5,lost,-10.0
+2026-12-14T17:23+00:00,random_back,Sunderland 17:18,3. Rockstar Ronnie,back,2.12,lost,-10.0
+2026-12-14T17:45+00:00,drifter_lay,Sunderland 17:37,1. Tassie Trump,lay,7.2,lost,-10.0
+2026-12-14T17:45+00:00,random_back,Sunderland 17:37,2. Glideaway Ellie,back,3.3,lost,-10.0
+2026-12-14T17:51+00:00,random_back,Doncaster 17:46,1. Abigails Sunny,back,4.6,lost,-10.0
+2026-12-14T17:52+00:00,random_back,Monmore 17:49,1. Staffordstownash,back,4.2,lost,-10.0
+2026-12-14T17:52+00:00,drifter_lay,Monmore 17:49,3. Get In Line,lay,4.5,won,2.71
+2026-12-14T18:15+00:00,random_back,Central Park 18:02,2. Ferryforth Bluey,back,7.0,lost,-10.0
+2026-12-14T18:15+00:00,random_back,Towcester 18:08,4. Brinkleys Lila,back,2.88,lost,-10.0
+2026-12-14T18:34+00:00,random_back,Yarmouth 18:31,4. Avrils Daughter,back,4.2,lost,-10.0
+2026-12-14T18:39+00:00,random_back,Nottingham 18:37,5. Salacres Lanark,back,8.6,lost,-10.0
+2026-12-14T18:46+00:00,random_back,Towcester 18:42,5. Inniskeen Flash,back,3.0,won,19.0
+2026-12-14T18:49+00:00,random_back,Harlow 18:46,4. Kilbride Duchess,back,9.0,lost,-10.0
+2026-12-14T18:51+00:00,random_back,Yarmouth 18:48,5. Masha,back,3.1,lost,-10.0
+2026-12-14T18:51+00:00,drifter_lay,Yarmouth 18:48,1. Catunda Bo,lay,8.6,lost,-10.0
+2026-12-14T18:51+00:00,longshot_lay,Yarmouth 18:48,6. Swift Livia,lay,23.0,won,0.43
+2026-12-14T19:06+00:00,random_back,Harlow 19:04,1. Yo Twilight,back,3.8,lost,-10.0
+2026-12-14T19:15+00:00,random_back,Yarmouth 19:06,4. Essjay Whisper,back,4.5,won,33.25
+2026-12-14T19:15+00:00,random_back,Nottingham 19:11,2. Aegean Song,back,4.6,lost,-10.0
+2026-12-14T19:30+00:00,random_back,Yarmouth 19:22,1. Clonbrien Ruby,back,2.12,lost,-10.0
+2026-12-14T19:30+00:00,random_back,Harlow 19:24,5. Gagas Merry,back,3.65,won,25.17
+2026-12-14T19:36+00:00,longshot_lay,Towcester 19:33,6. Essex Abbie,lay,29.0,won,0.34
+2026-12-14T19:36+00:00,random_back,Towcester 19:33,3. Dreamin Madge,back,8.6,lost,-10.0
+2026-12-14T19:45+00:00,drifter_lay,Yarmouth 19:39,4. Wake Up Boo,lay,6.8,won,1.64
+2026-12-14T19:45+00:00,random_back,Yarmouth 19:39,3. Golden Passion,back,6.8,lost,-10.0
+2026-12-14T19:53+00:00,random_back,Towcester 19:49,4. Rockstar Zoey,back,2.24,won,11.78
+2026-12-14T20:05+00:00,random_back,Nottingham 20:01,3. Grouchos Gregor,back,1.73,lost,-10.0
+2026-12-14T20:18+00:00,drifter_lay,Harlow 20:16,6. Annadown Debbie,lay,4.1,won,3.06
+2026-12-14T20:21+00:00,random_back,Nottingham 20:19,3. Shelt Hill Rosie,back,3.9,lost,-10.0
+2026-12-14T20:30+00:00,random_back,Towcester 20:24,3. Monaghan Prince,back,6.8,lost,-10.0
+2026-12-14T20:35+00:00,random_back,Yarmouth 20:31,6. Swift Engine,back,5.1,lost,-10.0
+2026-12-14T20:36+00:00,drifter_lay,Harlow 20:34,5. Jamaica Smiles,lay,8.2,won,1.32
+2026-12-14T20:36+00:00,random_back,Harlow 20:34,3. Random Izzy,back,7.6,lost,-10.0
+2026-12-14T20:45+00:00,random_back,Nottingham 20:36,2. Avarua Lake,back,4.0,won,28.5
+2026-12-14T20:46+00:00,random_back,Towcester 20:41,4. Rheas Choice,back,7.2,won,58.9
+2026-12-14T21:00+00:00,drifter_lay,Harlow 20:52,3. Savana Trigger,lay,6.2,won,1.83
+2026-12-14T21:00+00:00,random_back,Harlow 20:52,6. Alno Sue,back,5.1,lost,-10.0
+2026-12-14T21:09+00:00,random_back,Yarmouth 21:04,5. Oscar,back,2.96,lost,-10.0
+2026-12-14T21:15+00:00,random_back,Harlow 21:09,3. Yo Dolly,back,2.3,won,12.35
+2026-12-14T21:15+00:00,longshot_lay,Nottingham 21:11,2. Final Sapphire,lay,22.0,won,0.45
+2026-12-14T21:15+00:00,random_back,Nottingham 21:11,2. Final Sapphire,back,20.0,lost,-10.0
+2026-12-14T21:21+00:00,random_back,Towcester 21:16,5. Trapstyle Dopey,back,2.9,won,18.05
+2026-12-14T21:30+00:00,random_back,Yarmouth 21:23,6. Wachovia Design,back,5.5,lost,-10.0
+2026-12-14T21:50+00:00,random_back,Nottingham 21:46,6. Glengar Raven,back,3.4,lost,-10.0
+2026-12-15T11:22+00:00,random_back,Sheffield 11:18,2. Chiltern Dreams,back,7.6,won,62.7
+2026-12-15T11:37+00:00,random_back,Sheffield 11:34,1. Thats Mikeys,back,3.85,lost,-10.0
+2026-12-15T11:37+00:00,steamer_back,Sheffield 11:34,4. Honour Secret,back,2.72,lost,-10.0
+2026-12-15T12:00+00:00,random_back,Sheffield 11:52,4. Drumdoit Freya,back,5.2,lost,-10.0
+2026-12-15T12:04+00:00,random_back,Newcastle 12:01,5. Alnwick Betty,back,5.2,lost,-10.0
+2026-12-15T12:15+00:00,random_back,Sheffield 12:09,1. Legsintheair,back,6.2,lost,-10.0
+2026-12-15T12:22+00:00,random_back,Newcastle 12:18,4. Wraysbury Silver,back,9.6,lost,-10.0
+2026-12-15T12:30+00:00,steamer_back,Sheffield 12:26,1. Easy Bucks,back,1.92,won,8.74
+2026-12-15T12:45+00:00,drifter_lay,Newcastle 12:34,3. Isaks Onthe Kop,lay,7.8,won,1.4
+2026-12-15T12:45+00:00,random_back,Newcastle 12:34,3. Isaks Onthe Kop,back,7.0,lost,-10.0
+2026-12-15T12:47+00:00,random_back,Sheffield 12:42,6. Swift Step,back,6.0,lost,-10.0
+2026-12-15T13:15+00:00,random_back,Newcastle 13:08,6. Patriot Missile,back,5.5,lost,-10.0
+2026-12-15T13:21+00:00,random_back,Sheffield 13:17,6. Drumdoit Belle,back,12.5,lost,-10.0
+2026-12-15T13:37+00:00,random_back,Sheffield 13:33,6. Elegant Jet,back,5.7,lost,-10.0
+2026-12-15T13:46+00:00,random_back,Newcastle 13:42,3. Freedom Kestrel,back,2.62,won,15.39
+2026-12-15T13:52+00:00,random_back,Valley 13:49,1. Indian Night,back,5.2,lost,-10.0
+2026-12-15T14:00+00:00,random_back,Sheffield 13:51,1. Catunda Sydney,back,2.6,lost,-10.0
+2026-12-15T14:15+00:00,random_back,Sheffield 14:07,1. Ballymac Lulamba,back,3.45,won,23.27
+2026-12-15T14:15+00:00,random_back,Valley 14:08,5. Swift Kimberely,back,1.94,won,8.93
+2026-12-15T14:30+00:00,random_back,Romford 14:23,2. Dellser Clara,back,4.3,lost,-10.0
+2026-12-15T14:36+00:00,random_back,Monmore 14:31,3. Longacres Hump,back,13.0,lost,-10.0
+2026-12-15T14:45+00:00,random_back,Romford 14:41,2. Romford Sheriff,back,8.0,won,66.5
+2026-12-15T14:52+00:00,random_back,Monmore 14:49,6. Winterfield Bird,back,8.6,lost,-10.0
+2026-12-15T15:04+00:00,random_back,Romford 15:01,5. Funky Adz,back,5.1,lost,-10.0
+2026-12-15T15:07+00:00,drifter_lay,Valley 15:03,5. Mossend Bute,lay,5.2,lost,-10.0
+2026-12-15T15:15+00:00,random_back,Monmore 15:09,6. Bealad Martyn,back,10.0,lost,-10.0
+2026-12-15T15:30+00:00,longshot_lay,Valley 15:22,3. Wet Morning,lay,29.0,won,0.34
+2026-12-15T15:30+00:00,random_back,Valley 15:22,3. Wet Morning,back,26.0,lost,-10.0
+2026-12-15T15:47+00:00,random_back,Valley 15:41,5. Confey Sile,back,7.6,lost,-10.0
+2026-12-15T15:50+00:00,random_back,Monmore 15:47,2. Makeit A Breeze,back,6.4,lost,-10.0
+2026-12-15T16:03+00:00,drifter_lay,Romford 15:57,2. Rapido Conti,lay,8.0,won,1.36
+2026-12-15T16:15+00:00,random_back,Monmore 16:04,6. Ballymac Prada,back,4.9,lost,-10.0
+2026-12-15T16:20+00:00,random_back,Valley 16:18,1. Fuel Inthe Flame,back,4.3,lost,-10.0
+2026-12-15T16:30+00:00,random_back,Romford 16:16,6. False Tears,back,8.6,lost,-10.0
+2026-12-15T16:30+00:00,random_back,Monmore 16:24,1. Caldera Flow,back,2.58,lost,-10.0
+2026-12-15T16:45+00:00,random_back,Romford 16:34,4. Swift Official,back,17.5,lost,-10.0
+2026-12-15T17:00+00:00,random_back,Romford 16:53,6. Droopys Cassia,back,4.7,won,35.15
+2026-12-15T17:05+00:00,random_back,Monmore 17:01,4. Black Scorpion,back,6.8,won,55.1
+2026-12-15T17:21+00:00,random_back,Monmore 17:19,5. Longacres Miss,back,3.85,lost,-10.0
+2026-12-15T17:37+00:00,drifter_lay,Romford 17:31,6. Zenith Zaza,lay,6.4,won,1.76
+2026-12-15T17:37+00:00,random_back,Romford 17:31,6. Zenith Zaza,back,6.0,lost,-10.0
+2026-12-15T17:45+00:00,drifter_lay,Monmore 17:37,2. Lincoln Dahlia,lay,7.6,won,1.44
+2026-12-15T17:45+00:00,random_back,Monmore 17:37,2. Lincoln Dahlia,back,7.2,lost,-10.0
+2026-12-15T18:15+00:00,random_back,Towcester 18:08,6. Swift Pavlo,back,10.0,lost,-10.0
+2026-12-15T18:31+00:00,random_back,Towcester 18:26,4. Greencroft Ice,back,5.4,lost,-10.0
+2026-12-15T18:34+00:00,longshot_lay,Central Park 18:31,3. Snowdon Mel,lay,29.0,won,0.34
+2026-12-15T18:34+00:00,random_back,Central Park 18:31,1. Danas Star,back,4.3,won,31.35
+2026-12-15T18:45+00:00,random_back,Sunderland 18:37,6. Frankies Lion,back,2.0,won,9.5
+2026-12-15T18:45+00:00,random_back,Towcester 18:42,3. Fabulous Miley,back,3.6,won,24.7
+2026-12-15T18:50+00:00,random_back,Central Park 18:48,1. Deelish Lady,back,3.5,won,23.75
+2026-12-15T18:51+00:00,drifter_lay,Star Pelaw 18:46,4. Fruity Aye Aye,lay,5.8,won,1.98
+2026-12-15T18:51+00:00,random_back,Star Pelaw 18:46,5. Daring Poppy,back,3.55,lost,-10.0
+2026-12-15T19:00+00:00,drifter_lay,Sunderland 18:53,2. Reckless Sparks,lay,5.3,won,2.21
+2026-12-15T19:00+00:00,random_back,Sunderland 18:53,2. Reckless Sparks,back,5.0,lost,-10.0
+2026-12-15T19:15+00:00,random_back,Star Pelaw 19:04,4. Mattress Mick,back,5.6,lost,-10.0
+2026-12-15T19:15+00:00,steamer_back,Sunderland 19:11,4. Mallogs Gracie,back,1.89,lost,-10.0
+2026-12-15T19:15+00:00,random_back,Sunderland 19:11,6. Belle Midnight,back,7.2,lost,-10.0
+2026-12-15T19:30+00:00,random_back,Star Pelaw 19:24,2. Briar Lane Jim,back,4.6,lost,-10.0
+2026-12-15T19:31+00:00,random_back,Central Park 19:22,1. Hilight Rose,back,3.35,lost,-10.0
+2026-12-15T19:46+00:00,longshot_lay,Central Park 19:39,5. Greatdown Lad,lay,22.0,won,0.45
+2026-12-15T19:46+00:00,random_back,Central Park 19:39,4. Imokilly Cassie,back,6.0,lost,-10.0
+2026-12-15T20:00+00:00,random_back,Towcester 19:49,6. Hitthelids Kaley,back,5.9,won,46.55
+2026-12-15T20:19+00:00,drifter_lay,Star Pelaw 20:16,2. Imokilly Tara,lay,7.2,won,1.53
+2026-12-15T20:19+00:00,random_back,Star Pelaw 20:16,2. Imokilly Tara,back,6.6,lost,-10.0
+2026-12-15T20:22+00:00,random_back,Sunderland 20:19,5. Rosie Get Up,back,3.95,won,28.02
+2026-12-15T20:30+00:00,random_back,Towcester 20:24,4. Ballyclearyflash,back,14.0,lost,-10.0
+2026-12-15T20:33+00:00,random_back,Central Park 20:31,6. Chelms Lambo,back,9.8,lost,-10.0
+2026-12-15T20:38+00:00,random_back,Star Pelaw 20:34,3. Enchanting Tommy,back,3.1,won,19.95
+2026-12-15T20:50+00:00,random_back,Central Park 20:47,5. Lazlos Chels,back,3.85,lost,-10.0
+2026-12-15T21:00+00:00,drifter_lay,Sunderland 20:54,1. Ballinulty Sue,lay,5.5,won,2.11
+2026-12-15T21:00+00:00,random_back,Sunderland 20:54,4. Rosstemple Ben,back,2.98,lost,-10.0
+2026-12-15T21:08+00:00,random_back,Central Park 21:04,5. Millroad Soda,back,10.5,lost,-10.0
+2026-12-15T21:22+00:00,random_back,Towcester 21:16,6. Quest Master,back,12.0,lost,-10.0
+2026-12-15T21:30+00:00,random_back,Central Park 21:23,5. Harlequin Lizzie,back,3.65,won,25.17
+2026-12-15T21:49+00:00,random_back,Sunderland 21:46,2. Usain Mary,back,10.0,lost,-10.0
+2026-12-16T10:35+00:00,random_back,Harlow 10:32,4. Salems Pernod,back,6.6,lost,-10.0
+2026-12-16T10:50+00:00,random_back,Harlow 10:48,5. Dynamic Logan,back,9.0,lost,-10.0
+2026-12-16T10:50+00:00,drifter_lay,Harlow 10:48,6. Knotmor Blake,lay,6.8,won,1.64
+2026-12-16T11:06+00:00,random_back,Monmore 11:03,4. Aero Deploy,back,11.0,lost,-10.0
+2026-12-16T11:07+00:00,drifter_lay,Harlow 11:04,6. Ravestock Mason,lay,5.0,won,2.38
+2026-12-16T11:07+00:00,random_back,Harlow 11:04,3. Stuckonthepuzzle,back,4.3,lost,-10.0
+2026-12-16T11:15+00:00,random_back,Nottingham 11:09,3. Spagbol,back,10.0,lost,-10.0
+2026-12-16T11:30+00:00,drifter_lay,Nottingham 11:25,1. Drumshanbo Maizy,lay,7.4,lost,-10.0
+2026-12-16T11:30+00:00,random_back,Nottingham 11:25,3. Olwinn Ginge,back,8.6,lost,-10.0
+2026-12-16T11:45+00:00,random_back,Monmore 11:36,4. Sugar Request,back,6.2,lost,-10.0
+2026-12-16T11:45+00:00,random_back,Harlow 11:38,4. Moaning Gamble,back,5.7,lost,-10.0
+2026-12-16T11:45+00:00,random_back,Nottingham 11:41,2. Skyfall Mini,back,3.15,won,20.43
+2026-12-16T11:50+00:00,random_back,Kinsley 11:46,1. Westfield Frank,back,5.0,lost,-10.0
+2026-12-16T12:15+00:00,random_back,Monmore 12:09,2. Cosmic Mia,back,1.98,won,9.31
+2026-12-16T12:24+00:00,random_back,Kinsley 12:20,6. Swift Lambada,back,4.9,lost,-10.0
+2026-12-16T12:31+00:00,random_back,Monmore 12:26,6. Spring Dancer,back,3.4,lost,-10.0
+2026-12-16T12:34+00:00,random_back,Nottingham 12:31,3. Burrows Knight,back,10.0,lost,-10.0
+2026-12-16T12:45+00:00,random_back,Kinsley 12:37,3. Hazelgrove Raven,back,3.7,lost,-10.0
+2026-12-16T12:45+00:00,drifter_lay,Kinsley 12:37,5. Fridays Finn,lay,8.8,won,1.22
+2026-12-16T12:49+00:00,random_back,Harlow 12:46,6. Sine Nomine,back,9.2,lost,-10.0
+2026-12-16T12:52+00:00,random_back,Nottingham 12:48,2. Elite Max,back,5.5,won,42.75
+2026-12-16T13:07+00:00,random_back,Harlow 13:03,6. Smiling Ollie,back,3.45,lost,-10.0
+2026-12-16T13:30+00:00,random_back,Nottingham 13:21,2. Jet Stream Jane,back,8.2,lost,-10.0
+2026-12-16T13:35+00:00,drifter_lay,Monmore 13:31,5. Downmexicoway,lay,8.2,won,1.32
+2026-12-16T13:35+00:00,random_back,Monmore 13:31,2. Denton Girl,back,3.2,won,20.9
+2026-12-16T13:38+00:00,random_back,Nottingham 13:36,4. Sonic Pixie,back,3.85,lost,-10.0
+2026-12-16T13:39+00:00,drifter_lay,Harlow 13:37,3. Mustang Madonna,lay,7.4,won,1.48
+2026-12-16T13:39+00:00,random_back,Harlow 13:37,6. Tanvalley Robin,back,5.6,won,43.7
+2026-12-16T13:50+00:00,random_back,Monmore 13:46,6. Yama Queen,back,6.2,lost,-10.0
+2026-12-16T14:00+00:00,drifter_lay,Nottingham 13:52,6. Dynamite Blue,lay,8.4,won,1.28
+2026-12-16T14:00+00:00,random_back,Nottingham 13:52,3. Platinum Honey,back,3.7,won,25.65
+2026-12-16T14:00+00:00,random_back,Harlow 13:54,3. Chelms Vickie,back,3.35,won,22.32
+2026-12-16T14:08+00:00,random_back,Monmore 14:04,4. Halo Rigby,back,2.54,lost,-10.0
+2026-12-16T14:15+00:00,random_back,Nottingham 14:09,6. Vigorous Val,back,10.0,lost,-10.0
+2026-12-16T14:30+00:00,drifter_lay,Hove 14:23,5. Window Rattler,lay,6.8,won,1.64
+2026-12-16T14:30+00:00,random_back,Hove 14:23,3. Outdoor Molly,back,14.5,lost,-10.0
+2026-12-16T14:45+00:00,random_back,Valley 14:08,1. Sawpit Smokey,back,3.75,lost,-10.0
+2026-12-16T14:46+00:00,random_back,Hove 14:41,6. Ashwood Shelby,back,3.85,lost,-10.0
+2026-12-16T14:50+00:00,random_back,Newcastle 14:48,2. A Bit Of Maur,back,3.05,lost,-10.0
+2026-12-16T15:00+00:00,drifter_lay,Valley 14:26,1. Reel Beretta,lay,3.3,won,4.13
+2026-12-16T15:00+00:00,random_back,Sunderland 14:54,6. Marwood Magic,back,6.2,lost,-10.0
+2026-12-16T15:04+00:00,longshot_lay,Hove 15:01,1. Spot On Tpol,lay,22.0,lost,-10.0
+2026-12-16T15:04+00:00,random_back,Hove 15:01,1. Spot On Tpol,back,20.0,won,180.5
+2026-12-16T15:15+00:00,random_back,Newcastle 15:07,1. Highview Joey,back,4.7,lost,-10.0
+2026-12-16T15:16+00:00,drifter_lay,Doncaster 15:11,6. Easy Stump,lay,7.8,lost,-10.0
+2026-12-16T15:16+00:00,random_back,Doncaster 15:11,4. Crystal Bale,back,8.4,lost,-10.0
+2026-12-16T15:21+00:00,random_back,Valley 15:03,2. Ranchers Crybaby,back,4.2,lost,-10.0
+2026-12-16T15:23+00:00,random_back,Hove 15:19,4. Rayna,back,4.6,lost,-10.0
+2026-12-16T15:33+00:00,drifter_lay,Valley 15:22,2. Rory Bellows,lay,6.4,won,1.76
+2026-12-16T15:33+00:00,random_back,Valley 15:22,6. Vanessas Tiger,back,2.22,won,11.59
+2026-12-16T15:35+00:00,random_back,Sunderland 15:32,6. Hollyhill Wolfe,back,4.0,lost,-10.0
+2026-12-16T15:45+00:00,random_back,Hove 15:38,4. Lemon Cliff,back,3.15,lost,-10.0
+2026-12-16T16:07+00:00,random_back,Newcastle 16:03,6. A Bit Of Megan,back,2.5,lost,-10.0
+2026-12-16T16:07+00:00,longshot_lay,Newcastle 16:03,2. Whitehills Haydi,lay,24.0,won,0.41
+2026-12-16T16:19+00:00,random_back,Hove 16:16,6. Montalto Ranger,back,8.8,won,74.1
+2026-12-16T16:21+00:00,longshot_lay,Valley 16:18,1. Crokers Anton,lay,21.0,won,0.47
+2026-12-16T16:21+00:00,random_back,Valley 16:18,2. Lucky Luciano,back,3.3,lost,-10.0
+2026-12-16T16:30+00:00,random_back,Newcastle 16:22,2. Stormy Mbappe,back,7.4,lost,-10.0
+2026-12-16T16:36+00:00,drifter_lay,Hove 16:34,2. Chisem Mayura,lay,7.4,won,1.48
+2026-12-16T16:51+00:00,random_back,Sunderland 16:47,4. Marinas Mendoza,back,10.0,lost,-10.0
+2026-12-16T17:00+00:00,random_back,Hove 16:53,6. Punkrock Mercury,back,6.4,lost,-10.0
+2026-12-16T17:07+00:00,random_back,Doncaster 17:03,3. Portora Gold,back,10.5,lost,-10.0
+2026-12-16T17:15+00:00,random_back,Hove 17:12,3. Raffs Den,back,2.44,won,13.68
+2026-12-16T17:22+00:00,drifter_lay,Newcastle 17:18,2. Churro,lay,7.6,won,1.44
+2026-12-16T17:22+00:00,random_back,Newcastle 17:18,6. Canny Smokey,back,5.3,won,40.85
+2026-12-16T17:24+00:00,drifter_lay,Doncaster 17:21,3. Blackshore,lay,6.6,won,1.7
+2026-12-16T17:24+00:00,random_back,Doncaster 17:21,3. Blackshore,back,6.2,lost,-10.0
+2026-12-16T17:30+00:00,random_back,Sunderland 17:24,2. Hands Off Enda,back,4.4,lost,-10.0
+2026-12-16T17:35+00:00,random_back,Hove 17:31,4. Marvellous Mabel,back,7.2,lost,-10.0
+2026-12-16T17:45+00:00,random_back,Newcastle 17:37,6. Joannes Hope,back,14.5,lost,-10.0
+2026-12-16T17:45+00:00,random_back,Doncaster 17:39,5. Cockneys Cosma,back,4.5,lost,-10.0
+2026-12-16T18:00+00:00,steamer_back,Doncaster 17:54,2. Tasmanian Devil,back,5.6,lost,-10.0
+2026-12-16T18:00+00:00,random_back,Doncaster 17:54,6. Devil In A Dress,back,5.5,lost,-10.0
+2026-12-16T18:06+00:00,random_back,Sunderland 18:02,2. Easy Dodge,back,8.4,lost,-10.0
+2026-12-16T18:45+00:00,random_back,Dunstall Park 18:37,2. Burrows Shadow,back,9.0,lost,-10.0
+2026-12-16T18:50+00:00,random_back,Harlow 18:46,1. Savana Rip,back,8.8,lost,-10.0
+2026-12-16T18:52+00:00,drifter_lay,Yarmouth 18:48,1. Onthebeeragain,lay,5.8,lost,-10.0
+2026-12-16T18:52+00:00,random_back,Yarmouth 18:48,6. Solana Jet,back,9.6,lost,-10.0
+2026-12-16T19:00+00:00,random_back,Dunstall Park 18:53,2. Headford Mason,back,1.87,won,8.27
+2026-12-16T19:15+00:00,random_back,Yarmouth 19:06,6. Rumour Has It,back,1.59,lost,-10.0
+2026-12-16T19:30+00:00,random_back,Yarmouth 19:22,6. Ballycowen Alfie,back,4.1,lost,-10.0
+2026-12-16T19:30+00:00,random_back,Harlow 19:24,4. Front Amara,back,8.8,lost,-10.0
+2026-12-16T19:39+00:00,random_back,Romford 19:33,4. Almahmoud,back,8.4,lost,-10.0
+2026-12-16T19:41+00:00,drifter_lay,Yarmouth 19:39,3. Venom Storm,lay,7.6,won,1.44
+2026-12-16T19:41+00:00,random_back,Yarmouth 19:39,1. Swift Jericho,back,7.0,lost,-10.0
+2026-12-16T19:46+00:00,random_back,Harlow 19:42,4. Jumbos Toffee,back,8.6,lost,-10.0
+2026-12-16T19:49+00:00,random_back,Dunstall Park 19:44,3. Skyfall Dingo,back,3.8,lost,-10.0
+2026-12-16T19:53+00:00,random_back,Romford 19:49,6. Kilbride Office,back,7.0,lost,-10.0
+2026-12-16T20:00+00:00,random_back,Yarmouth 19:56,2. Savana Clowns,back,3.45,lost,-10.0
+2026-12-16T20:00+00:00,drifter_lay,Yarmouth 19:56,5. Golden Drop,lay,6.2,won,1.83
+2026-12-16T20:08+00:00,random_back,Dunstall Park 20:01,2. Kick On Archie,back,4.8,lost,-10.0
+2026-12-16T20:15+00:00,random_back,Romford 20:07,5. Cowboy Terry,back,6.2,lost,-10.0
+2026-12-16T20:30+00:00,random_back,Dunstall Park 20:19,6. Walking Nunez,back,4.4,lost,-10.0
+2026-12-16T20:30+00:00,random_back,Romford 20:24,4. Valleymountshane,back,9.0,lost,-10.0
+2026-12-16T20:35+00:00,drifter_lay,Yarmouth 20:31,3. Angel Delight,lay,6.6,won,1.7
+2026-12-16T20:35+00:00,random_back,Yarmouth 20:31,3. Angel Delight,back,6.2,lost,-10.0
+2026-12-16T20:36+00:00,random_back,Harlow 20:34,5. Mickey Tee,back,5.6,lost,-10.0
+2026-12-16T20:45+00:00,random_back,Dunstall Park 20:36,5. Holding Blaze,back,2.72,lost,-10.0
+2026-12-16T20:51+00:00,random_back,Yarmouth 20:47,1. Homesick Blues,back,13.0,lost,-10.0
+2026-12-16T21:00+00:00,random_back,Harlow 20:52,5. Tobergal Millie,back,4.4,lost,-10.0
+2026-12-16T21:00+00:00,random_back,Dunstall Park 20:54,2. Southfield Ace,back,5.2,lost,-10.0
+2026-12-16T21:06+00:00,random_back,Yarmouth 21:04,5. Adamant Olaf,back,3.55,won,24.22
+2026-12-16T21:15+00:00,random_back,Harlow 21:09,4. Minnies Volga,back,3.1,lost,-10.0
+2026-12-16T21:17+00:00,drifter_lay,Dunstall Park 21:11,6. Brave Billy,lay,4.5,won,2.71
+2026-12-16T21:20+00:00,drifter_lay,Romford 21:16,2. Links Viper,lay,5.3,won,2.21
+2026-12-16T21:20+00:00,random_back,Romford 21:16,2. Links Viper,back,4.9,lost,-10.0
+2026-12-16T21:37+00:00,random_back,Romford 21:33,4. Joaniedatortoise,back,5.8,lost,-10.0
+2026-12-16T21:50+00:00,drifter_lay,Dunstall Park 21:46,1. Outa The Clouds,lay,8.0,won,1.36
+2026-12-16T21:50+00:00,random_back,Dunstall Park 21:46,6. Bundoran,back,5.2,lost,-10.0
+2026-12-17T11:06+00:00,random_back,Sheffield 11:03,3. Da Safety Net,back,3.3,lost,-10.0
+2026-12-17T11:24+00:00,random_back,Sheffield 11:19,3. Cape Liberty,back,5.0,won,38.0
+2026-12-17T11:30+00:00,drifter_lay,Nottingham 11:25,5. Oforgoodnessake,lay,6.6,won,1.7
+2026-12-17T11:30+00:00,random_back,Nottingham 11:25,1. Ark Angel,back,3.85,won,27.07
+2026-12-17T11:39+00:00,random_back,Sheffield 11:36,2. Drumdoit Pixie,back,3.3,won,21.85
+2026-12-17T11:39+00:00,drifter_lay,Sheffield 11:36,1. Russanda Fire,lay,5.3,won,2.21
+2026-12-17T11:45+00:00,random_back,Nottingham 11:41,1. Puckane Emma,back,5.0,lost,-10.0
+2026-12-17T11:49+00:00,random_back,Kinsley 11:46,4. Holborn Betty,back,11.5,lost,-10.0
+2026-12-17T12:15+00:00,random_back,Sheffield 12:09,6. Mid Tipp Sarah,back,6.2,won,49.4
+2026-12-17T12:30+00:00,steamer_back,Sheffield 12:26,5. Blake Delight,back,3.25,won,21.38
+2026-12-17T12:34+00:00,random_back,Nottingham 12:31,4. Alien Emma,back,11.0,lost,-10.0
+2026-12-17T12:45+00:00,random_back,Kinsley 12:37,2. Golan Zoe,back,12.0,lost,-10.0
+2026-12-17T12:51+00:00,drifter_lay,Nottingham 12:48,2. Eagles Dare,lay,4.5,won,2.71
+2026-12-17T12:51+00:00,random_back,Nottingham 12:48,6. Westfield Betty,back,3.2,lost,-10.0
+2026-12-17T13:00+00:00,steamer_back,Kinsley 12:53,2. Deelish Honey,back,3.2,won,20.9
+2026-12-17T13:00+00:00,random_back,Kinsley 12:53,2. Deelish Honey,back,3.2,won,20.9
+2026-12-17T13:15+00:00,random_back,Kinsley 13:11,3. Golan Zara,back,4.8,won,36.1
+2026-12-17T13:21+00:00,random_back,Sheffield 13:16,2. Dashgrove Rogue,back,6.8,lost,-10.0
+2026-12-17T13:24+00:00,random_back,Nottingham 13:21,1. Moyvoughly Shado,back,3.85,won,27.07
+2026-12-17T13:30+00:00,drifter_lay,Kinsley 13:26,6. Da Man Joey,lay,6.6,won,1.7
+2026-12-17T13:30+00:00,random_back,Kinsley 13:26,3. Ardsallagh Lady,back,4.9,lost,-10.0
+2026-12-17T13:36+00:00,steamer_back,Sheffield 13:31,1. Honour Newquay,back,3.45,lost,-10.0
+2026-12-17T13:36+00:00,random_back,Sheffield 13:31,6. Supa Mizzy,back,6.0,won,47.5
+2026-12-17T13:45+00:00,random_back,Nottingham 13:36,3. Ferryforth Mary,back,8.2,lost,-10.0
+2026-12-17T13:46+00:00,random_back,Kinsley 13:41,3. Legendary Queen,back,3.7,lost,-10.0
+2026-12-17T13:49+00:00,random_back,Sheffield 13:46,4. Honour Promise,back,2.26,lost,-10.0
+2026-12-17T14:00+00:00,steamer_back,Nottingham 13:52,3. Sporting Fingers,back,2.84,won,17.48
+2026-12-17T14:07+00:00,random_back,Sheffield 14:04,5. Drumdoit Kula,back,5.7,lost,-10.0
+2026-12-17T14:15+00:00,drifter_lay,Valley 14:08,3. Roseberry Beanri,lay,2.98,lost,-10.0
+2026-12-17T14:15+00:00,random_back,Valley 14:08,1. Afan Louie,back,4.8,lost,-10.0
+2026-12-17T14:31+00:00,random_back,Valley 14:26,2. Untold Naira,back,2.5,won,14.25
+2026-12-17T14:39+00:00,steamer_back,Towcester 14:36,4. Miss Akindamagic,back,2.36,won,12.92
+2026-12-17T14:43+00:00,random_back,Central Park 14:23,2. Canal River,back,3.45,won,23.27
+2026-12-17T14:54+00:00,steamer_back,Valley 14:44,1. Ohtherejet,back,2.32,won,12.54
+2026-12-17T14:54+00:00,random_back,Valley 14:44,1. Ohtherejet,back,2.32,won,12.54
+2026-12-17T15:00+00:00,random_back,Towcester 14:54,3. Halli Young,back,3.4,lost,-10.0
+2026-12-17T15:00+00:00,drifter_lay,Towcester 14:54,4. Adamant Roxy,lay,8.4,won,1.28
+2026-12-17T15:07+00:00,longshot_lay,Central Park 15:01,1. Honey Cash,lay,22.0,won,0.45
+2026-12-17T15:07+00:00,random_back,Central Park 15:01,3. King Wilson,back,3.65,lost,-10.0
+2026-12-17T15:09+00:00,random_back,Dunstall Park 15:07,2. Kanturk Rural,back,3.3,won,21.85
+2026-12-17T15:15+00:00,random_back,Valley 15:03,6. Affleck Nashwan,back,4.2,lost,-10.0
+2026-12-17T15:30+00:00,random_back,Valley 15:22,5. Face The Storm,back,1.16,won,1.52
+2026-12-17T15:31+00:00,random_back,Dunstall Park 15:26,4. Swift Olympia,back,4.7,won,35.15
+2026-12-17T15:35+00:00,random_back,Towcester 15:32,6. Jazzy Vibe,back,14.5,lost,-10.0
+2026-12-17T15:53+00:00,random_back,Towcester 15:51,6. Cragbrien Hero,back,3.6,won,24.7
+2026-12-17T16:15+00:00,random_back,Towcester 16:09,2. Blue Robin,back,7.6,lost,-10.0
+2026-12-17T16:23+00:00,random_back,Valley 16:18,5. Hawkfield Beebee,back,2.62,won,15.39
+2026-12-17T16:30+00:00,longshot_lay,Dunstall Park 16:22,1. Ivys Violet,lay,22.0,won,0.45
+2026-12-17T16:30+00:00,random_back,Dunstall Park 16:22,3. Swift Ida,back,3.3,lost,-10.0
+2026-12-17T16:47+00:00,drifter_lay,Dunstall Park 16:41,3. Six Seven,lay,7.0,won,1.58
+2026-12-17T16:47+00:00,random_back,Dunstall Park 16:41,2. Sparta Bell,back,9.2,lost,-10.0
+2026-12-17T17:00+00:00,random_back,Central Park 16:53,1. Harlequin Flick,back,4.3,won,31.35
+2026-12-17T17:00+00:00,random_back,Valley 16:56,5. Hawkfield Tweeny,back,1.87,won,8.27
+2026-12-17T17:09+00:00,random_back,Towcester 17:06,1. Lady Wiva Jewel,back,8.6,lost,-10.0
+2026-12-17T17:21+00:00,drifter_lay,Dunstall Park 17:18,2. Porthall Lucia,lay,7.0,won,1.58
+2026-12-17T17:21+00:00,random_back,Dunstall Park 17:18,3. Ivy Hill Archie,back,10.5,lost,-10.0
+2026-12-17T17:32+00:00,drifter_lay,Towcester 17:24,5. Moredramakirstie,lay,4.3,won,2.88
+2026-12-17T17:32+00:00,random_back,Towcester 17:24,5. Moredramakirstie,back,4.0,lost,-10.0
+2026-12-17T17:53+00:00,longshot_lay,Central Park 17:49,5. Savana Mai,lay,24.0,won,0.41
+2026-12-17T17:53+00:00,random_back,Central Park 17:49,2. Hollyoakachilles,back,3.7,lost,-10.0
+2026-12-17T18:00+00:00,random_back,Dunstall Park 17:56,5. Unknown Fire,back,20.0,lost,-10.0
+2026-12-17T18:05+00:00,random_back,Towcester 18:02,2. Parkview Rebel,back,4.3,lost,-10.0
+2026-12-17T18:05+00:00,longshot_lay,Towcester 18:02,1. Kingdom Sparkle,lay,23.0,won,0.43
+2026-12-17T18:15+00:00,random_back,Hove 18:08,6. Stan And Deliver,back,3.35,lost,-10.0
+2026-12-17T18:30+00:00,random_back,Hove 18:26,1. Ferndale Model,back,6.8,lost,-10.0
+2026-12-17T18:35+00:00,drifter_lay,Monmore 18:31,6. Longacres Ariel,lay,8.2,won,1.32
+2026-12-17T18:35+00:00,random_back,Monmore 18:31,3. Whisky Elsa,back,9.0,lost,-10.0
+2026-12-17T18:45+00:00,random_back,Hove 18:42,6. Rickys Gunner,back,2.68,lost,-10.0
+2026-12-17T19:00+00:00,drifter_lay,Newcastle 18:53,5. Greenwell Gomez,lay,4.8,lost,-10.0
+2026-12-17T19:00+00:00,random_back,Newcastle 18:53,4. Shelookslikefun,back,4.1,lost,-10.0
+2026-12-17T19:34+00:00,random_back,Newcastle 19:27,3. Lenny The Bull,back,7.0,lost,-10.0
+2026-12-17T19:37+00:00,random_back,Hove 19:33,6. Simba Boy,back,2.7,lost,-10.0
+2026-12-17T19:53+00:00,random_back,Hove 19:49,1. Zenith Eze,back,3.9,won,27.55
+2026-12-17T19:53+00:00,drifter_lay,Hove 19:49,6. Ballymac Kinga,lay,7.6,won,1.44
+2026-12-17T20:06+00:00,longshot_lay,Newcastle 20:01,5. Epic Titan,lay,23.0,lost,-10.0
+2026-12-17T20:06+00:00,random_back,Newcastle 20:01,4. Thanks Magic,back,4.9,lost,-10.0
+2026-12-17T20:23+00:00,random_back,Newcastle 20:19,1. Sergeant Murphy,back,10.0,lost,-10.0
+2026-12-17T20:30+00:00,drifter_lay,Hove 20:24,2. Violet Freya,lay,7.8,won,1.4
+2026-12-17T20:30+00:00,random_back,Hove 20:24,2. Violet Freya,back,7.0,lost,-10.0
+2026-12-17T20:35+00:00,drifter_lay,Monmore 20:31,2. Marinas Victoria,lay,5.5,won,2.11
+2026-12-17T20:35+00:00,random_back,Monmore 20:31,4. Ballyboy News,back,4.1,lost,-10.0
+2026-12-17T20:45+00:00,longshot_lay,Newcastle 20:36,2. Born Scooby,lay,23.0,won,0.43
+2026-12-17T20:45+00:00,random_back,Newcastle 20:36,2. Born Scooby,back,22.0,lost,-10.0
+2026-12-17T20:52+00:00,longshot_lay,Monmore 20:47,1. Bridefort Lady,lay,30.0,won,0.33
+2026-12-17T20:52+00:00,random_back,Monmore 20:47,5. Wanfourtoeknee,back,5.7,lost,-10.0
+2026-12-17T21:00+00:00,random_back,Newcastle 20:54,4. Firstpastthepost,back,2.5,lost,-10.0
+2026-12-17T21:08+00:00,random_back,Monmore 21:04,3. Longacres Diddy,back,3.65,lost,-10.0
+2026-12-17T21:19+00:00,drifter_lay,Hove 21:16,1. Flojo,lay,4.8,lost,-10.0
+2026-12-17T21:19+00:00,random_back,Hove 21:16,1. Flojo,back,4.6,won,34.2
+2026-12-17T21:30+00:00,random_back,Monmore 21:23,4. Dunstein,back,2.3,lost,-10.0
+2026-12-17T21:52+00:00,random_back,Newcastle 21:46,2. Bluebell Teddy,back,9.0,lost,-10.0
+2026-12-18T10:52+00:00,random_back,Harlow 10:48,2. Rathmeehan Suzy,back,7.8,won,64.6
+2026-12-18T11:07+00:00,random_back,Harlow 11:04,6. Skidrow Strongbo,back,8.2,lost,-10.0
+2026-12-18T11:07+00:00,drifter_lay,Harlow 11:04,6. Skidrow Strongbo,lay,8.6,won,1.25
+2026-12-18T11:15+00:00,random_back,Hove 11:01,2. Courancove Cat,back,4.5,won,33.25
+2026-12-18T11:15+00:00,random_back,Central Park 11:09,6. Pearces Turbo,back,8.2,lost,-10.0
+2026-12-18T11:24+00:00,random_back,Harlow 11:21,6. Hey Hurricane,back,3.0,lost,-10.0
+2026-12-18T11:30+00:00,drifter_lay,Hove 11:18,2. Draconian Times,lay,5.4,lost,-10.0
+2026-12-18T11:30+00:00,random_back,Hove 11:18,5. Feelin Luckypunk,back,4.1,lost,-10.0
+2026-12-18T11:45+00:00,drifter_lay,Hove 11:34,5. Pour Decisions,lay,5.3,won,2.21
+2026-12-18T11:45+00:00,random_back,Hove 11:34,5. Pour Decisions,back,5.1,lost,-10.0
+2026-12-18T11:45+00:00,drifter_lay,Harlow 11:38,6. Salems Margarita,lay,7.2,lost,-10.0
+2026-12-18T11:45+00:00,random_back,Harlow 11:38,3. Tiermana Sally,back,3.8,lost,-10.0
+2026-12-18T12:00+00:00,drifter_lay,Hove 11:52,1. Dashing Millie,lay,5.6,lost,-10.0
+2026-12-18T12:00+00:00,random_back,Hove 11:52,1. Dashing Millie,back,5.2,won,39.9
+2026-12-18T12:00+00:00,random_back,Harlow 11:54,3. Sloyans Ace,back,2.62,lost,-10.0
+2026-12-18T12:04+00:00,drifter_lay,Central Park 12:01,5. Jumpstart Sarah,lay,7.6,lost,-10.0
+2026-12-18T12:04+00:00,random_back,Central Park 12:01,2. Butterbridge Guv,back,13.0,lost,-10.0
+2026-12-18T12:15+00:00,drifter_lay,Hove 12:09,4. Mad Mouse,lay,6.0,won,1.9
+2026-12-18T12:15+00:00,random_back,Hove 12:09,1. Ballyhimikin Pat,back,3.7,won,25.65
+2026-12-18T12:30+00:00,random_back,Hove 12:26,3. Third Generation,back,5.0,lost,-10.0
+2026-12-18T12:54+00:00,drifter_lay,Central Park 12:51,5. Earls Rosie,lay,7.8,lost,-10.0
+2026-12-18T12:54+00:00,longshot_lay,Central Park 12:51,1. Ravestock Buck,lay,21.0,won,0.47
+2026-12-18T12:54+00:00,random_back,Central Park 12:51,3. Snowdon Clyde,back,3.85,lost,-10.0
+2026-12-18T13:06+00:00,drifter_lay,Harlow 13:03,6. For Noreen,lay,3.7,won,3.52
+2026-12-18T13:06+00:00,random_back,Harlow 13:03,6. For Noreen,back,3.55,lost,-10.0
+2026-12-18T13:15+00:00,random_back,Central Park 13:08,6. Roaming Polly,back,3.1,lost,-10.0
+2026-12-18T13:23+00:00,random_back,Hove 13:17,2. Swift Zane,back,9.4,lost,-10.0
+2026-12-18T13:38+00:00,random_back,Hove 13:33,2. Melbury Tyr,back,2.78,won,16.91
+2026-12-18T13:45+00:00,random_back,Harlow 12:46,5. Clasheen Runaway,back,3.7,lost,-10.0
+2026-12-18T14:00+00:00,drifter_lay,Harlow 13:54,6. Scroggy Moe,lay,5.9,won,1.94
+2026-12-18T14:00+00:00,random_back,Harlow 13:54,6. Scroggy Moe,back,5.3,lost,-10.0
+2026-12-18T14:12+00:00,random_back,Hove 14:07,6. Vegan Warrior,back,2.22,lost,-10.0
+2026-12-18T14:16+00:00,random_back,Harlow 14:11,2. Mud Dog,back,16.5,lost,-10.0
+2026-12-18T14:18+00:00,random_back,Central Park 14:14,3. Pearces Willow,back,8.4,lost,-10.0
+2026-12-18T14:28+00:00,random_back,Towcester 14:23,3. Cavan For Sam,back,18.0,lost,-10.0
+2026-12-18T14:32+00:00,random_back,Kinsley 14:29,1. Westfield Wispa,back,4.4,lost,-10.0
+2026-12-18T14:45+00:00,random_back,Newcastle 14:36,4. Crooks Haway,back,9.4,lost,-10.0
+2026-12-18T14:51+00:00,random_back,Kinsley 14:48,1. Flyers Lemon,back,3.75,won,26.12
+2026-12-18T15:00+00:00,random_back,Newcastle 14:54,6. Skye The Boss,back,2.58,lost,-10.0
+2026-12-18T15:06+00:00,drifter_lay,Towcester 15:01,2. Speedy Painter,lay,6.6,won,1.7
+2026-12-18T15:06+00:00,longshot_lay,Towcester 15:01,3. Melbury Galaxy,lay,22.0,won,0.45
+2026-12-18T15:06+00:00,random_back,Towcester 15:01,1. Aunty Flo,back,20.0,lost,-10.0
+2026-12-18T15:09+00:00,random_back,Star Pelaw 15:03,1. Famous Girl,back,2.4,won,13.3
+2026-12-18T15:30+00:00,steamer_back,Towcester 15:19,3. Longcroft Prince,back,2.18,won,11.21
+2026-12-18T15:30+00:00,random_back,Towcester 15:19,3. Longcroft Prince,back,2.18,won,11.21
+2026-12-18T15:30+00:00,longshot_lay,Towcester 15:19,2. Pagan And Chief,lay,29.0,won,0.34
+2026-12-18T15:30+00:00,random_back,Kinsley 15:26,5. Ramblin Frosty,back,5.0,lost,-10.0
+2026-12-18T15:37+00:00,steamer_back,Newcastle 15:32,3. Megans Angel,back,2.58,lost,-10.0
+2026-12-18T15:45+00:00,random_back,Towcester 15:38,5. Magical Pippa,back,1.85,won,8.07
+2026-12-18T15:45+00:00,longshot_lay,Towcester 15:38,3. Trapstyle Dubois,lay,30.0,won,0.33
+2026-12-18T15:47+00:00,random_back,Star Pelaw 15:41,3. Affane Fox,back,2.04,lost,-10.0
+2026-12-18T16:00+00:00,longshot_lay,Newcastle 15:51,1. Footfield Squeak,lay,24.0,won,0.41
+2026-12-18T16:00+00:00,random_back,Newcastle 15:51,1. Footfield Squeak,back,22.0,lost,-10.0
+2026-12-18T16:07+00:00,random_back,Kinsley 16:03,4. Mingdrum Focus,back,2.9,lost,-10.0
+2026-12-18T16:18+00:00,random_back,Towcester 16:16,4. Amka Patch,back,7.0,lost,-10.0
+2026-12-18T16:23+00:00,random_back,Star Pelaw 16:18,5. Quivers View,back,2.38,lost,-10.0
+2026-12-18T16:30+00:00,random_back,Kinsley 16:22,5. Twisted Logic,back,6.0,lost,-10.0
+2026-12-18T16:37+00:00,random_back,Towcester 16:34,2. Ballymac Nuna,back,3.7,lost,-10.0
+2026-12-18T16:37+00:00,drifter_lay,Towcester 16:34,1. Trapstyle Bluey,lay,6.2,lost,-10.0
+2026-12-18T16:45+00:00,drifter_lay,Kinsley 16:41,2. Hollywell Spice,lay,8.2,won,1.32
+2026-12-18T16:45+00:00,random_back,Kinsley 16:41,4. Conlig Annie,back,3.45,won,23.27
+2026-12-18T16:46+00:00,random_back,Star Pelaw 16:37,1. Inclement Shadow,back,4.5,lost,-10.0
+2026-12-18T16:49+00:00,random_back,Newcastle 16:47,6. Solway Breeze,back,3.1,lost,-10.0
+2026-12-18T17:15+00:00,random_back,Newcastle 17:06,2. Coonough Danny,back,5.2,lost,-10.0
+2026-12-18T17:30+00:00,random_back,Newcastle 17:24,4. Solway Charm,back,4.5,lost,-10.0
+2026-12-18T17:39+00:00,random_back,Kinsley 17:37,2. Grumpy Florence,back,3.85,lost,-10.0
+2026-12-18T18:06+00:00,random_back,Newcastle 18:02,2. Blackhouse Cat,back,4.7,lost,-10.0
+2026-12-18T18:15+00:00,random_back,Dunstall Park 18:08,3. Beaming Ayra,back,5.1,lost,-10.0
+2026-12-18T18:22+00:00,drifter_lay,Sheffield 18:18,2. Harton Nipper,lay,4.4,won,2.79
+2026-12-18T18:22+00:00,random_back,Sheffield 18:18,1. Sandlash Sunrise,back,5.7,lost,-10.0
+2026-12-18T18:30+00:00,drifter_lay,Sunderland 18:23,3. Bethlehems Star,lay,6.2,won,1.83
+2026-12-18T18:30+00:00,random_back,Sunderland 18:23,1. Skeard Betty,back,3.45,won,23.27
+2026-12-18T18:35+00:00,random_back,Romford 18:33,5. Pitchestoriches,back,4.9,won,37.05
+2026-12-18T18:45+00:00,drifter_lay,Sheffield 18:38,2. Giddyup Fly,lay,7.6,won,1.44
+2026-12-18T18:45+00:00,random_back,Sheffield 18:38,6. Onlyfoolsnhorses,back,3.05,won,19.47
+2026-12-18T18:49+00:00,drifter_lay,Harlow 18:46,6. Savana Bueno,lay,7.6,won,1.44
+2026-12-18T18:52+00:00,random_back,Dunstall Park 18:48,1. Moyar Ivy,back,2.72,lost,-10.0
+2026-12-18T19:02+00:00,steamer_back,Sheffield 18:58,3. Beaming Lasair,back,1.73,won,6.93
+2026-12-18T19:07+00:00,drifter_lay,Sunderland 19:03,6. Torpedo Gone,lay,3.35,lost,-10.0
+2026-12-18T19:07+00:00,random_back,Sunderland 19:03,5. Knockduff Auz,back,5.0,lost,-10.0
+2026-12-18T19:09+00:00,drifter_lay,Harlow 19:04,2. Islas Prince,lay,6.2,won,1.83
+2026-12-18T19:09+00:00,random_back,Harlow 19:04,2. Islas Prince,back,5.7,lost,-10.0
+2026-12-18T19:13+00:00,random_back,Dunstall Park 19:08,1. Mohican Mia,back,6.4,lost,-10.0
+2026-12-18T19:22+00:00,random_back,Sheffield 19:18,3. Fearsome Dancer,back,10.5,lost,-10.0
+2026-12-18T19:30+00:00,random_back,Sunderland 19:23,3. Zari Wild,back,3.15,won,20.43
+2026-12-18T19:39+00:00,random_back,Romford 19:33,3. Lansdowne Vinny,back,8.6,lost,-10.0
+2026-12-18T19:39+00:00,longshot_lay,Romford 19:33,1. Jeopardy Diva,lay,23.0,won,0.43
+2026-12-18T19:45+00:00,random_back,Sheffield 19:38,5. Ardnasool North,back,10.5,won,90.25
+2026-12-18T19:52+00:00,random_back,Dunstall Park 19:48,4. Turnon Thekettle,back,9.0,lost,-10.0
+2026-12-18T20:00+00:00,random_back,Romford 19:53,6. Razldazl Layla,back,3.65,lost,-10.0
+2026-12-18T20:06+00:00,random_back,Sunderland 20:03,4. Ballyquin Ash,back,9.2,won,77.9
+2026-12-18T20:33+00:00,random_back,Dunstall Park 20:28,4. Hello Mate,back,3.3,lost,-10.0
+2026-12-18T20:36+00:00,random_back,Harlow 20:34,5. Outdoor Tunnes,back,17.5,lost,-10.0
+2026-12-18T20:41+00:00,longshot_lay,Sheffield 20:38,3. Slippy Noah,lay,28.0,won,0.35
+2026-12-18T20:41+00:00,random_back,Sheffield 20:38,3. Slippy Noah,back,26.0,lost,-10.0
+2026-12-18T20:46+00:00,random_back,Sunderland 20:43,3. Leos Loki,back,4.7,lost,-10.0
+2026-12-18T20:52+00:00,random_back,Dunstall Park 20:48,4. Noels Supreme,back,4.0,won,28.5
+2026-12-18T20:52+00:00,longshot_lay,Dunstall Park 20:48,3. Swift Zilch,lay,22.0,won,0.45
+2026-12-18T21:00+00:00,random_back,Romford 20:53,4. Scarty Mel,back,9.0,lost,-10.0
+2026-12-18T21:07+00:00,drifter_lay,Sunderland 21:03,1. Zesty Raspberry,lay,5.0,won,2.38
+2026-12-18T21:07+00:00,random_back,Sunderland 21:03,3. Sophias Hope,back,2.82,won,17.29
+2026-12-18T21:15+00:00,random_back,Harlow 21:09,3. Cut The Ash,back,3.2,lost,-10.0
+2026-12-18T21:23+00:00,random_back,Sheffield 21:18,2. Golfing Queen,back,2.94,lost,-10.0
+2026-12-18T21:30+00:00,longshot_lay,Sunderland 21:23,3. Solsbury Hill,lay,22.0,lost,-10.0
+2026-12-18T21:30+00:00,random_back,Sunderland 21:23,1. Creevagh Boom,back,7.4,lost,-10.0
+2026-12-18T21:36+00:00,random_back,Romford 21:33,6. Grouchos Simon,back,7.4,lost,-10.0
+2026-12-18T21:53+00:00,random_back,Dunstall Park 21:48,1. Rushmoor Mac,back,3.85,lost,-10.0
+2026-12-18T22:00+00:00,random_back,Romford 21:53,4. Aayamza Legend,back,5.1,won,38.95
+2026-12-18T22:05+00:00,random_back,Sunderland 22:03,1. Moulton Debbie,back,3.45,won,23.27
+2026-12-19T10:39+00:00,random_back,Doncaster 10:32,6. Dark Eddie,back,2.34,lost,-10.0
+2026-12-19T10:51+00:00,random_back,Doncaster 10:48,1. Romantic Geezer,back,4.4,won,32.3
+2026-12-19T10:51+00:00,steamer_back,Doncaster 10:48,4. Whitty Remark,back,2.18,lost,-10.0
+2026-12-19T11:08+00:00,drifter_lay,Doncaster 11:04,2. Grouchos Eubank,lay,8.4,won,1.28
+2026-12-19T11:08+00:00,random_back,Doncaster 11:04,6. Killieford Zoe,back,10.5,lost,-10.0
+2026-12-19T11:15+00:00,random_back,Monmore 11:01,3. Aero Hamilton,back,2.48,lost,-10.0
+2026-12-19T11:15+00:00,drifter_lay,Romford 11:09,3. Roxys Mars,lay,8.6,won,1.25
+2026-12-19T11:15+00:00,random_back,Romford 11:09,3. Roxys Mars,back,8.0,lost,-10.0
+2026-12-19T11:22+00:00,random_back,Monmore 11:18,2. Stormy Bonito,back,3.1,lost,-10.0
+2026-12-19T11:37+00:00,drifter_lay,Monmore 11:34,1. Staffordstownash,lay,7.4,won,1.48
+2026-12-19T11:37+00:00,random_back,Monmore 11:34,2. Tullymurry India,back,2.72,lost,-10.0
+2026-12-19T12:00+00:00,random_back,Doncaster 11:54,3. Times Are Bad,back,3.8,lost,-10.0
+2026-12-19T12:15+00:00,drifter_lay,Monmore 12:09,6. Kittys Shop,lay,7.8,won,1.4
+2026-12-19T12:15+00:00,random_back,Monmore 12:09,3. Paradise Gomez,back,3.5,lost,-10.0
+2026-12-19T12:22+00:00,random_back,Romford 12:18,5. Express Tag,back,11.0,lost,-10.0
+2026-12-19T12:30+00:00,random_back,Monmore 12:26,1. Mahomes Magic,back,3.6,lost,-10.0
+2026-12-19T12:38+00:00,random_back,Romford 12:34,4. Aint Bothered,back,2.18,won,11.21
+2026-12-19T12:53+00:00,drifter_lay,Doncaster 12:46,2. Tommys Flavour,lay,7.2,won,1.53
+2026-12-19T12:53+00:00,random_back,Doncaster 12:46,4. Droopys Podium,back,5.9,lost,-10.0
+2026-12-19T12:57+00:00,drifter_lay,Romford 12:51,5. Carlow Road,lay,6.2,won,1.83
+2026-12-19T12:57+00:00,random_back,Romford 12:51,2. Roxana,back,3.85,lost,-10.0
+2026-12-19T13:01+00:00,random_back,Monmore 12:59,4. Easy Bubbles,back,2.8,lost,-10.0
+2026-12-19T13:10+00:00,drifter_lay,Doncaster 13:03,3. Zari Sam,lay,5.8,won,1.98
+2026-12-19T13:10+00:00,random_back,Doncaster 13:03,4. Easy Guy,back,5.6,lost,-10.0
+2026-12-19T13:13+00:00,drifter_lay,Romford 13:08,1. Sparkling Katie,lay,6.6,lost,-10.0
+2026-12-19T13:20+00:00,random_back,Monmore 13:17,4. Lukey Bee,back,4.2,lost,-10.0
+2026-12-19T13:24+00:00,random_back,Doncaster 13:19,5. Swift Kev,back,11.5,lost,-10.0
+2026-12-19T13:31+00:00,random_back,Romford 13:26,3. Riptide,back,5.1,lost,-10.0
+2026-12-19T13:31+00:00,drifter_lay,Romford 13:26,5. Up The Fulham,lay,8.8,won,1.22
+2026-12-19T13:46+00:00,random_back,Romford 13:42,1. Velvet Murillo,back,3.6,lost,-10.0
+2026-12-19T14:15+00:00,random_back,Monmore 14:07,6. Boxing Friends,back,3.25,won,21.38
+2026-12-19T14:15+00:00,longshot_lay,Monmore 14:07,2. Nametab Orion,lay,24.0,won,0.41
+2026-12-19T14:45+00:00,random_back,Towcester 14:38,5. Jacktavern Susie,back,3.8,lost,-10.0
+2026-12-19T14:52+00:00,random_back,Newcastle 14:48,4. Opera Boy,back,29.0,won,266.0
+2026-12-19T14:52+00:00,longshot_lay,Newcastle 14:48,3. Our Chief,lay,21.0,won,0.47
+2026-12-19T15:15+00:00,longshot_lay,Newcastle 15:08,6. Alnwick Barney,lay,24.0,won,0.41
+2026-12-19T15:21+00:00,random_back,Towcester 15:18,3. Lion King,back,4.1,lost,-10.0
+2026-12-19T15:45+00:00,random_back,Towcester 15:38,4. Salthill Selby,back,9.4,lost,-10.0
+2026-12-19T15:53+00:00,random_back,Newcastle 15:48,2. Wanted Bocko,back,5.0,lost,-10.0
+2026-12-19T16:20+00:00,steamer_back,Towcester 16:18,2. Klassical Hoffa,back,2.14,won,10.83
+2026-12-19T16:45+00:00,random_back,Towcester 16:38,1. Sapphire Wolf,back,7.8,won,64.6
+2026-12-19T17:08+00:00,random_back,Newcastle 16:48,5. Erebor,back,8.4,lost,-10.0
+2026-12-19T17:22+00:00,drifter_lay,Towcester 17:18,2. Dunbolg Grove,lay,4.7,won,2.57
+2026-12-19T17:22+00:00,random_back,Towcester 17:18,3. Unlikely Sadie,back,6.8,lost,-10.0
+2026-12-19T17:27+00:00,random_back,Newcastle 17:24,1. Brickkiln Matty,back,12.0,lost,-10.0
+2026-12-19T17:32+00:00,random_back,Central Park 17:30,5. Glenhead Tom,back,6.6,lost,-10.0
+2026-12-19T17:39+00:00,random_back,Towcester 17:36,2. Cul Na Braithre,back,4.3,lost,-10.0
+2026-12-19T17:39+00:00,drifter_lay,Towcester 17:36,5. Benjamin Barclay,lay,8.6,won,1.25
+2026-12-19T18:00+00:00,random_back,Star Pelaw 17:47,1. Popper Jon,back,3.15,lost,-10.0
+2026-12-19T18:00+00:00,random_back,Towcester 17:55,1. Miss Monaco,back,4.3,lost,-10.0
+2026-12-19T18:09+00:00,steamer_back,Star Pelaw 18:04,1. Fruity Winnings,back,3.2,lost,-10.0
+2026-12-19T18:15+00:00,drifter_lay,Hove 18:06,6. Millers Gem,lay,7.4,won,1.48
+2026-12-19T18:15+00:00,random_back,Hove 18:06,6. Millers Gem,back,7.0,lost,-10.0
+2026-12-19T18:15+00:00,drifter_lay,Central Park 18:10,3. Noire Bella,lay,7.0,won,1.58
+2026-12-19T18:24+00:00,random_back,Nottingham 18:20,2. Mid Tipp Festy,back,4.8,lost,-10.0
+2026-12-19T18:30+00:00,random_back,Star Pelaw 18:21,2. Glengar Onyx,back,7.0,lost,-10.0
+2026-12-19T18:37+00:00,random_back,Monmore 18:34,4. Allowdale Risoto,back,2.48,won,14.06
+2026-12-19T18:45+00:00,random_back,Nottingham 18:38,6. Worra Babe,back,14.5,lost,-10.0
+2026-12-19T18:50+00:00,random_back,Hove 18:46,1. Speed Time,back,7.0,lost,-10.0
+2026-12-19T18:54+00:00,random_back,Central Park 18:50,2. Hesarightbucko,back,13.0,lost,-10.0
+2026-12-19T19:00+00:00,random_back,Monmore 18:54,1. Strike It Skye,back,1.54,lost,-10.0
+2026-12-19T19:06+00:00,random_back,Romford 19:02,4. Dans Peach,back,3.35,lost,-10.0
+2026-12-19T19:15+00:00,steamer_back,Hove 19:06,3. Cloheena Caelan,back,3.05,lost,-10.0
+2026-12-19T19:15+00:00,random_back,Hove 19:06,3. Cloheena Caelan,back,3.05,lost,-10.0
+2026-12-19T19:15+00:00,random_back,Yarmouth 19:08,5. Drombeg Lyra,back,8.2,won,68.4
+2026-12-19T19:30+00:00,drifter_lay,Romford 19:22,6. Kilara Zach,lay,6.8,won,1.64
+2026-12-19T19:30+00:00,random_back,Romford 19:22,4. Lil Bo Beep,back,6.0,won,47.5
+2026-12-19T19:30+00:00,random_back,Doncaster 19:24,4. Butterbride Fiz,back,4.1,lost,-10.0
+2026-12-19T19:32+00:00,random_back,Hove 19:26,5. Burrows Fizz,back,4.5,won,33.25
+2026-12-19T19:37+00:00,random_back,Star Pelaw 19:31,3. Meenagh Milan,back,4.4,lost,-10.0
+2026-12-19T19:39+00:00,longshot_lay,Monmore 19:34,5. Gruszka,lay,22.0,won,0.45
+2026-12-19T19:39+00:00,random_back,Monmore 19:34,3. Rallying Cash,back,23.0,lost,-10.0
+2026-12-19T19:45+00:00,random_back,Yarmouth 19:41,6. Cape Exile,back,2.4,lost,-10.0
+2026-12-19T19:52+00:00,drifter_lay,Hove 19:46,4. No Jockey Needed,lay,8.0,won,1.36
+2026-12-19T19:52+00:00,random_back,Hove 19:46,3. Dereks Legend,back,14.0,lost,-10.0
+2026-12-19T20:00+00:00,random_back,Star Pelaw 19:51,5. Wanganui Wanda,back,4.7,lost,-10.0
+2026-12-19T20:06+00:00,random_back,Romford 20:02,3. Pouldarrig Beaut,back,6.2,won,49.4
+2026-12-19T20:15+00:00,random_back,Hove 20:06,3. Tea For Me,back,5.5,lost,-10.0
+2026-12-19T20:15+00:00,random_back,Central Park 20:10,2. Alright Bullet,back,4.0,lost,-10.0
+2026-12-19T20:17+00:00,drifter_lay,Star Pelaw 20:09,6. Clonlost Dexter,lay,3.6,won,3.65
+2026-12-19T20:17+00:00,random_back,Star Pelaw 20:09,3. Loxleys Ace,back,8.2,lost,-10.0
+2026-12-19T20:20+00:00,random_back,Yarmouth 20:17,2. Decoy Harper,back,4.6,lost,-10.0
+2026-12-19T20:26+00:00,random_back,Romford 20:22,4. Swabys Romily,back,8.6,lost,-10.0
+2026-12-19T20:30+00:00,drifter_lay,Star Pelaw 20:26,2. Dower Skippy,lay,7.8,won,1.4
+2026-12-19T20:30+00:00,random_back,Star Pelaw 20:26,4. Shesasassylassy,back,3.3,lost,-10.0
+2026-12-19T20:42+00:00,drifter_lay,Yarmouth 20:37,6. Foxrock Sarrita,lay,4.6,won,2.64
+2026-12-19T20:49+00:00,random_back,Hove 20:46,5. Drive On Annie,back,5.8,lost,-10.0
+2026-12-19T20:50+00:00,random_back,Star Pelaw 20:43,5. Bloos Miss Macy,back,6.0,won,47.5
+2026-12-19T20:53+00:00,random_back,Central Park 20:50,6. Tullig Wildcat,back,2.04,won,9.88
+2026-12-19T21:01+00:00,random_back,Yarmouth 20:56,5. Slick Senator,back,2.64,lost,-10.0
+2026-12-19T21:07+00:00,drifter_lay,Star Pelaw 21:01,5. Rubber Ducky,lay,7.8,won,1.4
+2026-12-19T21:07+00:00,random_back,Star Pelaw 21:01,1. Badger Trippet,back,3.05,lost,-10.0
+2026-12-19T21:15+00:00,random_back,Hove 21:06,3. Cushie Maisie,back,10.0,won,85.5
+2026-12-19T21:15+00:00,random_back,Central Park 21:10,1. Princess Matilda,back,4.5,lost,-10.0
+2026-12-19T21:21+00:00,random_back,Nottingham 21:18,2. Ruths Lass,back,5.3,lost,-10.0
+2026-12-19T21:21+00:00,longshot_lay,Nottingham 21:18,5. Centenarys Leo,lay,24.0,won,0.41
+2026-12-19T21:30+00:00,random_back,Romford 21:22,5. Droopys Chef,back,3.4,won,22.8
+2026-12-19T21:33+00:00,random_back,Hove 21:26,6. Behemoth,back,7.6,lost,-10.0
+2026-12-19T21:39+00:00,drifter_lay,Monmore 21:34,2. Kilara Kopeck,lay,6.6,won,1.7
+2026-12-19T21:39+00:00,random_back,Monmore 21:34,2. Kilara Kopeck,back,6.2,lost,-10.0
+2026-12-19T21:45+00:00,random_back,Nottingham 21:38,1. Kelva Brie,back,3.1,lost,-10.0
+2026-12-19T21:53+00:00,random_back,Monmore 21:50,6. Dorada Bionic,back,4.1,lost,-10.0
+2026-12-19T22:00+00:00,random_back,Nottingham 21:54,1. Swift Cezar,back,4.9,won,37.05
+2026-12-19T22:07+00:00,random_back,Romford 22:02,5. Clovass Spice,back,5.8,lost,-10.0
+2026-12-19T22:07+00:00,random_back,Yarmouth 22:04,4. Strathrannoch,back,2.68,lost,-10.0
+2026-12-19T22:30+00:00,random_back,Romford 22:20,3. Bubbly Babs,back,5.8,lost,-10.0
+2026-12-20T10:15+00:00,random_back,Valley 10:11,5. Gizmo Cashout,back,2.76,lost,-10.0
+2026-12-20T10:31+00:00,random_back,Valley 10:26,2. Evening Blues,back,2.42,lost,-10.0
+2026-12-20T10:39+00:00,drifter_lay,Doncaster 10:32,4. Daleroad Dasher,lay,6.8,won,1.64
+2026-12-20T10:39+00:00,random_back,Doncaster 10:32,6. Easy Way,back,4.3,lost,-10.0
+2026-12-20T11:00+00:00,random_back,Doncaster 10:48,5. Killduff Sasha,back,10.0,lost,-10.0
+2026-12-20T11:09+00:00,random_back,Doncaster 11:04,5. Cockneys Tyson,back,9.6,lost,-10.0
+2026-12-20T11:15+00:00,random_back,Sunderland 11:09,3. Notorious Nell,back,2.82,won,17.29
+2026-12-20T11:22+00:00,random_back,Yarmouth 11:18,4. Amber Bob,back,1.92,lost,-10.0
+2026-12-20T11:38+00:00,random_back,Yarmouth 11:34,4. Lady Szarbo,back,2.14,won,10.83
+2026-12-20T11:45+00:00,random_back,Doncaster 11:38,1. Redbrick Iceman,back,3.45,lost,-10.0
+2026-12-20T12:00+00:00,random_back,Yarmouth 11:52,1. Cockneys Mufasa,back,4.3,lost,-10.0
+2026-12-20T12:00+00:00,drifter_lay,Yarmouth 11:52,4. Good Pearl,lay,7.2,won,1.53
+2026-12-20T12:00+00:00,drifter_lay,Doncaster 11:54,6. Ketchup On Me,lay,8.2,lost,-10.0
+2026-12-20T12:00+00:00,random_back,Doncaster 11:54,3. Run In Water,back,5.4,lost,-10.0
+2026-12-20T12:04+00:00,random_back,Sunderland 12:01,2. Drimeen Blue,back,6.0,won,47.5
+2026-12-20T12:15+00:00,random_back,Yarmouth 12:09,4. Roro Coco,back,2.1,won,10.45
+2026-12-20T12:20+00:00,drifter_lay,Sunderland 12:18,6. Cyclers Deran,lay,8.0,won,1.36
+2026-12-20T12:20+00:00,random_back,Sunderland 12:18,6. Cyclers Deran,back,7.2,lost,-10.0
+2026-12-20T12:30+00:00,random_back,Valley 12:21,3. Determined Orla,back,7.2,lost,-10.0
+2026-12-20T12:31+00:00,random_back,Yarmouth 12:26,1. Ballinabola Iris,back,3.95,lost,-10.0
+2026-12-20T12:37+00:00,random_back,Sunderland 12:34,4. Aughabeg Glory,back,11.0,lost,-10.0
+2026-12-20T12:51+00:00,random_back,Doncaster 12:46,5. Shackelton Ace,back,2.38,won,13.11
+2026-12-20T13:00+00:00,random_back,Sunderland 12:51,3. Kerabellec Delph,back,9.4,lost,-10.0
+2026-12-20T13:00+00:00,longshot_lay,Valley 12:54,6. Hawkfield Taken,lay,22.0,won,0.45
+2026-12-20T13:00+00:00,random_back,Valley 12:54,1. Lucky Luciano,back,9.2,won,77.9
+2026-12-20T13:15+00:00,random_back,Doncaster 13:03,5. Galloway Gracie,back,4.3,lost,-10.0
+2026-12-20T13:15+00:00,drifter_lay,Sunderland 13:08,4. Kildonogue Bucks,lay,8.8,won,1.22
+2026-12-20T13:15+00:00,random_back,Sunderland 13:08,5. Hollyhill Beauty,back,5.9,lost,-10.0
+2026-12-20T13:21+00:00,drifter_lay,Yarmouth 13:17,4. Murrow Tambora,lay,7.2,won,1.53
+2026-12-20T13:21+00:00,random_back,Yarmouth 13:17,4. Murrow Tambora,back,6.8,lost,-10.0
+2026-12-20T13:24+00:00,drifter_lay,Doncaster 13:19,6. Grouchos Smasher,lay,4.8,won,2.5
+2026-12-20T13:24+00:00,random_back,Doncaster 13:19,4. Cockneys Shiloh,back,3.15,won,20.43
+2026-12-20T13:30+00:00,random_back,Sunderland 13:26,4. Hollyhill Layla,back,9.8,lost,-10.0
+2026-12-20T13:39+00:00,random_back,Yarmouth 13:33,3. Sailorshomexocet,back,3.5,won,23.75
+2026-12-20T13:55+00:00,random_back,Yarmouth 13:51,6. Pharos,back,4.1,lost,-10.0
+2026-12-20T14:03+00:00,random_back,Sunderland 13:59,3. My Solitude,back,3.55,lost,-10.0
+2026-12-20T14:12+00:00,random_back,Yarmouth 14:07,5. Never Ever,back,6.8,lost,-10.0
+2026-12-20T14:17+00:00,random_back,Sunderland 14:14,6. Swift Verified,back,3.95,lost,-10.0
+2026-12-20T14:30+00:00,random_back,Hove 14:23,5. Dinner Billycat,back,5.3,lost,-10.0
+2026-12-20T14:45+00:00,random_back,Towcester 14:36,4. Passau,back,7.4,lost,-10.0
+2026-12-20T14:45+00:00,random_back,Hove 14:41,3. Brideside Belle,back,3.7,lost,-10.0
+2026-12-20T14:45+00:00,steamer_back,Hove 14:41,2. Here We Are,back,3.4,won,22.8
+2026-12-20T14:51+00:00,random_back,Sheffield 14:48,4. Carrabbas,back,4.5,lost,-10.0
+2026-12-20T15:06+00:00,random_back,Hove 15:01,5. Sly Ash,back,8.2,won,68.4
+2026-12-20T15:22+00:00,random_back,Hove 15:19,1. Punkrock Hotshot,back,3.85,lost,-10.0
+2026-12-20T15:37+00:00,steamer_back,Towcester 15:32,3. Alright Precious,back,2.8,won,17.1
+2026-12-20T15:45+00:00,random_back,Hove 15:38,6. Jacktavern Boom,back,4.0,lost,-10.0
+2026-12-20T16:00+00:00,drifter_lay,Towcester 15:51,1. Rallying Jack,lay,6.8,won,1.64
+2026-12-20T16:01+00:00,random_back,Hove 15:57,3. Work Her Head,back,2.08,lost,-10.0
+2026-12-20T16:18+00:00,random_back,Towcester 16:09,3. Romantic Bingo,back,6.2,lost,-10.0
+2026-12-20T16:18+00:00,random_back,Hove 16:16,3. Southafrikka,back,5.1,lost,-10.0
+2026-12-20T16:30+00:00,drifter_lay,Sheffield 16:22,6. Romeo Dutch,lay,6.8,won,1.64
+2026-12-20T16:45+00:00,random_back,Sheffield 16:41,6. Fabulous Rosario,back,13.0,lost,-10.0
+2026-12-20T16:52+00:00,random_back,Towcester 16:47,2. Tre Cool,back,3.5,lost,-10.0
+2026-12-20T17:00+00:00,longshot_lay,Hove 16:53,2. Sussex Lightning,lay,22.0,won,0.45
+2026-12-20T17:00+00:00,random_back,Hove 16:53,3. Close To You,back,4.6,won,34.2
+2026-12-20T17:15+00:00,random_back,Towcester 17:06,3. Gurtnacrehy Noah,back,5.3,lost,-10.0
+2026-12-20T17:33+00:00,random_back,Towcester 17:24,1. Maglass Rambler,back,5.1,lost,-10.0
+2026-12-20T17:33+00:00,drifter_lay,Towcester 17:24,1. Maglass Rambler,lay,6.4,won,1.76
+2026-12-20T17:34+00:00,random_back,Hove 17:31,4. Hypnodisc,back,3.2,lost,-10.0
+2026-12-20T17:45+00:00,random_back,Sheffield 17:37,6. Romeo Cobra,back,9.8,lost,-10.0
+2026-12-20T18:11+00:00,drifter_lay,Kinsley 18:08,6. Swift Lambada,lay,8.2,won,1.32
+2026-12-20T18:11+00:00,random_back,Kinsley 18:08,3. Hazelgrove Petra,back,7.2,lost,-10.0
+2026-12-20T18:30+00:00,random_back,Kinsley 18:26,2. Shady Della,back,3.8,lost,-10.0
+2026-12-20T18:32+00:00,random_back,Towcester 18:02,3. The Rising Sun,back,5.2,won,39.9
+2026-12-20T19:19+00:00,random_back,Kinsley 19:16,4. Aoibheanns Ace,back,5.1,lost,-10.0
+2026-12-20T19:52+00:00,random_back,Kinsley 19:33,1. Hazelgrove Sara,back,8.4,won,70.3
+2026-12-20T20:01+00:00,random_back,Kinsley 19:49,1. Chosen Lady,back,9.0,won,76.0
+2026-12-20T20:16+00:00,random_back,Kinsley 20:07,5. Deecee Alpha,back,5.9,lost,-10.0
+2026-12-20T20:31+00:00,random_back,Kinsley 20:24,5. Accumulate,back,7.0,lost,-10.0
+2026-12-20T21:00+00:00,random_back,Kinsley 20:41,1. Dairyland Jose,back,8.8,lost,-10.0
+2026-12-21T10:35+00:00,random_back,Harlow 10:32,3. Fenview Hazel,back,5.3,lost,-10.0
+2026-12-21T11:05+00:00,random_back,Dunstall Park 11:01,5. Rapido Beat,back,2.72,lost,-10.0
+2026-12-21T11:06+00:00,drifter_lay,Harlow 11:04,1. Cofam Girl,lay,6.8,won,1.64
+2026-12-21T11:06+00:00,random_back,Harlow 11:04,1. Cofam Girl,back,6.4,lost,-10.0
+2026-12-21T11:22+00:00,random_back,Dunstall Park 11:18,3. Klassical Rog,back,3.95,lost,-10.0
+2026-12-21T11:22+00:00,drifter_lay,Dunstall Park 11:18,2. Blazeaway Jorge,lay,7.8,won,1.4
+2026-12-21T11:39+00:00,steamer_back,Dunstall Park 11:34,4. Springfield Ella,back,2.12,lost,-10.0
+2026-12-21T11:39+00:00,random_back,Dunstall Park 11:34,1. Mohican Cookie,back,6.0,lost,-10.0
+2026-12-21T11:45+00:00,drifter_lay,Harlow 11:38,6. Ballinabola Vol,lay,3.85,won,3.33
+2026-12-21T11:45+00:00,random_back,Harlow 11:38,4. Moaning Gamble,back,3.6,lost,-10.0
+2026-12-21T11:54+00:00,random_back,Dunstall Park 11:52,6. Anchor Banken,back,7.2,lost,-10.0
+2026-12-21T12:00+00:00,random_back,Harlow 11:54,6. Likely Lads,back,3.55,lost,-10.0
+2026-12-21T12:06+00:00,random_back,Romford 12:01,4. Zenith Legend,back,10.5,lost,-10.0
+2026-12-21T12:23+00:00,drifter_lay,Romford 12:18,1. Siennasbabyangel,lay,6.6,won,1.7
+2026-12-21T12:23+00:00,random_back,Romford 12:18,3. Getaway Jay Jay,back,5.6,lost,-10.0
+2026-12-21T12:30+00:00,drifter_lay,Dunstall Park 12:26,5. Cross Keys Vixon,lay,7.6,won,1.44
+2026-12-21T12:30+00:00,random_back,Dunstall Park 12:26,6. Society Paddy,back,6.4,lost,-10.0
+2026-12-21T12:39+00:00,steamer_back,Romford 12:34,3. Snoozing Bow,back,2.18,won,11.21
+2026-12-21T12:39+00:00,longshot_lay,Romford 12:34,5. Da Young Lad,lay,29.0,won,0.34
+2026-12-21T12:45+00:00,random_back,Dunstall Park 12:42,4. Woolleys Wonder,back,4.4,won,32.3
+2026-12-21T12:49+00:00,drifter_lay,Harlow 12:46,4. Barrington Chap,lay,8.0,lost,-10.0
+2026-12-21T12:49+00:00,random_back,Harlow 12:46,6. Running Slim,back,3.25,lost,-10.0
+2026-12-21T13:00+00:00,random_back,Romford 12:51,5. Crafty San Siro,back,5.3,lost,-10.0
+2026-12-21T13:06+00:00,random_back,Harlow 13:03,1. Muinteoir Jane,back,4.1,lost,-10.0
+2026-12-21T13:15+00:00,drifter_lay,Romford 13:08,2. Bacon Hotpot,lay,4.9,won,2.44
+2026-12-21T13:15+00:00,random_back,Romford 13:08,4. Ballymac Agatha,back,3.9,lost,-10.0
+2026-12-21T13:20+00:00,random_back,Dunstall Park 13:17,4. Last Dance Hoffa,back,6.8,lost,-10.0
+2026-12-21T13:31+00:00,random_back,Romford 13:26,3. Buckos Auntie,back,5.1,lost,-10.0
+2026-12-21T13:37+00:00,random_back,Dunstall Park 13:33,4. Barnagrane Dream,back,3.6,lost,-10.0
+2026-12-21T13:37+00:00,longshot_lay,Dunstall Park 13:33,6. Daring Smurf,lay,25.0,won,0.4
+2026-12-21T13:39+00:00,drifter_lay,Harlow 13:37,3. Moaning Taylor,lay,6.8,won,1.64
+2026-12-21T13:39+00:00,random_back,Harlow 13:37,5. Doggy Parton,back,5.4,won,41.8
+2026-12-21T13:54+00:00,drifter_lay,Dunstall Park 13:51,1. Final Opal,lay,6.8,lost,-10.0
+2026-12-21T13:54+00:00,random_back,Dunstall Park 13:51,2. Sporting Mate,back,3.2,lost,-10.0
+2026-12-21T14:30+00:00,random_back,Monmore 14:23,6. El Barno Blitz,back,4.5,lost,-10.0
+2026-12-21T14:38+00:00,drifter_lay,Central Park 14:36,3. Aero Spears,lay,8.2,won,1.32
+2026-12-21T14:38+00:00,random_back,Central Park 14:36,6. Speedy Bas,back,2.8,won,17.1
+2026-12-21T14:44+00:00,random_back,Monmore 14:41,3. Aero Ennis,back,4.2,lost,-10.0
+2026-12-21T14:48+00:00,random_back,Doncaster 14:44,6. Hollyhill Mojo,back,3.9,lost,-10.0
+2026-12-21T14:51+00:00,random_back,Sunderland 14:48,4. Chiltern Lily,back,4.3,lost,-10.0
+2026-12-21T14:58+00:00,random_back,Central Park 14:54,3. Hollyoak Siobhan,back,4.2,lost,-10.0
+2026-12-21T15:08+00:00,random_back,Doncaster 15:03,6. Up North,back,1.79,lost,-10.0
+2026-12-21T15:15+00:00,random_back,Sunderland 15:07,3. Ballyquin Izzy,back,3.8,won,26.6
+2026-12-21T15:24+00:00,random_back,Monmore 15:19,4. Aero Walsh,back,4.3,lost,-10.0
+2026-12-21T15:30+00:00,drifter_lay,Doncaster 15:22,1. Tommys Dolly,lay,5.5,won,2.11
+2026-12-21T15:30+00:00,random_back,Doncaster 15:22,1. Tommys Dolly,back,5.4,lost,-10.0
+2026-12-21T15:30+00:00,random_back,Sunderland 15:26,5. Rising Delight,back,14.0,lost,-10.0
+2026-12-21T15:35+00:00,random_back,Central Park 15:32,3. Mole Or Toad,back,7.6,lost,-10.0
+2026-12-21T15:54+00:00,random_back,Central Park 15:51,6. Lilywhite Sparks,back,6.6,lost,-10.0
+2026-12-21T16:06+00:00,random_back,Sunderland 16:03,4. Hollyhill Milly,back,4.8,won,36.1
+2026-12-21T16:22+00:00,random_back,Doncaster 16:18,2. Mahomes,back,3.95,lost,-10.0
+2026-12-21T16:30+00:00,random_back,Sunderland 16:22,3. Linton Diva,back,5.9,lost,-10.0
+2026-12-21T16:37+00:00,random_back,Monmore 16:34,3. Magical Sean,back,3.1,lost,-10.0
+2026-12-21T16:45+00:00,random_back,Doncaster 16:37,2. Kanturk Bella,back,7.8,lost,-10.0
+2026-12-21T16:45+00:00,random_back,Sunderland 16:41,4. Balmoral Ada,back,3.75,lost,-10.0
+2026-12-21T16:51+00:00,random_back,Central Park 16:47,1. Hollyoak Ronald,back,3.35,lost,-10.0
+2026-12-21T17:00+00:00,drifter_lay,Monmore 16:53,2. Tullymurry Rishi,lay,7.6,won,1.44
+2026-12-21T17:00+00:00,random_back,Monmore 16:53,5. Droopys Melon,back,4.9,lost,-10.0
+2026-12-21T17:00+00:00,random_back,Doncaster 16:56,6. Redbrick Daisy,back,1.96,lost,-10.0
+2026-12-21T17:15+00:00,drifter_lay,Central Park 17:06,3. Midian Connie,lay,8.4,won,1.28
+2026-12-21T17:21+00:00,random_back,Sunderland 17:18,3. Autumn Athlete,back,3.95,lost,-10.0
+2026-12-21T17:30+00:00,random_back,Central Park 17:24,2. Roseville Icon,back,8.4,lost,-10.0
+2026-12-21T17:33+00:00,random_back,Monmore 17:31,3. Droopys Fusion,back,2.82,won,17.29
+2026-12-21T17:39+00:00,random_back,Sunderland 17:37,3. Easy Caoimhe,back,7.6,lost,-10.0
+2026-12-21T18:01+00:00,random_back,Sunderland 17:56,4. Westforth Lynett,back,6.8,lost,-10.0
+2026-12-21T18:05+00:00,random_back,Central Park 18:02,4. Senahel Bobby,back,6.6,lost,-10.0
+2026-12-21T18:15+00:00,random_back,Towcester 18:08,3. Johnie Oh,back,5.1,lost,-10.0
+2026-12-21T18:15+00:00,random_back,Harlow 18:11,3. Aughermon Pat,back,6.8,lost,-10.0
+2026-12-21T18:30+00:00,random_back,Towcester 18:26,1. Orcas Icon,back,4.7,lost,-10.0
+2026-12-21T18:45+00:00,random_back,Nottingham 18:37,6. Honeyhill Lottie,back,5.1,lost,-10.0
+2026-12-21T18:49+00:00,drifter_lay,Harlow 18:46,6. Yo Rons Wrecker,lay,4.8,won,2.5
+2026-12-21T18:49+00:00,random_back,Harlow 18:46,1. Harriestown Kate,back,5.6,lost,-10.0
+2026-12-21T18:51+00:00,longshot_lay,Yarmouth 18:48,1. Gudhandfreebie,lay,29.0,won,0.34
+2026-12-21T18:51+00:00,random_back,Yarmouth 18:48,1. Gudhandfreebie,back,26.0,lost,-10.0
+2026-12-21T19:06+00:00,random_back,Harlow 19:04,1. Rathmeehan Honey,back,6.0,lost,-10.0
+2026-12-21T19:09+00:00,random_back,Yarmouth 19:06,3. Backing It Up,back,2.54,lost,-10.0
+2026-12-21T19:15+00:00,drifter_lay,Nottingham 19:11,3. Skeard Noah,lay,6.6,won,1.7
+2026-12-21T19:30+00:00,random_back,Harlow 19:24,1. Battle Pat,back,6.2,lost,-10.0
+2026-12-21T19:36+00:00,random_back,Towcester 19:33,4. Ballycleary Sass,back,4.4,won,32.3
+2026-12-21T19:53+00:00,random_back,Towcester 19:49,1. Hitthelids Stevo,back,3.95,lost,-10.0
+2026-12-21T19:53+00:00,drifter_lay,Towcester 19:49,6. Moredramakirstie,lay,7.6,won,1.44
+2026-12-21T20:00+00:00,random_back,Yarmouth 19:56,1. Westway Buzz,back,5.6,won,43.7
+2026-12-21T20:05+00:00,drifter_lay,Nottingham 20:01,5. Skeard Daisy May,lay,5.9,won,1.94
+2026-12-21T20:05+00:00,random_back,Nottingham 20:01,6. Droopys Chiesa,back,9.0,lost,-10.0
+2026-12-21T20:15+00:00,random_back,Towcester 20:07,4. Hiya Salah,back,5.8,won,45.6
+2026-12-21T20:30+00:00,random_back,Towcester 20:24,1. Great Time,back,4.3,lost,-10.0
+2026-12-21T20:45+00:00,random_back,Nottingham 20:36,1. Salacres Machine,back,10.0,lost,-10.0
+2026-12-21T20:45+00:00,random_back,Towcester 20:41,2. Athy Town,back,5.7,lost,-10.0
+2026-12-21T20:50+00:00,random_back,Yarmouth 20:47,4. Dark Rum Chaser,back,4.1,won,29.45
+2026-12-21T20:50+00:00,longshot_lay,Yarmouth 20:47,2. Homesick Blues,lay,29.0,won,0.34
+2026-12-21T21:00+00:00,random_back,Nottingham 20:54,1. Vialli,back,7.8,lost,-10.0
+2026-12-21T21:06+00:00,random_back,Yarmouth 21:04,6. Rumour Has It,back,3.05,lost,-10.0
+2026-12-21T21:23+00:00,random_back,Towcester 21:16,1. Freyas Tiger,back,7.6,lost,-10.0
+2026-12-21T21:30+00:00,random_back,Yarmouth 21:23,6. Saleen Ace,back,4.8,lost,-10.0
+2026-12-21T21:50+00:00,random_back,Nottingham 21:46,2. Newinn Jolly,back,1.29,won,2.76
+2026-12-22T11:04+00:00,random_back,Sheffield 11:01,1. Catunda Sydney,back,6.2,lost,-10.0
+2026-12-22T11:15+00:00,random_back,Newcastle 11:09,5. Hesanightmare,back,3.15,lost,-10.0
+2026-12-22T11:31+00:00,random_back,Newcastle 11:27,6. Wraysbury Angel,back,3.9,won,27.55
+2026-12-22T11:37+00:00,random_back,Sheffield 11:34,2. Honour Tracy,back,2.96,won,18.62
+2026-12-22T12:00+00:00,steamer_back,Sheffield 11:52,3. Catunda Esme,back,2.46,won,13.87
+2026-12-22T12:00+00:00,random_back,Sheffield 11:52,6. Veronicasfantasy,back,14.5,lost,-10.0
+2026-12-22T12:05+00:00,random_back,Newcastle 12:01,5. Blackhouseharper,back,9.0,lost,-10.0
+2026-12-22T12:15+00:00,random_back,Sheffield 12:09,2. Scarbados Susie,back,9.2,lost,-10.0
+2026-12-22T12:30+00:00,random_back,Newcastle 12:18,6. Vote For Amber,back,6.0,lost,-10.0
+2026-12-22T12:31+00:00,random_back,Sheffield 12:26,1. Legsintheair,back,5.4,lost,-10.0
+2026-12-22T12:37+00:00,random_back,Newcastle 12:34,1. Coppice Survivor,back,17.0,won,152.0
+2026-12-22T13:00+00:00,random_back,Newcastle 12:51,3. Solway Ruby,back,8.6,lost,-10.0
+2026-12-22T13:15+00:00,random_back,Newcastle 13:08,3. Saleen Alainn,back,4.0,lost,-10.0
+2026-12-22T13:20+00:00,random_back,Sheffield 13:17,2. Speck Of Light,back,3.95,lost,-10.0
+2026-12-22T13:46+00:00,random_back,Newcastle 13:42,2. Wraysbury Jade,back,3.15,lost,-10.0
+2026-12-22T13:53+00:00,random_back,Valley 13:49,5. Crokers Cian,back,7.4,lost,-10.0
+2026-12-22T13:53+00:00,random_back,Sheffield 13:51,3. Carakeel Express,back,9.4,lost,-10.0
+2026-12-22T14:15+00:00,random_back,Sheffield 14:07,3. Fabulous Xandee,back,2.4,lost,-10.0
+2026-12-22T14:15+00:00,random_back,Valley 14:08,1. Indian Night,back,2.2,lost,-10.0
+2026-12-22T14:30+00:00,random_back,Romford 14:23,3. Endova Swift,back,3.7,lost,-10.0
+2026-12-22T14:30+00:00,drifter_lay,Romford 14:23,1. Jeopardy Panther,lay,8.0,won,1.36
+2026-12-22T14:30+00:00,drifter_lay,Valley 14:26,2. Spice Bag,lay,6.8,won,1.64
+2026-12-22T14:30+00:00,random_back,Valley 14:26,4. Kansas City Life,back,2.68,lost,-10.0
+2026-12-22T14:33+00:00,random_back,Monmore 14:31,1. Sporting Legion,back,7.6,lost,-10.0
+2026-12-22T14:51+00:00,random_back,Monmore 14:49,5. Soap Box Surfer,back,7.0,lost,-10.0
+2026-12-22T15:00+00:00,drifter_lay,Romford 14:41,2. Slick Harry,lay,6.6,void,0.0
+2026-12-22T15:00+00:00,random_back,Romford 14:41,3. Slipalong Ace,back,10.0,lost,-10.0
+2026-12-22T15:05+00:00,random_back,Valley 15:03,3. Back Ofthe Net,back,3.15,lost,-10.0
+2026-12-22T15:15+00:00,random_back,Monmore 15:09,3. Get In Line,back,5.4,lost,-10.0
+2026-12-22T15:24+00:00,random_back,Romford 15:19,4. Deelish Dawn,back,4.9,won,37.05
+2026-12-22T15:30+00:00,drifter_lay,Valley 15:22,2. Belfast Born,lay,6.6,won,1.7
+2026-12-22T15:30+00:00,random_back,Valley 15:22,4. Hawkfield Zoom,back,3.9,lost,-10.0
+2026-12-22T15:30+00:00,drifter_lay,Monmore 15:27,2. Jimmy Shoe Shine,lay,5.2,won,2.26
+2026-12-22T15:45+00:00,random_back,Romford 15:38,4. Broadway Reggie,back,3.25,lost,-10.0
+2026-12-22T15:45+00:00,random_back,Valley 15:41,3. Lady Divine,back,2.62,lost,-10.0
+2026-12-22T15:50+00:00,random_back,Monmore 15:47,2. Anglesey Prime,back,6.8,lost,-10.0
+2026-12-22T16:02+00:00,random_back,Romford 15:57,3. Crafty Boyo,back,3.05,won,19.47
+2026-12-22T16:07+00:00,longshot_lay,Monmore 16:04,2. Aero Gogo,lay,22.0,won,0.45
+2026-12-22T16:07+00:00,random_back,Monmore 16:04,2. Aero Gogo,back,20.0,lost,-10.0
+2026-12-22T16:22+00:00,steamer_back,Valley 16:18,3. Coding,back,1.98,lost,-10.0
+2026-12-22T16:22+00:00,random_back,Valley 16:18,3. Coding,back,1.98,lost,-10.0
+2026-12-22T16:39+00:00,random_back,Romford 16:34,6. Remember Ronnie,back,9.0,lost,-10.0
+2026-12-22T16:45+00:00,random_back,Valley 16:37,4. Taylors Magic,back,4.3,lost,-10.0
+2026-12-22T16:50+00:00,random_back,Monmore 16:24,5. Oblivion (res),back,3.85,lost,-10.0
+2026-12-22T17:00+00:00,random_back,Romford 16:53,3. Minnies Sofia,back,3.0,won,19.0
+2026-12-22T17:30+00:00,drifter_lay,Monmore 17:19,6. Jacktavern Coco,lay,5.4,won,2.16
+2026-12-22T17:30+00:00,random_back,Monmore 17:19,1. Starmount Flash,back,6.6,won,53.2
+2026-12-22T17:35+00:00,random_back,Romford 17:31,3. Itsur View,back,10.5,won,90.25
+2026-12-22T17:41+00:00,random_back,Monmore 17:37,1. Tony The Gent,back,4.5,lost,-10.0
+2026-12-22T17:53+00:00,random_back,Romford 17:49,6. Tea Leaf Thor,back,9.6,won,81.7
+2026-12-22T18:15+00:00,drifter_lay,Towcester 18:08,1. Quivers Bucks,lay,5.6,won,2.07
+2026-12-22T18:15+00:00,random_back,Towcester 18:08,1. Quivers Bucks,back,5.2,lost,-10.0
+2026-12-22T18:31+00:00,random_back,Towcester 18:26,1. Turnpike Blue,back,2.66,lost,-10.0
+2026-12-22T18:45+00:00,random_back,Sunderland 18:37,3. Antigua Iceman,back,4.4,lost,-10.0
+2026-12-22T18:46+00:00,random_back,Towcester 18:42,6. Quest Master,back,2.74,won,16.53
+2026-12-22T18:52+00:00,random_back,Central Park 18:48,2. Insane Bear,back,11.5,lost,-10.0
+2026-12-22T19:00+00:00,longshot_lay,Sunderland 18:53,6. Flying Bocko,lay,30.0,won,0.33
+2026-12-22T19:00+00:00,random_back,Sunderland 18:53,2. Aero Donishall,back,5.8,lost,-10.0
+2026-12-22T19:08+00:00,drifter_lay,Star Pelaw 19:04,4. Society Scary,lay,8.4,won,1.28
+2026-12-22T19:08+00:00,random_back,Star Pelaw 19:04,6. Get Thumper,back,2.38,won,13.11
+2026-12-22T19:09+00:00,random_back,Central Park 19:06,3. Foxwood Zach,back,4.6,lost,-10.0
+2026-12-22T19:22+00:00,random_back,Towcester 19:16,4. Sharp N Smart,back,8.2,lost,-10.0
+2026-12-22T19:30+00:00,drifter_lay,Star Pelaw 19:24,2. Brindle Diva,lay,7.2,won,1.53
+2026-12-22T19:30+00:00,random_back,Star Pelaw 19:24,2. Brindle Diva,back,6.6,lost,-10.0
+2026-12-22T19:39+00:00,drifter_lay,Towcester 19:33,4. Sonic Blitzen,lay,4.4,won,2.79
+2026-12-22T19:39+00:00,random_back,Towcester 19:33,1. Last Race Toni,back,5.8,lost,-10.0
+2026-12-22T19:48+00:00,random_back,Star Pelaw 19:42,6. Haywards Ava,back,5.9,lost,-10.0
+2026-12-22T19:54+00:00,random_back,Towcester 19:49,4. Miss Fire,back,6.8,lost,-10.0
+2026-12-22T20:01+00:00,random_back,Central Park 19:56,2. Stophers Witch,back,12.5,lost,-10.0
+2026-12-22T20:05+00:00,random_back,Sunderland 20:01,3. Parkfield Bella,back,1.66,won,6.27
+2026-12-22T20:09+00:00,random_back,Towcester 20:07,1. Savana Devon,back,3.95,lost,-10.0
+2026-12-22T20:21+00:00,random_back,Star Pelaw 20:16,1. Hi Tyson,back,2.62,lost,-10.0
+2026-12-22T20:24+00:00,random_back,Sunderland 20:19,3. Aulton Susie,back,10.5,lost,-10.0
+2026-12-22T20:35+00:00,longshot_lay,Central Park 20:31,3. Autumn Jane,lay,24.0,won,0.41
+2026-12-22T20:45+00:00,steamer_back,Star Pelaw 20:34,6. Trimmer Thunder,back,4.3,won,31.35
+2026-12-22T20:45+00:00,drifter_lay,Star Pelaw 20:34,3. Mossend Jan,lay,8.0,won,1.36
+2026-12-22T20:45+00:00,random_back,Star Pelaw 20:34,6. Trimmer Thunder,back,4.3,won,31.35
+2026-12-22T20:47+00:00,random_back,Towcester 20:41,3. Brownsdon Max,back,7.2,lost,-10.0
+2026-12-22T20:50+00:00,random_back,Central Park 20:47,2. Weevil Knievel,back,8.8,won,74.1
+2026-12-22T21:00+00:00,random_back,Sunderland 20:54,4. Marwood Magic,back,4.9,lost,-10.0
+2026-12-22T21:09+00:00,random_back,Central Park 21:04,5. Ballymac Pyramid,back,9.4,lost,-10.0
+2026-12-22T21:16+00:00,random_back,Sunderland 21:11,4. You Dont Know,back,8.4,won,70.3
+2026-12-22T21:24+00:00,random_back,Towcester 21:16,3. Greencroft Bruno,back,5.5,lost,-10.0
+2026-12-22T21:30+00:00,random_back,Central Park 21:23,2. Scooby Baroness,back,5.0,lost,-10.0
+2026-12-22T21:49+00:00,random_back,Sunderland 21:46,1. Kilara Majeste,back,11.5,won,99.75
+2026-12-23T10:36+00:00,drifter_lay,Harlow 10:32,2. Salems Disaronno,lay,5.6,won,2.07
+2026-12-23T10:36+00:00,random_back,Harlow 10:32,5. Westway Nelson,back,3.5,lost,-10.0
+2026-12-23T10:49+00:00,random_back,Harlow 10:48,6. Olwinn Jackson,back,4.6,lost,-10.0
+2026-12-23T11:06+00:00,drifter_lay,Harlow 11:04,4. Foxrock Bell,lay,7.4,won,1.48
+2026-12-23T11:06+00:00,random_back,Harlow 11:04,4. Foxrock Bell,back,7.0,lost,-10.0
+2026-12-23T11:15+00:00,random_back,Nottingham 11:09,6. Hitthebottleneil,back,14.0,lost,-10.0
+2026-12-23T11:21+00:00,steamer_back,Monmore 11:19,6. Killimor Canya,back,1.4,won,3.8
+2026-12-23T11:31+00:00,random_back,Nottingham 11:25,3. Rockhouse Woody,back,2.26,won,11.97
+2026-12-23T11:45+00:00,steamer_back,Harlow 11:38,5. Moaning Tank,back,1.79,lost,-10.0
+2026-12-23T11:49+00:00,random_back,Kinsley 11:46,1. Westfield Wispa,back,5.1,lost,-10.0
+2026-12-23T11:54+00:00,random_back,Monmore 11:52,6. Speedy Dog,back,3.8,won,26.6
+2026-12-23T12:00+00:00,random_back,Harlow 11:54,3. Moaning Tom,back,5.3,lost,-10.0
+2026-12-23T12:06+00:00,random_back,Kinsley 12:03,1. Coastal Fever,back,5.8,lost,-10.0
+2026-12-23T12:06+00:00,drifter_lay,Kinsley 12:03,4. Ballintuber Eve,lay,8.6,won,1.25
+2026-12-23T12:15+00:00,random_back,Monmore 12:09,3. Longacres Prince,back,6.0,lost,-10.0
+2026-12-23T12:22+00:00,random_back,Kinsley 12:20,5. Shanahee Brian,back,11.0,won,95.0
+2026-12-23T12:46+00:00,random_back,Monmore 12:42,5. Winterfield Bird,back,5.4,lost,-10.0
+2026-12-23T12:48+00:00,drifter_lay,Harlow 12:46,1. Glynnscross Blue,lay,8.8,won,1.22
+2026-12-23T12:48+00:00,random_back,Harlow 12:46,4. Fortunate Rose,back,2.96,won,18.62
+2026-12-23T12:51+00:00,random_back,Nottingham 12:48,5. Hot Spot Lucy,back,3.1,lost,-10.0
+2026-12-23T12:51+00:00,longshot_lay,Nottingham 12:48,4. Darley Digger,lay,21.0,won,0.47
+2026-12-23T13:00+00:00,random_back,Kinsley 12:53,2. Hollywell Spirit,back,3.35,lost,-10.0
+2026-12-23T13:00+00:00,longshot_lay,Kinsley 12:53,1. Kellyseyenoone,lay,24.0,won,0.41
+2026-12-23T13:06+00:00,drifter_lay,Harlow 13:03,4. Wastehouse Kris,lay,6.8,won,1.64
+2026-12-23T13:06+00:00,random_back,Harlow 13:03,5. Battle Matty,back,7.4,lost,-10.0
+2026-12-23T13:15+00:00,random_back,Nottingham 13:06,6. Leelad,back,5.7,won,44.65
+2026-12-23T13:15+00:00,longshot_lay,Nottingham 13:06,1. Perdey,lay,44.0,won,0.22
+2026-12-23T13:15+00:00,random_back,Kinsley 13:11,5. Individual Man,back,10.5,lost,-10.0
+2026-12-23T13:24+00:00,steamer_back,Nottingham 13:21,4. Alien Emma,back,2.14,lost,-10.0
+2026-12-23T13:45+00:00,random_back,Harlow 13:37,1. Sunnyside Ellie,back,2.96,lost,-10.0
+2026-12-23T13:46+00:00,random_back,Kinsley 13:41,2. Killieford Echo,back,4.5,lost,-10.0
+2026-12-23T13:49+00:00,random_back,Monmore 13:46,3. Darver Spark,back,5.8,lost,-10.0
+2026-12-23T13:53+00:00,longshot_lay,Valley 13:49,5. Battle Taylor,lay,23.0,won,0.43
+2026-12-23T13:53+00:00,random_back,Valley 13:49,5. Battle Taylor,back,21.0,lost,-10.0
+2026-12-23T14:00+00:00,random_back,Nottingham 13:36,1. Salacres Logan,back,14.0,lost,-10.0
+2026-12-23T14:08+00:00,random_back,Monmore 14:04,1. Alien Brat,back,3.1,lost,-10.0
+2026-12-23T14:08+00:00,longshot_lay,Monmore 14:04,2. Elderberry Mhysa,lay,29.0,won,0.34
+2026-12-23T14:15+00:00,random_back,Nottingham 13:52,5. Salacres Ann,back,4.0,lost,-10.0
+2026-12-23T14:30+00:00,random_back,Hove 14:23,6. Seomra Benji,back,5.3,lost,-10.0
+2026-12-23T14:38+00:00,random_back,Doncaster 14:33,3. Blackshore,back,2.9,lost,-10.0
+2026-12-23T14:39+00:00,drifter_lay,Sunderland 14:36,6. Kilwest Joss,lay,5.2,won,2.26
+2026-12-23T14:39+00:00,random_back,Sunderland 14:36,6. Kilwest Joss,back,4.9,lost,-10.0
+2026-12-23T14:46+00:00,drifter_lay,Hove 14:41,4. Finnery Nike,lay,8.4,won,1.28
+2026-12-23T14:46+00:00,random_back,Hove 14:41,3. Digbys Maverick,back,10.5,lost,-10.0
+2026-12-23T14:51+00:00,random_back,Newcastle 14:48,4. Crooks Peaky,back,5.0,lost,-10.0
+2026-12-23T15:00+00:00,random_back,Doncaster 14:52,3. Please Ailbhe,back,7.0,lost,-10.0
+2026-12-23T15:00+00:00,random_back,Sunderland 14:54,4. Allowdale Bono,back,11.0,lost,-10.0
+2026-12-23T15:04+00:00,random_back,Hove 15:01,2. Taylors Melody,back,8.4,lost,-10.0
+2026-12-23T15:15+00:00,random_back,Newcastle 15:07,2. Antepost Extra,back,5.3,lost,-10.0
+2026-12-23T15:16+00:00,random_back,Doncaster 15:11,6. Reenaderry Road,back,3.6,won,24.7
+2026-12-23T15:21+00:00,random_back,Hove 15:19,3. Cloheena Boyce,back,2.4,lost,-10.0
+2026-12-23T15:30+00:00,drifter_lay,Valley 15:22,3. Carrigmore Scott,lay,4.1,lost,-10.0
+2026-12-23T15:30+00:00,random_back,Valley 15:22,5. Hawkfield Hugo,back,8.6,lost,-10.0
+2026-12-23T15:34+00:00,random_back,Newcastle 15:26,3. Grouchos De Niro,back,5.6,won,43.7
+2026-12-23T15:35+00:00,steamer_back,Sunderland 15:32,4. Rebel William,back,3.95,lost,-10.0
+2026-12-23T15:35+00:00,random_back,Sunderland 15:32,3. Charlies Maddie,back,5.9,lost,-10.0
+2026-12-23T15:45+00:00,random_back,Hove 15:38,5. Feelin Luckypunk,back,4.6,won,34.2
+2026-12-23T15:45+00:00,random_back,Valley 15:41,5. Mohican Ramsey,back,5.7,lost,-10.0
+2026-12-23T15:53+00:00,random_back,Doncaster 15:49,4. Theresas Diamond,back,5.3,lost,-10.0
+2026-12-23T16:00+00:00,random_back,Sunderland 15:51,1. Bawn Dawn,back,6.4,lost,-10.0
+2026-12-23T16:00+00:00,random_back,Hove 15:57,4. Pomba Alan,back,3.95,lost,-10.0
+2026-12-23T16:06+00:00,random_back,Newcastle 16:03,3. Bedtimechats,back,4.7,lost,-10.0
+2026-12-23T16:15+00:00,random_back,Sunderland 16:09,2. Balmoral Ella,back,5.4,lost,-10.0
+2026-12-23T16:19+00:00,random_back,Valley 16:18,4. Hawkfield Echo,back,5.1,lost,-10.0
+2026-12-23T16:20+00:00,random_back,Hove 16:16,4. Taylorstown Jet,back,9.0,lost,-10.0
+2026-12-23T16:30+00:00,random_back,Newcastle 16:22,2. Grouchos Amigo,back,3.55,lost,-10.0
+2026-12-23T16:30+00:00,drifter_lay,Newcastle 16:22,3. Under The Skin,lay,7.0,won,1.58
+2026-12-23T16:38+00:00,random_back,Hove 16:34,5. Boom Boom Bullet,back,9.2,lost,-10.0
+2026-12-23T16:39+00:00,drifter_lay,Valley 16:37,3. Tobergal Denise,lay,5.4,lost,-10.0
+2026-12-23T16:39+00:00,random_back,Valley 16:37,3. Tobergal Denise,back,4.9,won,37.05
+2026-12-23T16:44+00:00,random_back,Newcastle 16:41,3. Alnwick Orbit,back,8.4,lost,-10.0
+2026-12-23T16:49+00:00,random_back,Doncaster 16:44,3. Tommys Handful,back,19.0,lost,-10.0
+2026-12-23T16:50+00:00,random_back,Sunderland 16:47,1. Fruity Dazzler,back,5.6,lost,-10.0
+2026-12-23T16:50+00:00,steamer_back,Sunderland 16:47,3. Laurens Queen,back,3.0,lost,-10.0
+2026-12-23T16:56+00:00,random_back,Hove 16:53,1. Manley Stanley,back,4.6,lost,-10.0
+2026-12-23T17:04+00:00,random_back,Newcastle 16:59,5. Wraysbury Shadow,back,3.25,lost,-10.0
+2026-12-23T17:04+00:00,longshot_lay,Newcastle 16:59,3. Slingshot Forth,lay,22.0,won,0.45
+2026-12-23T17:07+00:00,random_back,Doncaster 17:03,3. Luminous Dream,back,5.5,lost,-10.0
+2026-12-23T17:07+00:00,steamer_back,Doncaster 17:03,6. Lily Sixtyeight,back,4.5,lost,-10.0
+2026-12-23T17:08+00:00,random_back,Sunderland 17:06,4. Timmys Diva,back,7.2,lost,-10.0
+2026-12-23T17:15+00:00,random_back,Hove 17:12,6. Kates Honey,back,4.1,lost,-10.0
+2026-12-23T17:23+00:00,random_back,Newcastle 17:18,1. Whitehills Magic,back,9.0,lost,-10.0
+2026-12-23T17:30+00:00,longshot_lay,Doncaster 17:21,4. Cockneychampagne,lay,29.0,won,0.34
+2026-12-23T17:30+00:00,random_back,Doncaster 17:21,5. Gizmo Puma,back,3.65,won,25.17
+2026-12-23T17:30+00:00,random_back,Sunderland 17:24,4. Gentle Caroline,back,13.5,lost,-10.0
+2026-12-23T17:37+00:00,drifter_lay,Harlow 17:34,6. Alno Sue,lay,7.6,won,1.44
+2026-12-23T17:37+00:00,random_back,Harlow 17:34,3. Townsend Daisy,back,4.8,won,36.1
+2026-12-23T17:45+00:00,drifter_lay,Newcastle 17:37,1. Puckane Light,lay,6.6,won,1.7
+2026-12-23T17:45+00:00,random_back,Newcastle 17:37,3. Blackhouse Bolt,back,3.45,won,23.27
+2026-12-23T17:45+00:00,random_back,Doncaster 17:39,4. Tommys Heroine,back,16.5,lost,-10.0
+2026-12-23T17:53+00:00,longshot_lay,Hove 17:49,4. Shanahee Trevor,lay,22.0,won,0.45
+2026-12-23T17:53+00:00,random_back,Hove 17:49,4. Shanahee Trevor,back,20.0,lost,-10.0
+2026-12-23T17:54+00:00,random_back,Harlow 17:51,2. Eagles Destiny,back,4.9,lost,-10.0
+2026-12-23T18:00+00:00,random_back,Doncaster 17:54,5. Divine Faith,back,4.8,won,36.1
+2026-12-23T18:15+00:00,random_back,Harlow 18:11,1. Old Fort Lakota,back,3.65,lost,-10.0
+2026-12-23T18:30+00:00,random_back,Romford 18:26,4. Dinos Yogi,back,2.76,lost,-10.0
+2026-12-23T18:36+00:00,random_back,Yarmouth 18:31,3. Kilcash Happy,back,5.4,lost,-10.0
+2026-12-23T18:45+00:00,drifter_lay,Dunstall Park 18:37,5. Easy Benson,lay,5.5,won,2.11
+2026-12-23T18:45+00:00,random_back,Dunstall Park 18:37,6. Rathsilla Jo,back,10.0,lost,-10.0
+2026-12-23T18:46+00:00,random_back,Romford 18:42,3. Romford Sheriff,back,11.0,lost,-10.0
+2026-12-23T18:51+00:00,random_back,Harlow 18:46,2. Laughil Emma,back,5.9,lost,-10.0
+2026-12-23T18:52+00:00,random_back,Yarmouth 18:48,3. Cascade Hela,back,5.0,lost,-10.0
+2026-12-23T19:00+00:00,random_back,Dunstall Park 18:53,4. Sharkeys Slough,back,3.0,won,19.0
+2026-12-23T19:15+00:00,drifter_lay,Yarmouth 19:06,4. Java Lizzie,lay,6.6,won,1.7
+2026-12-23T19:15+00:00,random_back,Yarmouth 19:06,4. Java Lizzie,back,6.0,lost,-10.0
+2026-12-23T19:15+00:00,random_back,Dunstall Park 19:11,1. Velvet Isabelle,back,4.2,lost,-10.0
+2026-12-23T19:20+00:00,random_back,Romford 19:16,4. Bonville Secret,back,2.48,lost,-10.0
+2026-12-23T19:30+00:00,random_back,Harlow 19:24,4. Front Polo,back,2.0,won,9.5
+2026-12-23T19:32+00:00,random_back,Dunstall Park 19:27,2. Dark Dreamer,back,2.54,lost,-10.0
+2026-12-23T19:45+00:00,steamer_back,Romford 19:33,1. Lansdowne Vinny,back,3.55,won,24.22
+2026-12-23T19:45+00:00,random_back,Yarmouth 19:39,2. Ashwood Tuono,back,3.9,lost,-10.0
+2026-12-23T19:53+00:00,random_back,Romford 19:49,2. Nightingale Crew,back,3.1,lost,-10.0
+2026-12-23T20:07+00:00,random_back,Dunstall Park 20:01,5. Jazzy George,back,2.9,lost,-10.0
+2026-12-23T20:15+00:00,longshot_lay,Romford 20:07,2. Distant Eve,lay,22.0,won,0.45
+2026-12-23T20:15+00:00,random_back,Romford 20:07,5. Bubbly Charger,back,16.5,won,147.25
+2026-12-23T20:20+00:00,random_back,Harlow 20:16,1. Kender,back,3.95,lost,-10.0
+2026-12-23T20:23+00:00,random_back,Dunstall Park 20:19,2. Venetian Jojo,back,1.76,lost,-10.0
+2026-12-23T20:23+00:00,longshot_lay,Dunstall Park 20:19,1. Aero Tempo,lay,27.0,lost,-10.0
+2026-12-23T20:30+00:00,random_back,Romford 20:24,2. Bowmers Bullet,back,7.0,won,57.0
+2026-12-23T20:36+00:00,random_back,Yarmouth 20:31,2. Miss Titanic,back,8.8,lost,-10.0
+2026-12-23T20:39+00:00,random_back,Harlow 20:34,6. Royston Rubble,back,12.5,lost,-10.0
+2026-12-23T20:45+00:00,random_back,Romford 20:41,2. Crossfield Finn,back,2.86,lost,-10.0
+2026-12-23T20:51+00:00,random_back,Yarmouth 20:47,6. A Simple Favour,back,2.62,lost,-10.0
+2026-12-23T21:00+00:00,drifter_lay,Harlow 20:52,5. Yo Coco,lay,3.8,won,3.39
+2026-12-23T21:00+00:00,random_back,Harlow 20:52,5. Yo Coco,back,3.6,lost,-10.0
+2026-12-23T21:00+00:00,steamer_back,Dunstall Park 20:54,3. Scarborough Lucy,back,2.98,won,18.81
+2026-12-23T21:15+00:00,drifter_lay,Harlow 21:09,1. Flattotheboards,lay,7.8,won,1.4
+2026-12-23T21:15+00:00,random_back,Dunstall Park 21:11,5. Swift Leroy,back,6.6,lost,-10.0
+2026-12-23T21:30+00:00,random_back,Yarmouth 21:23,1. Rapido Auz,back,4.8,lost,-10.0
+2026-12-23T21:37+00:00,random_back,Romford 21:33,2. Bubbly Holly,back,2.86,lost,-10.0
+2026-12-23T21:52+00:00,random_back,Dunstall Park 21:46,5. Unknown Fire,back,8.2,won,68.4
+2026-12-24T10:23+00:00,drifter_lay,Harlow 10:17,2. Yo Cashout,lay,8.8,won,1.22
+2026-12-24T10:23+00:00,random_back,Harlow 10:17,2. Yo Cashout,back,8.0,lost,-10.0
+2026-12-24T10:36+00:00,drifter_lay,Harlow 10:32,2. Rhombus Lass,lay,7.4,won,1.48
+2026-12-24T10:36+00:00,random_back,Harlow 10:32,6. Front Boo,back,4.0,lost,-10.0
+2026-12-24T10:51+00:00,random_back,Harlow 10:48,2. Ivanhoe Money,back,3.45,lost,-10.0
+2026-12-24T11:06+00:00,drifter_lay,Harlow 11:04,6. For Noreen,lay,2.72,lost,-10.0
+2026-12-24T11:06+00:00,random_back,Harlow 11:04,4. Cofam Spurs,back,5.6,lost,-10.0
+2026-12-24T11:07+00:00,random_back,Sheffield 11:03,2. Keplar Banshee,back,5.9,lost,-10.0
+2026-12-24T11:24+00:00,random_back,Sheffield 11:19,3. Good Dreamer,back,2.06,lost,-10.0
+2026-12-24T11:24+00:00,drifter_lay,Harlow 11:21,6. Minnies Vika,lay,4.9,won,2.44
+2026-12-24T11:39+00:00,random_back,Sheffield 11:36,1. Grandad Bingo,back,10.0,lost,-10.0
+2026-12-24T11:49+00:00,drifter_lay,Kinsley 11:46,6. Bellmore Ozzy,lay,6.0,won,1.9
+2026-12-24T11:49+00:00,random_back,Kinsley 11:46,6. Bellmore Ozzy,back,5.7,lost,-10.0
+2026-12-24T12:00+00:00,random_back,Sheffield 11:52,6. Clongeel Goody,back,4.2,won,30.4
+2026-12-24T12:00+00:00,random_back,Harlow 11:54,2. Soldeu,back,8.4,lost,-10.0
+2026-12-24T12:05+00:00,random_back,Kinsley 12:03,2. Deecee Gracie,back,9.0,lost,-10.0
+2026-12-24T12:15+00:00,random_back,Sheffield 12:09,6. Cotswold Prince,back,3.5,lost,-10.0
+2026-12-24T12:20+00:00,random_back,Nottingham 11:41,3. Platinum Lark,back,4.2,won,30.4
+2026-12-24T12:23+00:00,random_back,Kinsley 12:20,5. Norristown May,back,6.0,lost,-10.0
+2026-12-24T12:30+00:00,steamer_back,Sheffield 12:26,2. Cloondarone Luna,back,3.65,lost,-10.0
+2026-12-24T12:30+00:00,random_back,Sheffield 12:26,4. Slippy Daniel,back,10.0,lost,-10.0
+2026-12-24T12:39+00:00,drifter_lay,Kinsley 12:37,2. Butts Legend,lay,3.8,lost,-10.0
+2026-12-24T12:39+00:00,random_back,Kinsley 12:37,4. Grantstown Road,back,9.4,lost,-10.0
+2026-12-24T12:51+00:00,random_back,Sheffield 12:42,4. Hollyhill Ace,back,1.84,lost,-10.0
+2026-12-24T13:00+00:00,random_back,Kinsley 12:53,2. Grumpy Abbey,back,6.6,lost,-10.0
+2026-12-24T13:02+00:00,random_back,Nottingham 12:31,3. Bene N Hot,back,12.5,lost,-10.0
+2026-12-24T13:05+00:00,drifter_lay,Harlow 13:03,2. Savanalittlelegs,lay,7.2,won,1.53
+2026-12-24T13:05+00:00,random_back,Harlow 13:03,3. El Cairos,back,2.82,lost,-10.0
+2026-12-24T13:15+00:00,random_back,Nottingham 12:48,4. Vair Misinformed,back,2.84,lost,-10.0
+2026-12-24T13:16+00:00,random_back,Kinsley 13:11,5. Ramblin Frosty,back,5.2,lost,-10.0
+2026-12-24T13:19+00:00,steamer_back,Sheffield 13:16,6. Acomb Billy,back,4.2,won,30.4
+2026-12-24T13:19+00:00,random_back,Sheffield 13:16,2. Trickysteddybear,back,3.8,lost,-10.0
+2026-12-24T13:21+00:00,random_back,Harlow 13:19,3. Salems Ouzo,back,8.4,lost,-10.0
+2026-12-24T13:30+00:00,random_back,Nottingham 13:06,4. Bradley Banana,back,7.4,won,60.8
+2026-12-24T13:30+00:00,random_back,Kinsley 13:26,6. Glenvale Dave,back,5.5,lost,-10.0
+2026-12-24T13:36+00:00,random_back,Sheffield 13:31,6. Nathans Jet,back,3.15,won,20.43
+2026-12-24T13:45+00:00,random_back,Harlow 13:37,5. Edermine Magic,back,15.5,lost,-10.0
+2026-12-24T13:45+00:00,drifter_lay,Kinsley 13:41,1. Jennywins,lay,8.2,won,1.32
+2026-12-24T13:45+00:00,random_back,Kinsley 13:41,1. Jennywins,back,7.6,lost,-10.0
+2026-12-24T13:50+00:00,drifter_lay,Sheffield 13:46,6. Cape Liberty,lay,8.2,won,1.32
+2026-12-24T13:50+00:00,random_back,Sheffield 13:46,1. Daniel Is Here,back,5.7,lost,-10.0
+2026-12-24T13:54+00:00,random_back,Nottingham 13:36,4. Burrows Knight,back,4.5,lost,-10.0
+2026-12-24T14:08+00:00,random_back,Sheffield 14:04,3. Da Safety Net,back,2.38,won,13.11
+2026-12-24T14:15+00:00,random_back,Nottingham 13:52,3. Poppea Tinner,back,3.25,lost,-10.0
+2026-12-24T14:30+00:00,steamer_back,Central Park 14:23,6. Rising Molly,back,2.92,lost,-10.0
+2026-12-24T14:30+00:00,random_back,Central Park 14:23,6. Rising Molly,back,2.92,lost,-10.0
+2026-12-24T14:45+00:00,drifter_lay,Towcester 14:36,1. Savana Kommeno,lay,8.2,lost,-10.0
+2026-12-24T14:45+00:00,random_back,Towcester 14:36,1. Savana Kommeno,back,7.8,won,64.6
+2026-12-24T14:50+00:00,steamer_back,Dunstall Park 14:48,2. My Time,back,2.44,won,13.68
+2026-12-24T14:50+00:00,random_back,Dunstall Park 14:48,2. My Time,back,2.44,won,13.68
+2026-12-24T15:00+00:00,random_back,Towcester 14:54,3. Dreamin Juniper,back,6.2,lost,-10.0
+2026-12-24T15:15+00:00,random_back,Dunstall Park 15:07,4. Sister Lizzie,back,12.5,lost,-10.0
+2026-12-24T15:22+00:00,random_back,Central Park 15:19,6. Silver Trumpet,back,5.8,lost,-10.0
+2026-12-24T15:30+00:00,random_back,Dunstall Park 15:26,2. Kanturk Rural,back,6.6,lost,-10.0
+2026-12-24T15:36+00:00,drifter_lay,Towcester 15:32,2. Card Counter,lay,7.0,won,1.58
+2026-12-24T15:36+00:00,random_back,Towcester 15:32,6. Coolavanny Steve,back,5.2,lost,-10.0
+2026-12-24T15:41+00:00,drifter_lay,Central Park 15:38,5. Closed Route,lay,8.0,won,1.36
+2026-12-24T15:41+00:00,longshot_lay,Central Park 15:38,2. Queen Medusa,lay,22.0,won,0.45
+2026-12-24T15:41+00:00,random_back,Central Park 15:38,1. Run Amie,back,4.6,won,34.2
+2026-12-24T15:49+00:00,random_back,Dunstall Park 15:44,4. Rockmount Raven,back,7.4,lost,-10.0
+2026-12-24T15:54+00:00,drifter_lay,Towcester 15:51,3. Hitthelids Haley,lay,6.0,won,1.9
+2026-12-24T15:54+00:00,random_back,Towcester 15:51,3. Hitthelids Haley,back,5.6,lost,-10.0
+2026-12-24T16:01+00:00,random_back,Central Park 15:57,1. Hollyoak Taylor,back,4.2,lost,-10.0
+2026-12-24T16:07+00:00,random_back,Dunstall Park 16:03,1. Athenas Spirit,back,1.96,lost,-10.0
+2026-12-24T16:15+00:00,random_back,Towcester 16:09,4. Creative Way,back,5.7,lost,-10.0
+2026-12-24T16:30+00:00,random_back,Dunstall Park 16:22,4. Swift Faelhem,back,6.6,lost,-10.0
+2026-12-24T16:36+00:00,random_back,Central Park 16:34,2. Hollyoakachilles,back,3.7,won,25.65
+2026-12-24T16:45+00:00,random_back,Dunstall Park 16:41,3. Taffy Tank,back,4.3,lost,-10.0
+2026-12-24T16:52+00:00,random_back,Towcester 16:47,6. Antigua Burn,back,3.5,won,23.75
+2026-12-24T17:00+00:00,random_back,Central Park 16:53,1. Freda My Blondie,back,8.2,lost,-10.0
+2026-12-24T17:15+00:00,random_back,Towcester 17:06,6. Unknown Fever,back,9.8,lost,-10.0
+2026-12-24T17:23+00:00,drifter_lay,Dunstall Park 17:18,3. Ivy Hill Archie,lay,7.0,won,1.58
+2026-12-24T17:23+00:00,random_back,Dunstall Park 17:18,4. Mohican Ruby,back,7.6,won,62.7
+2026-12-24T17:30+00:00,random_back,Towcester 17:24,5. Vegas Chatter,back,2.9,lost,-10.0
+2026-12-26T10:05+00:00,random_back,Doncaster 10:02,5. Caher Rosie,back,4.8,lost,-10.0
+2026-12-26T10:21+00:00,random_back,Doncaster 10:17,1. Vixons Cocktail,back,3.5,lost,-10.0
+2026-12-26T10:36+00:00,random_back,Doncaster 10:32,4. Soonaddsup,back,2.8,won,17.1
+2026-12-26T10:53+00:00,random_back,Doncaster 10:48,2. Gethoffame,back,6.0,lost,-10.0
+2026-12-26T11:08+00:00,drifter_lay,Doncaster 11:04,6. Two Headcases,lay,8.6,won,1.25
+2026-12-26T11:08+00:00,random_back,Doncaster 11:04,2. Abigails Marina,back,7.6,lost,-10.0
+2026-12-26T11:15+00:00,random_back,Romford 11:09,3. Bet Shes No Fool,back,5.8,lost,-10.0
+2026-12-26T11:20+00:00,drifter_lay,Yarmouth 11:17,4. Coolside King,lay,7.2,won,1.53
+2026-12-26T11:20+00:00,random_back,Yarmouth 11:17,1. Westway Buzz,back,17.0,lost,-10.0
+2026-12-26T11:30+00:00,random_back,Doncaster 11:21,5. Redbrick Beckham,back,2.76,lost,-10.0
+2026-12-26T11:38+00:00,random_back,Yarmouth 11:34,5. American Aray,back,8.2,lost,-10.0
+2026-12-26T11:45+00:00,drifter_lay,Doncaster 11:38,2. Skidrow Luna,lay,5.0,won,2.38
+2026-12-26T11:45+00:00,random_back,Doncaster 11:38,4. Shots Fired,back,6.2,lost,-10.0
+2026-12-26T12:00+00:00,random_back,Yarmouth 11:51,1. Lottie Blue,back,3.2,lost,-10.0
+2026-12-26T12:00+00:00,random_back,Monmore 11:52,2. Record Legacy,back,5.5,lost,-10.0
+2026-12-26T12:07+00:00,random_back,Nottingham 12:03,6. Sporting Fingers,back,6.6,lost,-10.0
