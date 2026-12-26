@@ -1,0 +1,743 @@
+{
+"runs": 3708,
+"open": [
+{
+"bot": "underdog_lay",
+"market": "1.266813701",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 3.55,
+"match": "Aston Villa v Leeds (English Premier League, Sat 26 Dec 12:30)",
+"start": "2026-12-26T12:30:00.000Z",
+"placed": "2026-12-20T12:30+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266813701",
+"sel": 58805,
+"pick": "The Draw",
+"side": "back",
+"price": 3.5,
+"match": "Aston Villa v Leeds (English Premier League, Sat 26 Dec 12:30)",
+"start": "2026-12-26T12:30:00.000Z",
+"placed": "2026-12-20T12:30+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266815359",
+"sel": 1141,
+"pick": "Bournemouth",
+"side": "lay",
+"price": 3.55,
+"match": "Tottenham v Bournemouth (English Premier League, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-20T15:00+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266815359",
+"sel": 1141,
+"pick": "Bournemouth",
+"side": "back",
+"price": 3.4,
+"match": "Tottenham v Bournemouth (English Premier League, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-20T15:00+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266859342",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 4.8,
+"match": "Hull v Liverpool (English Premier League, Sat 26 Dec 17:30)",
+"start": "2026-12-26T17:30:00.000Z",
+"placed": "2026-12-20T17:30+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266859342",
+"sel": 56323,
+"pick": "Liverpool",
+"side": "back",
+"price": 1.59,
+"match": "Hull v Liverpool (English Premier League, Sat 26 Dec 17:30)",
+"start": "2026-12-26T17:30:00.000Z",
+"placed": "2026-12-20T17:30+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266816231",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 3.75,
+"match": "Fulham v Brighton (English Premier League, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-20T17:45+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266816231",
+"sel": 56764,
+"pick": "Fulham",
+"side": "back",
+"price": 4.0,
+"match": "Fulham v Brighton (English Premier League, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-20T17:45+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266815873",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 3.75,
+"match": "Everton v Sunderland (English Premier League, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-20T18:30+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266815873",
+"sel": 62783,
+"pick": "Sunderland",
+"side": "back",
+"price": 5.2,
+"match": "Everton v Sunderland (English Premier League, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-20T18:30+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.267091536",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 3.8,
+"match": "Bolton v Burnley (Championship, Sat 26 Dec 12:30)",
+"start": "2026-12-26T12:30:00.000Z",
+"placed": "2026-12-20T18:45+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267091536",
+"sel": 58805,
+"pick": "The Draw",
+"side": "back",
+"price": 3.7,
+"match": "Bolton v Burnley (Championship, Sat 26 Dec 12:30)",
+"start": "2026-12-26T12:30:00.000Z",
+"placed": "2026-12-20T18:45+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266859482",
+"sel": 25422,
+"pick": "Newcastle",
+"side": "lay",
+"price": 4.2,
+"match": "Newcastle v Man City (English Premier League, Sat 26 Dec 20:00)",
+"start": "2026-12-26T20:00:00.000Z",
+"placed": "2026-12-20T20:00+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266859482",
+"sel": 47999,
+"pick": "Man City",
+"side": "back",
+"price": 1.88,
+"match": "Newcastle v Man City (English Premier League, Sat 26 Dec 20:00)",
+"start": "2026-12-26T20:00:00.000Z",
+"placed": "2026-12-20T20:00+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266815517",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 4.4,
+"match": "Ipswich v Brentford (English Premier League, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-20T21:00+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266815517",
+"sel": 58805,
+"pick": "The Draw",
+"side": "back",
+"price": 4.2,
+"match": "Ipswich v Brentford (English Premier League, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-20T21:00+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.267094197",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 3.65,
+"match": "Portsmouth v Watford (Championship, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-21T02:30+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267094197",
+"sel": 58805,
+"pick": "The Draw",
+"side": "back",
+"price": 3.5,
+"match": "Portsmouth v Watford (Championship, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-21T02:30+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.267093535",
+"sel": 48350,
+"pick": "Blackburn",
+"side": "lay",
+"price": 3.75,
+"match": "Blackburn v Birmingham (Championship, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-21T15:30+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267093535",
+"sel": 58805,
+"pick": "The Draw",
+"side": "back",
+"price": 3.65,
+"match": "Blackburn v Birmingham (Championship, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-21T15:30+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266860102",
+"sel": 39674645,
+"pick": "Nottm Forest",
+"side": "lay",
+"price": 3.55,
+"match": "Man Utd v Nottm Forest (English Premier League, Sun 27 Dec 16:30)",
+"start": "2026-12-27T16:30:00.000Z",
+"placed": "2026-12-21T16:30+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266860102",
+"sel": 58805,
+"pick": "The Draw",
+"side": "back",
+"price": 3.9,
+"match": "Man Utd v Nottm Forest (English Premier League, Sun 27 Dec 16:30)",
+"start": "2026-12-27T16:30:00.000Z",
+"placed": "2026-12-21T16:30+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266859872",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 4.7,
+"match": "Coventry v Chelsea (English Premier League, Sun 27 Dec 14:00)",
+"start": "2026-12-27T14:00:00.000Z",
+"placed": "2026-12-21T16:45+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266859872",
+"sel": 55190,
+"pick": "Chelsea",
+"side": "back",
+"price": 1.68,
+"match": "Coventry v Chelsea (English Premier League, Sun 27 Dec 14:00)",
+"start": "2026-12-27T14:00:00.000Z",
+"placed": "2026-12-21T16:45+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.267091405",
+"sel": 48470,
+"pick": "Sheff Utd",
+"side": "lay",
+"price": 3.5,
+"match": "Sheff Utd v Middlesbrough (Championship, Sat 26 Dec 12:30)",
+"start": "2026-12-26T12:30:00.000Z",
+"placed": "2026-12-21T21:00+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267091405",
+"sel": 48470,
+"pick": "Sheff Utd",
+"side": "back",
+"price": 3.35,
+"match": "Sheff Utd v Middlesbrough (Championship, Sat 26 Dec 12:30)",
+"start": "2026-12-26T12:30:00.000Z",
+"placed": "2026-12-21T21:00+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.267094432",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 4.5,
+"match": "West Ham v Norwich (Championship, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-21T22:13+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267094432",
+"sel": 47998,
+"pick": "Norwich",
+"side": "back",
+"price": 4.9,
+"match": "West Ham v Norwich (Championship, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-21T22:13+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.267094307",
+"sel": 63604,
+"pick": "Wrexham",
+"side": "lay",
+"price": 4.0,
+"match": "Stoke v Wrexham (Championship, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-22T00:15+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267094307",
+"sel": 58805,
+"pick": "The Draw",
+"side": "back",
+"price": 3.2,
+"match": "Stoke v Wrexham (Championship, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-22T00:15+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.267093645",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 4.3,
+"match": "Cardiff v Millwall (Championship, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-22T04:00+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267093645",
+"sel": 58805,
+"pick": "The Draw",
+"side": "back",
+"price": 4.1,
+"match": "Cardiff v Millwall (Championship, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-22T04:00+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.267093755",
+"sel": 48349,
+"pick": "Charlton",
+"side": "lay",
+"price": 4.0,
+"match": "Charlton v Southampton (Championship, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-22T13:30+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267093755",
+"sel": 58943,
+"pick": "Southampton",
+"side": "back",
+"price": 1.97,
+"match": "Charlton v Southampton (Championship, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-22T13:30+00:00"
+},
+{
+"bot": "value_back",
+"market": "1.266859732",
+"sel": 62523,
+"pick": "Crystal Palace",
+"side": "back",
+"price": 7.8,
+"match": "Crystal Palace v Arsenal (English Premier League, Sun 27 Dec 19:00)",
+"start": "2026-12-27T19:00:00.000Z",
+"placed": "2026-12-22T16:00+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.267094087",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 4.6,
+"match": "Wolves v Swansea (Championship, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-22T23:30+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267094087",
+"sel": 62683,
+"pick": "Swansea",
+"side": "back",
+"price": 6.6,
+"match": "Wolves v Swansea (Championship, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-22T23:30+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.266859732",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 5.2,
+"match": "Crystal Palace v Arsenal (English Premier League, Sun 27 Dec 19:00)",
+"start": "2026-12-27T19:00:00.000Z",
+"placed": "2026-12-22T23:45+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266859732",
+"sel": 1096,
+"pick": "Arsenal",
+"side": "back",
+"price": 1.46,
+"match": "Crystal Palace v Arsenal (English Premier League, Sun 27 Dec 19:00)",
+"start": "2026-12-27T19:00:00.000Z",
+"placed": "2026-12-22T23:45+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.267094743",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 3.5,
+"match": "Preston v Derby (Championship, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-23T09:45+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267094743",
+"sel": 48325,
+"pick": "Derby",
+"side": "back",
+"price": 2.96,
+"match": "Preston v Derby (Championship, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-23T09:45+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.267093865",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 3.55,
+"match": "Lincoln v West Brom (Championship, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-23T10:00+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267093865",
+"sel": 1703,
+"pick": "West Brom",
+"side": "back",
+"price": 2.04,
+"match": "Lincoln v West Brom (Championship, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-23T10:00+00:00"
+},
+{
+"bot": "value_back",
+"market": "1.266815517",
+"sel": 48324,
+"pick": "Ipswich",
+"side": "back",
+"price": 5.2,
+"match": "Ipswich v Brentford (English Premier League, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-23T10:30+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.267093977",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 4.3,
+"match": "QPR v Bristol City (Championship, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-23T13:30+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267093977",
+"sel": 58805,
+"pick": "The Draw",
+"side": "back",
+"price": 4.1,
+"match": "QPR v Bristol City (Championship, Sat 26 Dec 15:00)",
+"start": "2026-12-26T15:00:00.000Z",
+"placed": "2026-12-23T13:30+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.267138284",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 3.65,
+"match": "Tottenham v Brighton (English Premier League, Tue 29 Dec 19:30)",
+"start": "2026-12-29T19:30:00.000Z",
+"placed": "2026-12-24T08:19+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267138284",
+"sel": 58805,
+"pick": "The Draw",
+"side": "back",
+"price": 3.6,
+"match": "Tottenham v Brighton (English Premier League, Tue 29 Dec 19:30)",
+"start": "2026-12-29T19:30:00.000Z",
+"placed": "2026-12-24T08:19+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.267139054",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 4.0,
+"match": "Aston Villa v Liverpool (English Premier League, Wed 30 Dec 20:15)",
+"start": "2026-12-30T20:15:00.000Z",
+"placed": "2026-12-24T20:15+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267139054",
+"sel": 56323,
+"pick": "Liverpool",
+"side": "back",
+"price": 2.44,
+"match": "Aston Villa v Liverpool (English Premier League, Wed 30 Dec 20:15)",
+"start": "2026-12-30T20:15:00.000Z",
+"placed": "2026-12-24T20:15+00:00"
+},
+{
+"bot": "underdog_lay",
+"market": "1.267138174",
+"sel": 58805,
+"pick": "The Draw",
+"side": "lay",
+"price": 3.9,
+"match": "Hull v Leeds (English Premier League, Tue 29 Dec 19:30)",
+"start": "2026-12-29T19:30:00.000Z",
+"placed": "2026-12-26T09:00+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267138174",
+"sel": 58805,
+"pick": "The Draw",
+"side": "back",
+"price": 3.75,
+"match": "Hull v Leeds (English Premier League, Tue 29 Dec 19:30)",
+"start": "2026-12-29T19:30:00.000Z",
+"placed": "2026-12-26T09:00+00:00"
+}
+],
+"done": {
+"1.267091405": [
+"underdog_lay",
+"random_back"
+],
+"1.266813701": [
+"underdog_lay",
+"random_back"
+],
+"1.267091536": [
+"underdog_lay",
+"random_back"
+],
+"1.266815517": [
+"underdog_lay",
+"random_back",
+"value_back"
+],
+"1.266816231": [
+"underdog_lay",
+"random_back"
+],
+"1.266994845": [],
+"1.267094307": [
+"underdog_lay",
+"random_back"
+],
+"1.267093865": [
+"underdog_lay",
+"random_back"
+],
+"1.267093977": [
+"underdog_lay",
+"random_back"
+],
+"1.267093535": [
+"underdog_lay",
+"random_back"
+],
+"1.266998577": [],
+"1.266815873": [
+"underdog_lay",
+"random_back"
+],
+"1.267093645": [
+"underdog_lay",
+"random_back"
+],
+"1.266815359": [
+"underdog_lay",
+"random_back"
+],
+"1.267094087": [
+"underdog_lay",
+"random_back"
+],
+"1.267094432": [
+"underdog_lay",
+"random_back"
+],
+"1.267093755": [
+"underdog_lay",
+"random_back"
+],
+"1.267131433": [],
+"1.267094197": [
+"underdog_lay",
+"random_back"
+],
+"1.266994735": [],
+"1.267094743": [
+"underdog_lay",
+"random_back"
+],
+"1.266859342": [
+"underdog_lay",
+"random_back"
+],
+"1.267086011": [],
+"1.266859482": [
+"underdog_lay",
+"random_back"
+],
+"1.267124045": [],
+"1.266859872": [
+"underdog_lay",
+"random_back"
+],
+"1.266860102": [
+"underdog_lay",
+"random_back"
+],
+"1.266859732": [
+"value_back",
+"underdog_lay",
+"random_back"
+],
+"1.267138174": [
+"underdog_lay",
+"random_back"
+],
+"1.267138284": [
+"underdog_lay",
+"random_back"
+],
+"1.267139164": [],
+"1.267138394": [],
+"1.267138504": [],
+"1.267138614": [],
+"1.267138724": [],
+"1.267139274": [],
+"1.267211740": [],
+"1.267211612": [],
+"1.267211338": [],
+"1.267211448": [],
+"1.267211220": [],
+"1.267211558": [],
+"1.267138944": [],
+"1.267139054": [
+"underdog_lay",
+"random_back"
+],
+"1.267294670": [],
+"1.267296711": [],
+"1.267296927": [],
+"1.267296279": [],
+"1.267296171": [],
+"1.267295739": [],
+"1.267296387": [],
+"1.267296603": [],
+"1.267296495": [],
+"1.267295847": [],
+"1.267297186": [],
+"1.267296819": []
+},
+"bot": {
+"value_back": {
+"n": 28,
+"won": 5,
+"pnl": 30.87,
+"risk": 280.0,
+"r": 3.0870000000000015,
+"r2": 186.103049
+},
+"underdog_lay": {
+"n": 72,
+"won": 52,
+"pnl": -34.57,
+"risk": 720.0,
+"r": -3.4570000000000003,
+"r2": 25.424592999999994
+},
+"random_back": {
+"n": 77,
+"won": 27,
+"pnl": -43.08,
+"risk": 770.0,
+"r": -4.308000000000002,
+"r2": 172.37942999999999
+}
+},
+"note": "",
+"pin_age": 14,
+"v": 2,
+"since": "2026-12-08T20:30+00:00",
+"done_cleared_9dec": true
+}
