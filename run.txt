@@ -1,0 +1,14 @@
+book % of races checked: [1.07, 1.101, 1.043, 1.05, 1.018]
+25 races in the next 90 min, 3 new pretend bets, 4 settled, 5 open
+# Horse racing paper bots (Betfair, UK + Irish races)
+
+Updated 2026-12-26 12:09 UTC · runs 3718 · scores since 2026-11-19T21:05+00:00
+
+| Bot | What it does | Bets settled | Won | Profit (£) | Per £1 risked | t-score | Open |
+|---|---|---|---|---|---|---|---|
+| fav_back (OFF) | back the favourite (4.0 or shorter) | 187 | 69 | -105.21 | -0.056 | -0.6 | 0 |
+| steamer_back (OFF) | back the runner being backed in (shortened 20%+) | 37 | 4 | -132.40 | -0.358 | -1.2 | 0 |
+| drifter_lay | lay the runner drifting out (30%+ longer) | 18 | 15 | -3.09 | -0.017 | -0.2 | 0 |
+| longshot_lay | lay an outsider priced 20-40 | 759 | 735 | +43.41 | +0.006 | +0.9 | 2 |
+| random_back | LUCK CHECK - back a random runner | 1039 | 143 | -1571.00 | -0.151 | -1.5 | 3 |
+
