@@ -32,7 +32,9 @@ BOTS = ["value_back", "underdog_lay", "random_back"]
 # (7 Dec) underdog_lay was switched off (151 bets, t=-2.3) - but (8 Dec) that test was unfair: 3-6 days before kick-off
 # many matches have thin markets, so it was laying at prices well above fair (and the luck check was backing well
 # below fair: -44% on 222 bets). Both now only bet in liquid markets and were restarted clean - a fair second test.
-OFF = set()
+# (28 Dec) second test failed too: 94 bets, -£121 after commission (-13p per £1, t=-2.0) while the luck check
+# lost only -£32 on 99 - clearly worse than luck, so off again. Its 16 open bets still settle as normal.
+OFF = {"underdog_lay"}
 WHAT = {"value_back": "back when Betfair beats Pinnacle's true odds (2%+)",
         "underdog_lay": "lay a 15-30% chance, 3-6 days out", "random_back": "LUCK CHECK - back a random result"}
 COMPS = {"English Premier League": ["english", "premier league"], "Champions League": ["uefa champions league"],
