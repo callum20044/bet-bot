@@ -264,12 +264,13 @@ def find_partial(markets, all_markets=None):
             ln = _line(m)
             if ln is not None:
                 full.setdefault((series, game), []).append((ln, m))
-    out = []
+    out, paired = [], 0
     for sub in markets:
         series, _, game = sub.event_ticker.partition("-")
         parent = _parent_series(series)
         if parent is None or (parent, game) not in full:
             continue
+        paired += 1
         a = _line(sub)
         if a is None or sub.yes_bid is None or sub.no_ask is None or not (0 < sub.yes_bid and 0.01 < sub.no_ask < 0.99):
             continue
@@ -294,5 +295,6 @@ def find_partial(markets, all_markets=None):
             b.n = n
             good.append(b)
     good.sort(key=lambda b: -b.profit(b.n))
-    print(f"  total_cross_arb: {sum(len(v) for v in full.values())} full-game total lines, {len(good)} baskets")
+    print(f"  total_cross_arb: {sum(len(v) for v in full.values())} full-game total lines, {paired} part-of-game "
+          f"lines matched to them, {len(good)} baskets")
     return good
