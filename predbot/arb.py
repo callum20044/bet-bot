@@ -214,3 +214,85 @@ def find_exclusive(markets, source, broker):
     print(f"  exclusive_arb: {len(checked)} events with YES bids over $1 "
           f"({sum(1 for _, f in checked if f)} flagged one-winner) -> {len(out)} baskets")
     return out
+
+
+# ---------- (28 Dec) part-of-a-game totals vs the full-game total ----------
+
+PART_TAGS = ("1H", "2H", "1Q", "1P", "TEAM")        # first half, second half, first quarter/period, one team
+
+
+def _line(m):
+    """The 'over N' number of a totals market: Kalshi's floor_strike, else read off the title ('Over 43.5')."""
+    r = m.raw or {}
+    if r.get("strike_type") not in (None, "greater"):
+        return None
+    if r.get("floor_strike") is not None:
+        return float(r["floor_strike"])
+    hit = re.findall(r"[Oo]ver ([\d]+(?:\.\d+)?)", m.title or "")
+    return float(hit[-1]) if hit else None
+
+
+def _parent_series(series):
+    """KXNFL1HTOTAL / KXNFLTEAMTOTAL / KXNFL1HTEAMTOTAL -> KXNFLTOTAL (the full-game total of the same league)."""
+    if not series.endswith("TOTAL") or series.count("TOTAL") != 1:
+        return None
+    head = series[:-5]
+    stripped = head
+    for tag in PART_TAGS:
+        stripped = stripped.replace(tag, "")
+    if stripped == head or not stripped:
+        return None
+    return stripped + "TOTAL"
+
+
+def find_partial(markets, all_markets=None):
+    """total_cross_arb: points/goals scored in PART of a game (first half, second half, one team) can never be more
+    than in the whole game, so 'first half over 21.5' can never be more likely than 'full game over 21.5' - nor than
+    'full game over 20.5'. The two sit in different Kalshi events (KXNFL1HTOTAL-... vs KXNFLTOTAL-...), so neither
+    the ladder check nor cross_arb compares them. If the part market's YES is BID above the full-game YES ASK (with
+    the part's line at or above the full-game line), buy YES full game + NO part: if the part goes over, the full
+    game must too (YES pays); if the part stays under, NO pays - at least $1 back whatever the score, both paying if
+    only the full game goes over. Structural (like arb / cross_arb), not a model. Both legs must be liquid with real
+    two-sided prices - an empty book shows bid 0 / ask $1 and is never used."""
+    c = config.TOTAL_CROSS_ARB
+    if not c["enabled"]:
+        return []
+    full = {}
+    for m in markets:
+        series, _, game = m.event_ticker.partition("-")
+        if series.endswith("TOTAL") and _parent_series(series) is None:
+            ln = _line(m)
+            if ln is not None:
+                full.setdefault((series, game), []).append((ln, m))
+    out = []
+    for sub in markets:
+        series, _, game = sub.event_ticker.partition("-")
+        parent = _parent_series(series)
+        if parent is None or (parent, game) not in full:
+            continue
+        a = _line(sub)
+        if a is None or sub.yes_bid is None or sub.no_ask is None or not (0 < sub.yes_bid and 0.01 < sub.no_ask < 0.99):
+            continue
+        best = None
+        for b_line, g in full[(parent, game)]:
+            if b_line > a + 1e-9 or g.yes_ask is None or g.yes_bid is None or not (0.01 < g.yes_ask < 0.99) \
+                    or g.yes_bid <= 0:
+                continue
+            if sub.yes_bid > g.yes_ask and (best is None or g.yes_ask < best.yes_ask):
+                best = g
+        if best is None:
+            continue
+        b = Basket([(best, "yes", best.yes_ask), (sub, "no", sub.no_ask)], 1.0, "partial",
+                   f"'{sub.title[:40]}' bid {sub.yes_bid*100:.0f}c > full game over {_line(best)} ask "
+                   f"{best.yes_ask*100:.0f}c")
+        b.strategy = "total_cross_arb"
+        out.append(b)
+    good = []
+    for b in out:
+        n = min(config.MAX_CONTRACTS, max(1, math.floor(c["stake"] / max(b.cost_per_set(), 0.01))))
+        if b.profit(n) / n >= c["min_profit_per_set"]:
+            b.n = n
+            good.append(b)
+    good.sort(key=lambda b: -b.profit(b.n))
+    print(f"  total_cross_arb: {sum(len(v) for v in full.values())} full-game total lines, {len(good)} baskets")
+    return good

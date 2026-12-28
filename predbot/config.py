@@ -362,6 +362,14 @@ ESPN_SOCCER_TOTAL = dict(enabled=True, max_open=20,
 #     bot added since November has lost. max_legs keeps one basket from eating the open-bet limit.
 EXCLUSIVE_ARB = dict(enabled=True, max_open=20, stake=20.00, min_profit_per_set=0.01, max_legs=6, max_lookups=15)
 
+# ----- 48: added 28 Dec (weekly review) -----
+# 48. Part-of-game totals arbitrage: 'first half / second half / one team over N' can never be more likely than
+#     'full game over N' (or over any lower line) - but they sit in different Kalshi events, so arb and cross_arb
+#     never compare them. When the part market's YES bid is above the full game's YES ask, buy YES full game + NO
+#     part: at least $1 back whatever the score (see arb.find_partial). Why: the structural bots are still the only
+#     clean records (arb +$34 on 26, overround +$19 on 58, cross_arb level) while model-priced bots keep losing.
+TOTAL_CROSS_ARB = dict(enabled=True, max_open=20, stake=20.00, min_profit_per_set=0.01)
+
 # 10. Weather: Kalshi daily high-temperature markets vs the official US forecast (weather.gov).
 #    The forecast high is treated as the centre of a bell curve; sigma is how far off forecasts
 #    typically are (°F). Same-day bets also use what the station has already recorded.
@@ -403,6 +411,7 @@ STRATEGY_CONFIG = {
     "espn_total": "ESPN_TOTAL", "espn_spread": "ESPN_SPREAD", "espn_moneyline": "ESPN_ML",
     "espn_soccer_total": "ESPN_SOCCER_TOTAL",
     "exclusive_arb": "EXCLUSIVE_ARB",
+    "total_cross_arb": "TOTAL_CROSS_ARB",
 }
 
 

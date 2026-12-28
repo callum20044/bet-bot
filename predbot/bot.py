@@ -121,6 +121,10 @@ def step(source, broker, verbose=True):
         baskets += arb.find_exclusive(tradable, source, broker)
     except Exception as e:
         print(f"  ! exclusive_arb: {e}")
+    try:      # (28 Dec) total_cross_arb: first half / one team 'over N' vs the full-game 'over N'
+        baskets += arb.find_partial(tradable, markets)
+    except Exception as e:
+        print(f"  ! total_cross_arb: {e}")
     if baskets:
         for b in baskets:
             strat = getattr(b, "strategy", "arb")      # (23 Nov) cross_arb baskets: spread vs win markets
