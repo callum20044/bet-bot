@@ -1,0 +1,454 @@
+{
+"runs": 4448,
+"open": [
+{
+"bot": "random_back",
+"market": "1.267124298",
+"sel": 63347,
+"pick": "Inter",
+"side": "back",
+"price": 1.26,
+"match": "Inter v Sassuolo (Serie A, Sun 03 Jan 11:30)",
+"start": "2027-01-03T11:30:00.000Z",
+"placed": "2026-12-28T11:30+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267131177",
+"sel": 215821,
+"pick": "Udinese",
+"side": "back",
+"price": 3.55,
+"match": "Udinese v Atalanta (Serie A, Sun 03 Jan 14:00)",
+"start": "2027-01-03T14:00:00.000Z",
+"placed": "2026-12-28T14:00+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266860921",
+"sel": 9162,
+"pick": "Athletic Bilbao",
+"side": "back",
+"price": 1.78,
+"match": "Racing Santander v Athletic Bilbao (La Liga, Sun 03 Jan 17:30)",
+"start": "2027-01-03T17:30:00.000Z",
+"placed": "2026-12-28T17:30+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266861151",
+"sel": 13360,
+"pick": "Malaga",
+"side": "back",
+"price": 2.7,
+"match": "Malaga v Elche (La Liga, Sun 03 Jan 17:30)",
+"start": "2027-01-03T17:30:00.000Z",
+"placed": "2026-12-28T17:30+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267140178",
+"sel": 52475015,
+"pick": "Juventus",
+"side": "back",
+"price": 2.08,
+"match": "Bologna v Juventus (Serie A, Sun 03 Jan 19:45)",
+"start": "2027-01-03T19:45:00.000Z",
+"placed": "2026-12-28T19:45+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266861381",
+"sel": 248010,
+"pick": "Getafe",
+"side": "back",
+"price": 27.0,
+"match": "Real Madrid v Getafe (La Liga, Sun 03 Jan 15:15)",
+"start": "2027-01-03T15:15:00.000Z",
+"placed": "2026-12-28T20:00+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266860781",
+"sel": 66483,
+"pick": "Celta Vigo",
+"side": "back",
+"price": 1.96,
+"match": "Celta Vigo v Deportivo (La Liga, Sun 03 Jan 20:00)",
+"start": "2027-01-03T20:00:00.000Z",
+"placed": "2026-12-28T20:00+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267331647",
+"sel": 58805,
+"pick": "The Draw",
+"side": "back",
+"price": 4.8,
+"match": "Man City v Tottenham (English Premier League, Sun 03 Jan 16:30)",
+"start": "2027-01-03T16:30:00.000Z",
+"placed": "2026-12-29T22:15+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267099970",
+"sel": 52480964,
+"pick": "Barcelona",
+"side": "back",
+"price": 1.2,
+"match": "Espanyol v Barcelona (La Liga, Sat 02 Jan 20:00)",
+"start": "2027-01-02T20:00:00.000Z",
+"placed": "2026-12-30T04:00+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267331507",
+"sel": 25422,
+"pick": "Newcastle",
+"side": "back",
+"price": 4.1,
+"match": "Chelsea v Newcastle (English Premier League, Sun 03 Jan 14:00)",
+"start": "2027-01-03T14:00:00.000Z",
+"placed": "2026-12-30T11:30+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267131638",
+"sel": 55271,
+"pick": "Lyon",
+"side": "back",
+"price": 2.02,
+"match": "Le Mans v Lyon (Ligue 1, Sun 03 Jan 14:00)",
+"start": "2027-01-03T14:00:00.000Z",
+"placed": "2026-12-30T16:15+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267315717",
+"sel": 52458346,
+"pick": "Rangers",
+"side": "back",
+"price": 1.78,
+"match": "Rangers v Celtic (Scottish Prem, Sun 03 Jan 12:00)",
+"start": "2027-01-03T12:00:00.000Z",
+"placed": "2026-12-31T00:00+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266861521",
+"sel": 58805,
+"pick": "The Draw",
+"side": "back",
+"price": 4.0,
+"match": "Villarreal v Sevilla (La Liga, Sun 03 Jan 13:00)",
+"start": "2027-01-03T13:00:00.000Z",
+"placed": "2026-12-31T11:45+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267245121",
+"sel": 56966,
+"pick": "Lazio",
+"side": "back",
+"price": 2.78,
+"match": "Lazio v Inter (Serie A, Wed 06 Jan 19:45)",
+"start": "2027-01-06T19:45:00.000Z",
+"placed": "2026-12-31T19:45+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267232464",
+"sel": 924268,
+"pick": "Frosinone",
+"side": "back",
+"price": 2.36,
+"match": "Frosinone v Bologna (Serie A, Wed 06 Jan 14:00)",
+"start": "2027-01-06T14:00:00.000Z",
+"placed": "2027-01-01T07:30+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.266860641",
+"sel": 60324,
+"pick": "Alaves",
+"side": "back",
+"price": 4.9,
+"match": "Betis v Alaves (La Liga, Mon 04 Jan 20:00)",
+"start": "2027-01-04T20:00:00.000Z",
+"placed": "2027-01-01T10:00+00:00"
+},
+{
+"bot": "value_back",
+"market": "1.267445156",
+"sel": 1141,
+"pick": "Bournemouth",
+"side": "back",
+"price": 5.0,
+"match": "Brighton v Bournemouth (English Premier League, Tue 05 Jan 19:30)",
+"start": "2027-01-05T19:30:00.000Z",
+"placed": "2027-01-01T16:00+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267445667",
+"sel": 56343,
+"pick": "Everton",
+"side": "back",
+"price": 2.94,
+"match": "Everton v Aston Villa (English Premier League, Tue 05 Jan 19:30)",
+"start": "2027-01-05T19:30:00.000Z",
+"placed": "2027-01-01T19:45+00:00"
+},
+{
+"bot": "value_back",
+"market": "1.267445667",
+"sel": 56343,
+"pick": "Everton",
+"side": "back",
+"price": 3.2,
+"match": "Everton v Aston Villa (English Premier League, Tue 05 Jan 19:30)",
+"start": "2027-01-05T19:30:00.000Z",
+"placed": "2027-01-01T22:00+00:00"
+},
+{
+"bot": "value_back",
+"market": "1.267445527",
+"sel": 39674645,
+"pick": "Nottm Forest",
+"side": "back",
+"price": 1.74,
+"match": "Nottm Forest v Hull (English Premier League, Tue 05 Jan 19:30)",
+"start": "2027-01-05T19:30:00.000Z",
+"placed": "2027-01-02T16:45+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267444498",
+"sel": 55190,
+"pick": "Chelsea",
+"side": "back",
+"price": 1.79,
+"match": "Crystal Palace v Chelsea (English Premier League, Wed 06 Jan 19:30)",
+"start": "2027-01-06T19:30:00.000Z",
+"placed": "2027-01-02T16:45+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267445527",
+"sel": 39674645,
+"pick": "Nottm Forest",
+"side": "back",
+"price": 1.7,
+"match": "Nottm Forest v Hull (English Premier League, Tue 05 Jan 19:30)",
+"start": "2027-01-05T19:30:00.000Z",
+"placed": "2027-01-02T17:00+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267444002",
+"sel": 58805,
+"pick": "The Draw",
+"side": "back",
+"price": 3.7,
+"match": "Leeds v Man City (English Premier League, Wed 06 Jan 20:15)",
+"start": "2027-01-06T20:15:00.000Z",
+"placed": "2027-01-02T17:00+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267206490",
+"sel": 60310,
+"pick": "Genoa",
+"side": "back",
+"price": 2.48,
+"match": "Genoa v AC Monza (Serie A, Tue 05 Jan 17:30)",
+"start": "2027-01-05T17:30:00.000Z",
+"placed": "2027-01-02T17:15+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267446023",
+"sel": 58805,
+"pick": "The Draw",
+"side": "back",
+"price": 4.6,
+"match": "Arsenal v Brentford (English Premier League, Tue 05 Jan 19:30)",
+"start": "2027-01-05T19:30:00.000Z",
+"placed": "2027-01-02T17:15+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267445156",
+"sel": 58805,
+"pick": "The Draw",
+"side": "back",
+"price": 4.2,
+"match": "Brighton v Bournemouth (English Premier League, Tue 05 Jan 19:30)",
+"start": "2027-01-05T19:30:00.000Z",
+"placed": "2027-01-02T18:30+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267211868",
+"sel": 127991,
+"pick": "AC Milan",
+"side": "back",
+"price": 1.81,
+"match": "AC Milan v Fiorentina (Serie A, Tue 05 Jan 19:45)",
+"start": "2027-01-05T19:45:00.000Z",
+"placed": "2027-01-02T19:30+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267444995",
+"sel": 58805,
+"pick": "The Draw",
+"side": "back",
+"price": 4.4,
+"match": "Sunderland v Liverpool (English Premier League, Tue 05 Jan 20:15)",
+"start": "2027-01-05T20:15:00.000Z",
+"placed": "2027-01-02T19:30+00:00"
+},
+{
+"bot": "random_back",
+"market": "1.267242454",
+"sel": 215817,
+"pick": "Atalanta",
+"side": "back",
+"price": 3.15,
+"match": "Atalanta v Como (Serie A, Wed 06 Jan 17:00)",
+"start": "2027-01-06T17:00:00.000Z",
+"placed": "2027-01-02T19:30+00:00"
+}
+],
+"done": {
+"1.267099970": [
+"random_back"
+],
+"1.267124298": [
+"random_back"
+],
+"1.267315717": [
+"random_back"
+],
+"1.266861521": [
+"random_back"
+],
+"1.267131305": [],
+"1.267131177": [
+"random_back"
+],
+"1.267331507": [
+"random_back"
+],
+"1.267131638": [
+"random_back"
+],
+"1.267315827": [],
+"1.266861381": [
+"random_back"
+],
+"1.267134576": [],
+"1.267134686": [],
+"1.267331647": [
+"random_back"
+],
+"1.267135473": [],
+"1.266860921": [
+"random_back"
+],
+"1.266861151": [
+"random_back"
+],
+"1.267140306": [],
+"1.267140178": [
+"random_back"
+],
+"1.266860781": [
+"random_back"
+],
+"1.266860641": [
+"random_back"
+],
+"1.267206490": [
+"random_back"
+],
+"1.267206834": [],
+"1.267211868": [
+"random_back"
+],
+"1.267445527": [
+"value_back",
+"random_back"
+],
+"1.267445156": [
+"value_back",
+"random_back"
+],
+"1.267444995": [
+"random_back"
+],
+"1.267446023": [
+"random_back"
+],
+"1.267445667": [
+"random_back",
+"value_back"
+],
+"1.267226759": [],
+"1.267232336": [],
+"1.267232464": [
+"random_back"
+],
+"1.267242454": [
+"random_back"
+],
+"1.267444358": [],
+"1.267444498": [
+"random_back"
+],
+"1.267444855": [],
+"1.267245121": [
+"random_back"
+],
+"1.267444002": [
+"random_back"
+],
+"1.267267363": [],
+"1.267268461": [],
+"1.267457334": [],
+"1.266876215": [],
+"1.267157516": []
+},
+"bot": {
+"value_back": {
+"n": 37,
+"won": 5,
+"pnl": -59.13,
+"risk": 370.0,
+"r": -5.9129999999999985,
+"r2": 195.103049
+},
+"underdog_lay": {
+"n": 110,
+"won": 74,
+"pnl": -123.42,
+"risk": 1100.0,
+"r": -12.341999999999997,
+"r2": 43.78518599999999
+},
+"random_back": {
+"n": 124,
+"won": 43,
+"pnl": -21.07,
+"risk": 1240.0,
+"r": -2.1070000000000038,
+"r2": 290.62497499999995
+}
+},
+"note": "",
+"pin_age": 330,
+"v": 2,
+"since": "2026-12-08T20:30+00:00",
+"done_cleared_9dec": true
+}

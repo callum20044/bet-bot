@@ -1,0 +1,99 @@
+settled,bot,match,pick,side,price,result,pnl_gbp
+2026-12-21T22:13+00:00,underdog_lay,"Chelsea v Aston Villa (English Premier League, Mon 21 Dec 20:00)",Aston Villa,lay,3.7,lost,-10.0
+2026-12-21T22:13+00:00,random_back,"Chelsea v Aston Villa (English Premier League, Mon 21 Dec 20:00)",The Draw,back,3.95,lost,-10.0
+2026-12-21T22:13+00:00,underdog_lay,"Athletic Bilbao v Betis (La Liga, Mon 21 Dec 20:00)",Betis,lay,3.85,won,3.33
+2026-12-21T22:13+00:00,random_back,"Athletic Bilbao v Betis (La Liga, Mon 21 Dec 20:00)",Betis,back,3.75,lost,-10.0
+2026-12-26T14:30+00:00,underdog_lay,"Aston Villa v Leeds (English Premier League, Sat 26 Dec 12:30)",The Draw,lay,3.55,won,3.73
+2026-12-26T14:30+00:00,random_back,"Aston Villa v Leeds (English Premier League, Sat 26 Dec 12:30)",The Draw,back,3.5,lost,-10.0
+2026-12-26T14:30+00:00,underdog_lay,"Bolton v Burnley (Championship, Sat 26 Dec 12:30)",The Draw,lay,3.8,won,3.39
+2026-12-26T14:30+00:00,random_back,"Bolton v Burnley (Championship, Sat 26 Dec 12:30)",The Draw,back,3.7,lost,-10.0
+2026-12-26T14:30+00:00,underdog_lay,"Sheff Utd v Middlesbrough (Championship, Sat 26 Dec 12:30)",Sheff Utd,lay,3.5,lost,-10.0
+2026-12-26T14:30+00:00,random_back,"Sheff Utd v Middlesbrough (Championship, Sat 26 Dec 12:30)",Sheff Utd,back,3.35,won,22.32
+2026-12-26T17:00+00:00,underdog_lay,"Tottenham v Bournemouth (English Premier League, Sat 26 Dec 15:00)",Bournemouth,lay,3.55,won,3.73
+2026-12-26T17:00+00:00,random_back,"Tottenham v Bournemouth (English Premier League, Sat 26 Dec 15:00)",Bournemouth,back,3.4,lost,-10.0
+2026-12-26T17:00+00:00,underdog_lay,"Fulham v Brighton (English Premier League, Sat 26 Dec 15:00)",The Draw,lay,3.75,won,3.45
+2026-12-26T17:00+00:00,random_back,"Fulham v Brighton (English Premier League, Sat 26 Dec 15:00)",Fulham,back,4.0,lost,-10.0
+2026-12-26T17:00+00:00,underdog_lay,"Everton v Sunderland (English Premier League, Sat 26 Dec 15:00)",The Draw,lay,3.75,won,3.45
+2026-12-26T17:00+00:00,random_back,"Everton v Sunderland (English Premier League, Sat 26 Dec 15:00)",Sunderland,back,5.2,won,39.9
+2026-12-26T17:00+00:00,underdog_lay,"Ipswich v Brentford (English Premier League, Sat 26 Dec 15:00)",The Draw,lay,4.4,lost,-10.0
+2026-12-26T17:00+00:00,random_back,"Ipswich v Brentford (English Premier League, Sat 26 Dec 15:00)",The Draw,back,4.2,won,30.4
+2026-12-26T17:00+00:00,underdog_lay,"Portsmouth v Watford (Championship, Sat 26 Dec 15:00)",The Draw,lay,3.65,lost,-10.0
+2026-12-26T17:00+00:00,random_back,"Portsmouth v Watford (Championship, Sat 26 Dec 15:00)",The Draw,back,3.5,won,23.75
+2026-12-26T17:00+00:00,underdog_lay,"West Ham v Norwich (Championship, Sat 26 Dec 15:00)",The Draw,lay,4.5,lost,-10.0
+2026-12-26T17:00+00:00,random_back,"West Ham v Norwich (Championship, Sat 26 Dec 15:00)",Norwich,back,4.9,lost,-10.0
+2026-12-26T17:00+00:00,underdog_lay,"Stoke v Wrexham (Championship, Sat 26 Dec 15:00)",Wrexham,lay,4.0,lost,-10.0
+2026-12-26T17:00+00:00,random_back,"Stoke v Wrexham (Championship, Sat 26 Dec 15:00)",The Draw,back,3.2,lost,-10.0
+2026-12-26T17:00+00:00,underdog_lay,"Cardiff v Millwall (Championship, Sat 26 Dec 15:00)",The Draw,lay,4.3,won,2.88
+2026-12-26T17:00+00:00,random_back,"Cardiff v Millwall (Championship, Sat 26 Dec 15:00)",The Draw,back,4.1,lost,-10.0
+2026-12-26T17:00+00:00,underdog_lay,"Charlton v Southampton (Championship, Sat 26 Dec 15:00)",Charlton,lay,4.0,lost,-10.0
+2026-12-26T17:00+00:00,random_back,"Charlton v Southampton (Championship, Sat 26 Dec 15:00)",Southampton,back,1.97,lost,-10.0
+2026-12-26T17:00+00:00,underdog_lay,"Wolves v Swansea (Championship, Sat 26 Dec 15:00)",The Draw,lay,4.6,lost,-10.0
+2026-12-26T17:00+00:00,random_back,"Wolves v Swansea (Championship, Sat 26 Dec 15:00)",Swansea,back,6.6,lost,-10.0
+2026-12-26T17:00+00:00,underdog_lay,"Preston v Derby (Championship, Sat 26 Dec 15:00)",The Draw,lay,3.5,lost,-10.0
+2026-12-26T17:00+00:00,random_back,"Preston v Derby (Championship, Sat 26 Dec 15:00)",Derby,back,2.96,lost,-10.0
+2026-12-26T17:00+00:00,underdog_lay,"Lincoln v West Brom (Championship, Sat 26 Dec 15:00)",The Draw,lay,3.55,lost,-10.0
+2026-12-26T17:00+00:00,random_back,"Lincoln v West Brom (Championship, Sat 26 Dec 15:00)",West Brom,back,2.04,lost,-10.0
+2026-12-26T17:00+00:00,value_back,"Ipswich v Brentford (English Premier League, Sat 26 Dec 15:00)",Ipswich,back,5.2,lost,-10.0
+2026-12-26T17:00+00:00,underdog_lay,"QPR v Bristol City (Championship, Sat 26 Dec 15:00)",The Draw,lay,4.3,lost,-10.0
+2026-12-26T17:00+00:00,random_back,"QPR v Bristol City (Championship, Sat 26 Dec 15:00)",The Draw,back,4.1,won,29.45
+2026-12-26T17:15+00:00,underdog_lay,"Blackburn v Birmingham (Championship, Sat 26 Dec 15:00)",Blackburn,lay,3.75,won,3.45
+2026-12-26T17:15+00:00,random_back,"Blackburn v Birmingham (Championship, Sat 26 Dec 15:00)",The Draw,back,3.65,lost,-10.0
+2026-12-26T19:30+00:00,underdog_lay,"Hull v Liverpool (English Premier League, Sat 26 Dec 17:30)",The Draw,lay,4.8,lost,-10.0
+2026-12-26T19:30+00:00,random_back,"Hull v Liverpool (English Premier League, Sat 26 Dec 17:30)",Liverpool,back,1.59,lost,-10.0
+2026-12-26T22:09+00:00,underdog_lay,"Newcastle v Man City (English Premier League, Sat 26 Dec 20:00)",Newcastle,lay,4.2,won,2.97
+2026-12-26T22:09+00:00,random_back,"Newcastle v Man City (English Premier League, Sat 26 Dec 20:00)",Man City,back,1.88,won,8.36
+2026-12-27T16:00+00:00,underdog_lay,"Coventry v Chelsea (English Premier League, Sun 27 Dec 14:00)",The Draw,lay,4.7,won,2.57
+2026-12-27T16:00+00:00,random_back,"Coventry v Chelsea (English Premier League, Sun 27 Dec 14:00)",Chelsea,back,1.68,won,6.46
+2026-12-27T16:00+00:00,value_back,"Coventry v Chelsea (English Premier League, Sun 27 Dec 14:00)",Coventry,back,5.8,lost,-10.0
+2026-12-27T18:30+00:00,underdog_lay,"Man Utd v Nottm Forest (English Premier League, Sun 27 Dec 16:30)",Nottm Forest,lay,3.55,won,3.73
+2026-12-27T18:30+00:00,random_back,"Man Utd v Nottm Forest (English Premier League, Sun 27 Dec 16:30)",The Draw,back,3.9,lost,-10.0
+2026-12-27T21:00+00:00,value_back,"Crystal Palace v Arsenal (English Premier League, Sun 27 Dec 19:00)",Crystal Palace,back,7.8,lost,-10.0
+2026-12-27T21:00+00:00,underdog_lay,"Crystal Palace v Arsenal (English Premier League, Sun 27 Dec 19:00)",The Draw,lay,5.2,lost,-10.0
+2026-12-27T21:00+00:00,random_back,"Crystal Palace v Arsenal (English Premier League, Sun 27 Dec 19:00)",Arsenal,back,1.46,lost,-10.0
+2026-12-29T21:30+00:00,underdog_lay,"Tottenham v Brighton (English Premier League, Tue 29 Dec 19:30)",The Draw,lay,3.65,lost,-10.0
+2026-12-29T21:30+00:00,random_back,"Tottenham v Brighton (English Premier League, Tue 29 Dec 19:30)",The Draw,back,3.6,won,24.7
+2026-12-29T21:30+00:00,underdog_lay,"Hull v Leeds (English Premier League, Tue 29 Dec 19:30)",The Draw,lay,3.9,won,3.28
+2026-12-29T21:30+00:00,random_back,"Hull v Leeds (English Premier League, Tue 29 Dec 19:30)",The Draw,back,3.75,lost,-10.0
+2026-12-29T21:45+00:00,underdog_lay,"Burnley v Lincoln (Championship, Tue 29 Dec 19:45)",The Draw,lay,3.5,won,3.8
+2026-12-29T21:45+00:00,random_back,"Burnley v Lincoln (Championship, Tue 29 Dec 19:45)",Lincoln,back,3.65,lost,-10.0
+2026-12-29T22:15+00:00,underdog_lay,"Everton v Man City (English Premier League, Tue 29 Dec 20:15)",The Draw,lay,4.5,lost,-10.0
+2026-12-29T22:15+00:00,random_back,"Everton v Man City (English Premier League, Tue 29 Dec 20:15)",The Draw,back,4.4,won,32.3
+2026-12-30T21:30+00:00,underdog_lay,"Newcastle v Nottm Forest (English Premier League, Wed 30 Dec 19:30)",Nottm Forest,lay,3.5,won,3.8
+2026-12-30T21:30+00:00,random_back,"Newcastle v Nottm Forest (English Premier League, Wed 30 Dec 19:30)",Newcastle,back,2.22,lost,-10.0
+2026-12-30T21:30+00:00,underdog_lay,"Man Utd v Sunderland (English Premier League, Wed 30 Dec 19:30)",The Draw,lay,4.4,won,2.79
+2026-12-30T21:30+00:00,random_back,"Man Utd v Sunderland (English Premier League, Wed 30 Dec 19:30)",Man Utd,back,1.7,won,6.65
+2026-12-30T21:30+00:00,underdog_lay,"Fulham v Arsenal (English Premier League, Wed 30 Dec 19:30)",The Draw,lay,4.8,won,2.5
+2026-12-30T21:30+00:00,random_back,"Fulham v Arsenal (English Premier League, Wed 30 Dec 19:30)",Arsenal,back,1.52,won,4.94
+2026-12-30T21:30+00:00,value_back,"Fulham v Arsenal (English Premier League, Wed 30 Dec 19:30)",Fulham,back,7.2,lost,-10.0
+2026-12-30T21:30+00:00,value_back,"Man Utd v Sunderland (English Premier League, Wed 30 Dec 19:30)",Sunderland,back,5.4,lost,-10.0
+2026-12-30T21:30+00:00,underdog_lay,"Coventry v Brentford (English Premier League, Wed 30 Dec 19:30)",The Draw,lay,4.2,won,2.97
+2026-12-30T21:30+00:00,random_back,"Coventry v Brentford (English Premier League, Wed 30 Dec 19:30)",Coventry,back,4.1,lost,-10.0
+2026-12-30T21:30+00:00,value_back,"Coventry v Brentford (English Premier League, Wed 30 Dec 19:30)",Coventry,back,4.4,lost,-10.0
+2026-12-30T21:45+00:00,underdog_lay,"Crystal Palace v Bournemouth (English Premier League, Wed 30 Dec 19:30)",Crystal Palace,lay,3.95,won,3.22
+2026-12-30T21:45+00:00,random_back,"Crystal Palace v Bournemouth (English Premier League, Wed 30 Dec 19:30)",The Draw,back,3.9,lost,-10.0
+2026-12-30T22:15+00:00,underdog_lay,"Ipswich v Chelsea (English Premier League, Wed 30 Dec 20:15)",The Draw,lay,4.7,won,2.57
+2026-12-30T22:15+00:00,random_back,"Ipswich v Chelsea (English Premier League, Wed 30 Dec 20:15)",The Draw,back,4.5,lost,-10.0
+2026-12-30T22:15+00:00,value_back,"Ipswich v Chelsea (English Premier League, Wed 30 Dec 20:15)",Ipswich,back,5.8,lost,-10.0
+2026-12-30T22:30+00:00,underdog_lay,"Aston Villa v Liverpool (English Premier League, Wed 30 Dec 20:15)",The Draw,lay,4.0,won,3.17
+2026-12-30T22:30+00:00,random_back,"Aston Villa v Liverpool (English Premier League, Wed 30 Dec 20:15)",Liverpool,back,2.44,won,13.68
+2027-01-01T22:00+00:00,random_back,"Leeds v Everton (English Premier League, Fri 01 Jan 20:00)",Everton,back,4.6,lost,-10.0
+2027-01-02T13:30+00:00,random_back,"Cagliari v Genoa (Serie A, Sat 02 Jan 11:30)",Genoa,back,3.0,lost,-10.0
+2027-01-02T14:30+00:00,random_back,"Brighton v Man Utd (English Premier League, Sat 02 Jan 12:30)",Man Utd,back,4.5,lost,-10.0
+2027-01-02T15:00+00:00,random_back,"Rayo Vallecano v Atletico Madrid (La Liga, Sat 02 Jan 13:00)",Rayo Vallecano,back,4.9,lost,-10.0
+2027-01-02T16:00+00:00,underdog_lay,"Fiorentina v Lazio (Serie A, Sat 02 Jan 14:00)",Fiorentina,lay,3.7,lost,-10.0
+2027-01-02T16:00+00:00,random_back,"Fiorentina v Lazio (Serie A, Sat 02 Jan 14:00)",Fiorentina,back,3.55,won,24.22
+2027-01-02T16:00+00:00,underdog_lay,"Torino v Venezia (Serie A, Sat 02 Jan 14:00)",The Draw,lay,3.4,won,3.96
+2027-01-02T16:00+00:00,random_back,"Torino v Venezia (Serie A, Sat 02 Jan 14:00)",Venezia,back,3.4,lost,-10.0
+2027-01-02T17:00+00:00,value_back,"Liverpool v Coventry (English Premier League, Sat 02 Jan 15:00)",Coventry,back,11.0,lost,-10.0
+2027-01-02T17:00+00:00,underdog_lay,"Sunderland v Hull (English Premier League, Sat 02 Jan 15:00)",The Draw,lay,3.5,won,3.8
+2027-01-02T17:00+00:00,random_back,"Sunderland v Hull (English Premier League, Sat 02 Jan 15:00)",Sunderland,back,2.12,lost,-10.0
+2027-01-02T17:00+00:00,random_back,"Nottm Forest v Fulham (English Premier League, Sat 02 Jan 15:00)",Nottm Forest,back,1.98,won,9.31
+2027-01-02T17:00+00:00,value_back,"Arsenal v Ipswich (English Premier League, Sat 02 Jan 15:00)",The Draw,back,9.0,lost,-10.0
+2027-01-02T17:15+00:00,underdog_lay,"Levante v Valencia (La Liga, Sat 02 Jan 15:15)",The Draw,lay,3.5,lost,-10.0
+2027-01-02T17:15+00:00,random_back,"Levante v Valencia (La Liga, Sat 02 Jan 15:15)",The Draw,back,3.45,won,23.27
+2027-01-02T17:15+00:00,random_back,"Brentford v Crystal Palace (English Premier League, Sat 02 Jan 15:00)",Crystal Palace,back,5.1,lost,-10.0
+2027-01-02T18:00+00:00,random_back,"Brest v Marseille (Ligue 1, Sat 02 Jan 16:00)",Marseille,back,2.6,lost,-10.0
+2027-01-02T19:00+00:00,underdog_lay,"Roma v Frosinone (Serie A, Sat 02 Jan 17:00)",The Draw,lay,5.9,won,1.94
+2027-01-02T19:00+00:00,random_back,"Roma v Frosinone (Serie A, Sat 02 Jan 17:00)",The Draw,back,5.7,lost,-10.0
+2027-01-02T19:30+00:00,random_back,"Bournemouth v Aston Villa (English Premier League, Sat 02 Jan 17:30)",Aston Villa,back,3.0,lost,-10.0
+2027-01-02T19:30+00:00,random_back,"Real Sociedad v Osasuna (La Liga, Sat 02 Jan 17:30)",The Draw,back,4.4,won,32.3
